@@ -38,10 +38,10 @@ https://authors.wiley.com/journal/JOC*
 2026 : auteurs (N'Guessan*, Konan, Koffi — CURAT ; Saley, CURAT, ajouté le 9 décembre 2026, rôle : Writing – review & editing), ORCID 0009-0002-5388-2353, rôles CRediT,
 « pas de financement spécifique », absence de conflit, déclaration d'usage de l'IA.*
 
-1. **E-mails des co-auteurs** : laissés vides à la demande de l'auteur (9 décembre 2026). ReX
+1. **E-mails des co-auteurs** : laissés vides à la demande de l'auteur (9 décembre 2026) ; ceux de Saley et de Koffi ont été fournis le 9 décembre (à saisir dans ReX, volontairement absents du dépôt public ; Konan manque encore). ReX
    les demandera au moment de la saisie des co-auteurs.
 2. **Date** de la lettre d'accompagnement.
-3. ~~**Rôles CRediT**~~ : confirmés par l'auteur le 9 décembre 2026 (Konan, Koffi) ; Saley : Writing – review & editing. Son e-mail et son ORCID seront demandés par ReX.
+3. ~~**Rôles CRediT**~~ : confirmés par l'auteur le 9 décembre 2026 (Konan, Koffi) ; Saley : Writing – review & editing ; ORCID 0000-0003-3363-5590 (vérifié sur orcid.org, ajouté à .zenodo.json).
 4. ~~**meteoblue**~~ : nommé dans le texte (décision du 9 décembre 2026) ; données non
    redistribuées. Vérifier que votre licence ne l'interdit pas.
 5. **Dépôt du code et des données dérivées** avec DOI (Zenodo), sans les données meteoblue : l'IJOC
