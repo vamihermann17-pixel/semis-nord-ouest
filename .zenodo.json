@@ -1,0 +1,23 @@
+{
+  "title": "semis-nord-ouest: rainy-season parameters, robustness checks and sowing windows in northwestern Côte d'Ivoire (CHIRPS, TAMSAT, GPCC, 1983–2024)",
+  "upload_type": "software",
+  "description": "Code, derived seasonal parameters for 25 points and static web application accompanying the manuscript \"Which rainy-season parameters and trends can be trusted where rain gauges have disappeared? A multi-source robustness framework applied to sowing windows in the Sudanian savanna of Côte d'Ivoire\". Commercial meteoblue data are not included (licence).",
+  "creators": [
+    {
+      "name": "N'Guessan, Bi Vami Hermann",
+      "affiliation": "Centre Universitaire de Recherche et d'Application en Télédétection (CURAT), Université Félix Houphouët-Boigny",
+      "orcid": "0009-0002-5388-2353"
+    },
+    {
+      "name": "Konan, Kouadio Justin",
+      "affiliation": "Centre Universitaire de Recherche et d'Application en Télédétection (CURAT), Université Félix Houphouët-Boigny"
+    },
+    {
+      "name": "Koffi, Nadir Levix",
+      "affiliation": "Centre Universitaire de Recherche et d'Application en Télédétection (CURAT), Université Félix Houphouët-Boigny"
+    }
+  ],
+  "keywords": ["rainy season", "dry spells", "sowing window", "CHIRPS", "TAMSAT", "Côte d'Ivoire"],
+  "access_right": "open",
+  "license": "MIT"
+}
