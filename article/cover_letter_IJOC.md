@@ -43,7 +43,7 @@ ORCID 0009-0002-5388-2353
 
 ---
 
-## Suggested reviewers (to check before submission)
+## Suggested reviewers (retained by the authors, 9 December 2026)
 
 Authors of work the manuscript builds on, none from the authors' institution. E-mail addresses to
 take from their latest publications.

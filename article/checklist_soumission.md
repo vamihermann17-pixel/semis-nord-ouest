@@ -48,7 +48,7 @@ https://authors.wiley.com/journal/JOC*
    attend un identifiant pérenne. Rien n'est publié tant que vous ne l'avez pas décidé.
 6. **Déclaration d'usage de l'IA** (dans Acknowledgements) : vérifier la formulation au regard de
    la politique RMetS/Wiley.
-7. **Relecteurs suggérés** : conflits d'intérêts et adresses (`cover_letter_IJOC.md`).
+7. ~~**Relecteurs suggérés**~~ : les cinq de `cover_letter_IJOC.md` retenus par l'auteur le 9 décembre 2026 (Maidment, Fink, Dunning, Dinku, Satgé). ReX demandera leur e-mail institutionnel.
 8. ~~**Dinku (2019)**~~ : éditeurs ajoutés (Melesse, Abtew, Senay ; source Open Library, 9 décembre 2026).
 9. ~~**Phrase non sourcée**~~ (section 2) : mention de la crise 2002–2011 supprimée (décision du 9 décembre 2026) ; le constat GPCC est conservé.
 10. **Relire les passages raccourcis** (4.1, 4.4, 4.5, 5.1–5.3, 5.6, Conclusion) pour valider la
