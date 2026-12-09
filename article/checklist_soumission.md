@@ -41,7 +41,7 @@ https://authors.wiley.com/journal/JOC*
 1. **E-mails des co-auteurs** : laissés vides à la demande de l'auteur (9 décembre 2026) ; ceux des trois co-auteurs (Konan, Koffi, Saley) ont été fournis le 9 décembre (à saisir dans ReX, volontairement absents du dépôt public). ReX
    les demandera au moment de la saisie des co-auteurs.
 2. **Date** de la lettre d'accompagnement.
-3. ~~**Rôles CRediT**~~ : confirmés par l'auteur le 9 décembre 2026 (Konan, Koffi) ; Saley : Writing – review & editing ; ORCID 0000-0003-3363-5590 (vérifié sur orcid.org, ajouté à .zenodo.json). Koffi : ORCID 0009-0007-4929-1725 (nom sur ORCID : « Djaha Levix Nadir KOFFI », forme du nom à confirmer). Konan : ORCID à venir.
+3. ~~**Rôles CRediT**~~ : confirmés par l'auteur le 9 décembre 2026 (Konan, Koffi) ; Saley : Writing – review & editing ; ORCID 0000-0003-3363-5590 (vérifié sur orcid.org, ajouté à .zenodo.json). Koffi : ORCID 0009-0007-4929-1725 ; nom retenu par l'auteur le 9 décembre 2026 : « Djaha Levix Nadir Koffi ». Konan : ORCID à venir.
 4. ~~**meteoblue**~~ : nommé dans le texte (décision du 9 décembre 2026) ; données non
    redistribuées. Vérifier que votre licence ne l'interdit pas.
 5. **Dépôt du code et des données dérivées** avec DOI (Zenodo), sans les données meteoblue : l'IJOC

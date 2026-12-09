@@ -10,7 +10,7 @@ or `.pdf`). This text: 3 sentences, 62 words.*
 multi-source robustness framework applied to sowing windows in the Sudanian savanna of Côte
 d'Ivoire**
 
-Bi Vami Hermann N'Guessan*, Kouadio Justin Konan, Nadir Levix Koffi, Mahaman Bachir Saley
+Bi Vami Hermann N'Guessan*, Kouadio Justin Konan, Djaha Levix Nadir Koffi, Mahaman Bachir Saley
 
 Confronting two satellite products, a gauge-only product, a weather-model dataset and fifteen
 definitions, mean rainy-season dates and rainfall totals in northwestern Côte d'Ivoire were robust,
