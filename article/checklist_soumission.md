@@ -12,7 +12,7 @@ https://authors.wiley.com/journal/JOC*
 
 ## A. Fait, conforme aux consignes IJOC
 
-- [x] **Longueur** : 7 411 mots (limite Research Article : 7 500, hors légendes, tableaux et
+- [x] **Longueur** : 7 395 mots (limite Research Article : 7 500, hors légendes, tableaux et
       bibliographie). Résultats, Discussion, Méthodes et Conclusion resserrés ; aucun résultat retiré.
 - [x] **Titre** sans abréviation ; **titre courant** de 56 caractères (< 70).
 - [x] **Résumé** de 250 mots (≤ 300), sans citation.
@@ -35,14 +35,13 @@ https://authors.wiley.com/journal/JOC*
 ## B. À faire par l'auteur (les crochets [AUTHOR] du manuscrit — 2)
 
 *Repris des dossiers précédents (SMADI, SEBAL, ICU) sur instruction de l'auteur le 9 décembre
-2026 : auteurs (N'Guessan*, Konan, Koffi — CURAT), ORCID 0009-0002-5388-2353, rôles CRediT,
+2026 : auteurs (N'Guessan*, Konan, Koffi — CURAT ; Saley, CURAT, ajouté le 9 décembre 2026, rôle : Writing – review & editing), ORCID 0009-0002-5388-2353, rôles CRediT,
 « pas de financement spécifique », absence de conflit, déclaration d'usage de l'IA.*
 
 1. **E-mails des co-auteurs** : laissés vides à la demande de l'auteur (9 décembre 2026). ReX
    les demandera au moment de la saisie des co-auteurs.
 2. **Date** de la lettre d'accompagnement.
-3. **Vérifier** que les rôles CRediT des co-auteurs (Validation ; Visualization) valent aussi pour
-   cet article.
+3. ~~**Rôles CRediT**~~ : confirmés par l'auteur le 9 décembre 2026 (Konan, Koffi) ; Saley : Writing – review & editing. Son e-mail et son ORCID seront demandés par ReX.
 4. ~~**meteoblue**~~ : nommé dans le texte (décision du 9 décembre 2026) ; données non
    redistribuées. Vérifier que votre licence ne l'interdit pas.
 5. **Dépôt du code et des données dérivées** avec DOI (Zenodo), sans les données meteoblue : l'IJOC
@@ -50,8 +49,8 @@ https://authors.wiley.com/journal/JOC*
 6. **Déclaration d'usage de l'IA** (dans Acknowledgements) : vérifier la formulation au regard de
    la politique RMetS/Wiley.
 7. **Relecteurs suggérés** : conflits d'intérêts et adresses (`cover_letter_IJOC.md`).
-8. **Dinku (2019)** : éditeurs de l'ouvrage *Extreme Hydrology and Climate Variability*.
-9. **Phrase non sourcée** (section 2) sur la crise 2002–2011 : référence ou suppression.
+8. ~~**Dinku (2019)**~~ : éditeurs ajoutés (Melesse, Abtew, Senay ; source Open Library, 9 décembre 2026).
+9. ~~**Phrase non sourcée**~~ (section 2) : mention de la crise 2002–2011 supprimée (décision du 9 décembre 2026) ; le constat GPCC est conservé.
 10. **Relire les passages raccourcis** (4.1, 4.4, 4.5, 5.1–5.3, 5.6, Conclusion) pour valider la
     nouvelle formulation.
 

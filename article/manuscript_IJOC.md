@@ -2,7 +2,7 @@
 
 **Running title:** Robust rainy-season indicators where gauges are scarce
 
-Bi Vami Hermann N'Guessan¹ ∗, Kouadio Justin Konan¹, Nadir Levix Koffi¹
+Bi Vami Hermann N'Guessan¹ ∗, Kouadio Justin Konan¹, Nadir Levix Koffi¹, Mahaman Bachir Saley¹
 
 ¹ Centre Universitaire de Recherche et d'Application en Télédétection (CURAT), Université Félix
 Houphouët-Boigny, Abidjan, Côte d'Ivoire
@@ -130,8 +130,8 @@ the steep south–north rainfall gradient of the Sudanian zone, which it shares 
 western Burkina Faso, northern Ghana and northern Guinea: mean onset dates differ by six weeks
 over about 210 km. Second, its in-situ rainfall record is interrupted. The rain-gauge network that
 fed the Global Precipitation Climatology Centre (GPCC) analyses used about 90 gauges per month on
-average in a 5.5° × 5.5° box around the area until 2000 and only 2 to 7 from 2001 to 2020, when the north of
-the country was largely unobserved during and after the 2002–2011 political crisis (Section 3.2).
+average in a 5.5° × 5.5° box around the area until 2000 and only 2 to 7 from 2001 to 2020
+(Section 3.2).
 Any trend analysis for the past two decades therefore rests on satellite estimates that are no
 longer anchored by local gauges — a situation shared by many conflict-affected or
 under-resourced agricultural regions (Washington et al., 2006; Dinku, 2019).
@@ -775,7 +775,7 @@ geoBoundaries (CC BY 4.0).
 **Bi Vami Hermann N'Guessan**: Conceptualization; Methodology; Software; Formal analysis;
 Investigation; Data curation; Visualization; Writing – original draft; Writing – review & editing.
 **Kouadio Justin Konan**: Validation; Writing – review & editing. **Nadir Levix Koffi**:
-Visualization; Writing – review & editing.
+Visualization; Writing – review & editing. **Mahaman Bachir Saley**: Writing – review & editing.
 
 ## Data availability statement
 
@@ -821,7 +821,7 @@ Dekoula, C.S., Kouame, B., N’Goran, K.E., Ehounou, J.N., Yao, G.F., Kassin, K.
 
 Dinku, T., Funk, C., Peterson, P., Maidment, R., Tadesse, T., Gadain, H. and Ceccato, P. (2018) Validation of the CHIRPS satellite rainfall estimates over eastern Africa. *Quarterly Journal of the Royal Meteorological Society*, 144(S1), 292–312. https://doi.org/10.1002/qj.3244
 
-Dinku, T. (2019) Challenges with availability and quality of climate data in Africa. In: [AUTHOR: editors] (Eds.) *Extreme Hydrology and Climate Variability*. Amsterdam: Elsevier, pp. 71–80. https://doi.org/10.1016/b978-0-12-815998-9.00007-5
+Dinku, T. (2019) Challenges with availability and quality of climate data in Africa. In: Melesse, A.M., Abtew, W. and Senay, G. (Eds.) *Extreme Hydrology and Climate Variability*. Amsterdam: Elsevier, pp. 71–80. https://doi.org/10.1016/b978-0-12-815998-9.00007-5
 
 Dunning, C.M., Black, E.C.L. and Allan, R.P. (2016) The onset and cessation of seasonal rainfall over Africa. *Journal of Geophysical Research: Atmospheres*, 121(19). https://doi.org/10.1002/2016jd025428
 

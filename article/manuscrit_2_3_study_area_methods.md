@@ -36,8 +36,8 @@ the steep south–north rainfall gradient of the Sudanian zone, which it shares 
 western Burkina Faso, northern Ghana and northern Guinea: mean onset dates differ by six weeks
 over about 210 km. Second, its in-situ rainfall record is interrupted. The rain-gauge network that
 fed the Global Precipitation Climatology Centre (GPCC) analyses used about 90 gauges per month on
-average in a 5.5° × 5.5° box around the area until 2000 and only 2 to 7 from 2001 to 2020, when the north of
-the country was largely unobserved during and after the 2002–2011 political crisis (Section 3.2).
+average in a 5.5° × 5.5° box around the area until 2000 and only 2 to 7 from 2001 to 2020
+(Section 3.2).
 Any trend analysis for the past two decades therefore rests on satellite estimates that are no
 longer anchored by local gauges — a situation shared by many conflict-affected or
 under-resourced agricultural regions (Washington et al., 2006; Dinku, 2019).

@@ -36,7 +36,7 @@ front = f"""# {titre}
 
 **Running title:** Robust rainy-season indicators where gauges are scarce
 
-Bi Vami Hermann N'Guessan¹ ∗, Kouadio Justin Konan¹, Nadir Levix Koffi¹
+Bi Vami Hermann N'Guessan¹ ∗, Kouadio Justin Konan¹, Nadir Levix Koffi¹, Mahaman Bachir Saley¹
 
 ¹ Centre Universitaire de Recherche et d'Application en Télédétection (CURAT), Université Félix
 Houphouët-Boigny, Abidjan, Côte d'Ivoire
@@ -94,7 +94,7 @@ geoBoundaries (CC BY 4.0).
 **Bi Vami Hermann N'Guessan**: Conceptualization; Methodology; Software; Formal analysis;
 Investigation; Data curation; Visualization; Writing – original draft; Writing – review & editing.
 **Kouadio Justin Konan**: Validation; Writing – review & editing. **Nadir Levix Koffi**:
-Visualization; Writing – review & editing.
+Visualization; Writing – review & editing. **Mahaman Bachir Saley**: Writing – review & editing.
 
 ## Data availability statement
 
@@ -137,7 +137,7 @@ for nom, an, s, typ, maj in refs:
         s = s.replace(a, b)
     if "Challenges with availability and quality of climate data in Africa" in s:
         s = s.replace("*Extreme Hydrology and Climate Variability*, 71–80.",
-                      "In: [AUTHOR: editors] (Eds.) *Extreme Hydrology and Climate Variability*. "
+                      "In: Melesse, A.M., Abtew, W. and Senay, G. (Eds.) *Extreme Hydrology and Climate Variability*. "
                       "Amsterdam: Elsevier, pp. 71–80.")
     lignes.append((nom.lower(), an, s))
 lignes.append(("allen", 1998, "Allen, R.G., Pereira, L.S., Raes, D. and Smith, M. (1998) *Crop "
