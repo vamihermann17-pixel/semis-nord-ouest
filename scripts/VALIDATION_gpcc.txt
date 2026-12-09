@@ -1,0 +1,64 @@
+GPCC Full Data Monthly v2022 (0,5°, pluviomètres seuls) vs CHIRPS et TAMSAT, moyenne des 25 points, 1983–2020
+15 mailles GPCC distinctes pour les 25 points
+
+[annuel] r GPCC–CHIRPS 0.76, r GPCC–TAMSAT 0.43
+   gpcc    moyenne    1192 mm   Sen  +46.8 mm/déc   p MK 0.050   p HR 0.050
+   chirps  moyenne    1246 mm   Sen  +35.5 mm/déc   p MK 0.012   p HR 0.012
+   tamsat  moyenne    1200 mm   Sen  +25.6 mm/déc   p MK 0.017   p HR 0.017
+   rapport CHIRPS/GPCC par décennie : 1980s 1.027, 1990s 1.036, 2000s 1.099, 2010s 1.058, 2020s 0.983 ; tendance du rapport p = 0.980
+[mai_octobre] r GPCC–CHIRPS 0.76, r GPCC–TAMSAT 0.45
+   gpcc    moyenne    1074 mm   Sen  +42.3 mm/déc   p MK 0.092   p HR 0.092
+   chirps  moyenne    1120 mm   Sen  +31.4 mm/déc   p MK 0.031   p HR 0.031
+   tamsat  moyenne    1060 mm   Sen  +19.8 mm/déc   p MK 0.059   p HR 0.059
+   rapport CHIRPS/GPCC par décennie : 1980s 1.023, 1990s 1.037, 2000s 1.104, 2010s 1.052, 2020s 0.962 ; tendance du rapport p = 0.801
+
+[1983-2000] stations dans le cadre 91 ; r GPCC–CHIRPS 0.86, GPCC–TAMSAT 0.50, CHIRPS–TAMSAT 0.73
+   gpcc    moyenne    1190 mm   Sen  +124.3 mm/déc   p 0.023
+   chirps  moyenne    1230 mm   Sen  +136.8 mm/déc   p 0.004
+   tamsat  moyenne    1171 mm   Sen   +75.2 mm/déc   p 0.008
+[2001-2020] stations dans le cadre 4 ; r GPCC–CHIRPS 0.74, GPCC–TAMSAT 0.42, CHIRPS–TAMSAT 0.67
+   gpcc    moyenne    1194 mm   Sen  +136.7 mm/déc   p 0.074
+   chirps  moyenne    1260 mm   Sen   +55.6 mm/déc   p 0.144
+   tamsat  moyenne    1225 mm   Sen   +21.0 mm/déc   p 0.581
+
+Points (maille GPCC) : hausse 25, baisse 0, p HR < 0,05 : 5
+
+Stations GPCC (moyenne mensuelle) : année  mailles des points  cadre 7–12,5N 10–4,5O
+   1983   18.8  105.9
+   1984   19.2  107.1
+   1985   20.7  109.0
+   1986   21.5  106.9
+   1987   21.3  111.2
+   1988   21.8  107.3
+   1989   19.2   99.1
+   1990   19.5  100.9
+   1991   18.2   90.2
+   1992   16.8   80.2
+   1993   15.0   82.4
+   1994   19.0   92.4
+   1995   16.3   78.3
+   1996   16.7   84.8
+   1997   14.5   81.1
+   1998   13.0   75.5
+   1999   12.9   65.9
+   2000   12.2   66.4
+   2001    1.0    7.4
+   2002    0.8    6.0
+   2003    0.0    3.5
+   2004    0.0    3.8
+   2005    0.0    4.2
+   2006    0.0    1.8
+   2007    0.0    1.7
+   2008    0.0    2.2
+   2009    0.0    3.1
+   2010    0.0    3.0
+   2011    0.0    3.0
+   2012    0.0    2.8
+   2013    0.0    1.8
+   2014    0.0    2.9
+   2015    0.5    5.9
+   2016    1.0    7.0
+   2017    1.0    7.0
+   2018    0.8    6.3
+   2019    0.8    5.1
+   2020    1.0    7.0

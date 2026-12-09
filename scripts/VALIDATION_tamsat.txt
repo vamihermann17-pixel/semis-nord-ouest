@@ -1,0 +1,19 @@
+CHIRPS v2 vs TAMSAT v3.1 (0,25°, cellule du point), 25 points, 1983–2024
+
+Cumul annuel : CHIRPS 1250 mm, TAMSAT 1205 mm ; r interannuel 0.69 ; r journalier 0.61
+Jours >= 1 mm : 109 / 135 ; jours >= 20 mm : 15.8 / 9.7
+Rapport TAMSAT/CHIRPS par décennie : 1980s 0.981, 1990s 0.939, 2000s 0.979, 2010s 0.980, 2020s 0.955 ; tendance du rapport p = 1.000
+Tendance du cumul annuel : CHIRPS +35.0 mm/déc (p 0.010), TAMSAT +26.2 mm/déc (p 0.003)
+
+paramètre              CHIRPS   TAMSAT     r |    Sen CHIRPS (p)    Sen TAMSAT (p) | pts même sens
+demarrage               121.0    120.7  0.36 |    +0.58 (0.673)    -1.47 (0.186) | 16/25
+fin                     322.9    324.1  0.94 |    +1.43 (0.126)    +0.67 (0.537) | 18/25
+longueur                201.9    203.4  0.58 |    +0.87 (0.603)    +2.05 (0.217) | 
+faux_departs              0.2      0.2  0.56 |    -0.00 (0.589)    -0.00 (0.447) | 
+jours_pluie_saison       86.6    112.4  0.68 |    +0.49 (0.688)    +2.67 (0.041) | 
+pluie_saison           1143.6   1083.4  0.64 |   +31.25 (0.054)   +28.31 (0.008) | 23/25
+pluie_annuelle         1250.3   1205.1  0.69 |   +34.99 (0.010)   +26.17 (0.003) | 
+contribution             91.3     89.7  0.40 |    -0.19 (0.502)    +0.03 (0.897) | 
+pauses_7                  1.7      0.9  0.40 |    -0.11 (0.193)    -0.13 (0.025) | 24/25
+pause_max                10.5      8.5  0.45 |    -0.09 (0.610)    -0.50 (0.070) | 
+intensite                13.3      9.7  0.45 |    +0.26 (0.129)    +0.04 (0.558) | 

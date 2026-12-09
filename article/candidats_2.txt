@@ -1,0 +1,28 @@
+Macharia 2022 Validation and intercomparison of satellite-based rainfall products over Africa with TAHMO in-situ rainfall observations Journal of Hydrometeorology
+Becker 2013 A description of the global land-surface precipitation data products of the Global Precipitation Climatology Centre with sample applications Earth System Science Data
+Maidment 2015 Recent observed and simulated changes in precipitation over Africa Geophysical Research Letters
+Dunning 2018 Later wet seasons with more intense rainfall over Africa under future climate change Journal of Climate
+Le Coz van de Giesen 2020 Comparison of rainfall products over sub-Saharan Africa Journal of Hydrometeorology
+Ati 2002 A comparison of methods to determine the onset of the growing season in northern Nigeria International Journal of Climatology
+Omotosho 2000 Predicting monthly and seasonal rainfall onset and cessation of the rainy season in West Africa using only surface data International Journal of Climatology
+Agoungbome 2023 Sowing date maize Sudanian West Africa AquaCrop Agronomy
+Poggio 2021 SoilGrids 2.0 producing soil information for the globe with quantified spatial uncertainty SOIL
+Saxton Rawls 2006 Soil water characteristic estimates by texture and organic matter for hydrologic solutions
+Sparks 2018 nasapower a NASA POWER global meteorology surface solar energy and climatology data client for R
+Hersbach 2020 The ERA5 global reanalysis
+Côte d'Ivoire CHIRPS evaluation rainfall satellite estimates
+northern Côte d'Ivoire rainy season onset length agro-climatic Korhogo
+Côte d'Ivoire rainfall trends breakpoint Pettitt 1970 drought
+Odienné Boundiali rainfall variability agriculture
+Kouakou 2023 Comparison of gridded precipitation estimates for regional hydrological modeling in West and Central Africa
+Sivakumar 1988 Predicting rainy season potential from the onset of rains in Southern Sahelian and Sudanian climatic zones of West Africa
+Marteau 2011 The onset of the rainy season and farmers' sowing strategy for pearl millet cultivation in Southwest Niger
+Dodd Jolliffe 2001 Early detection of the start of the wet season in semiarid tropical climates of western Africa
+Fitzpatrick 2015 Characterizing the West African monsoon onset definitions
+Liebmann 2012 Seasonality of African precipitation from 1996 to 2009 Journal of Climate
+Hansen 2019 Climate services can support African farmers' context-specific adaptation needs at scale Frontiers in Sustainable Food Systems
+Vellinga 2013 Seasonal forecasting of onset of the rainy season in West Africa
+Ali Lebel 2009 The Sahelian standardized rainfall index revisited International Journal of Climatology
+Paturel Servat 1998 Variabilité du régime pluviométrique de l'Afrique de l'Ouest et Centrale non sahélienne
+Servat Paturel 1999 Identification caractérisation et conséquences d'une variabilité hydrologique en Afrique de l'Ouest et Centrale IAHS
+Allen Pereira Raes Smith 1998 Crop evapotranspiration guidelines for computing crop water requirements FAO irrigation and drainage paper 56

@@ -1,0 +1,54 @@
+# A. Produits de pluie et validation
+Funk 2015 The climate hazards infrared precipitation with stations a new environmental record for monitoring extremes Scientific Data
+Maidment 2017 A new long-term daily satellite-based rainfall dataset for operational monitoring in Africa Scientific Data
+Dinku 2018 Validation of the CHIRPS satellite rainfall estimates over eastern Africa
+Satge 2019 Evaluation of 23 gridded precipitation datasets across West Africa Journal of Hydrology
+Garba 2023 Performance evaluation of satellite-based rainfall estimation across climatic zones in Burkina Faso
+Dubache 2026 Reliability of modern satellite precipitation products in a data-scarce West African country Benin
+Bagiliko 2025 Validation of satellite and reanalysis rainfall products against rain gauge observations in Ghana and Zambia
+Macharia 2022 Validation and intercomparison of satellite-based rainfall products over Africa with TAHMO in-situ rainfall observations
+Atiah 2020 Validation of satellite and merged rainfall data over Ghana West Africa
+Houngnibo 2023 Validation of high-resolution satellite precipitation products over West Africa for rainfall monitoring and early warning
+Schneider 2014 GPCC's new land surface precipitation climatology based on quality-controlled in situ data and its role in quantifying the global water cycle
+Becker 2013 A description of the global land-surface precipitation data products of the Global Precipitation Climatology Centre
+Sun 2018 A review of global precipitation data sets data sources estimation and intercomparisons
+# B. Démarrage, fin, saisons
+Dunning Black Allan 2016 The onset and cessation of seasonal rainfall over Africa Journal of Geophysical Research Atmospheres
+Bombardi 2019 Detection variability and predictability of monsoon onset and withdrawal dates a review International Journal of Climatology
+Laux Kunstmann Bardossy 2008 Predicting the regional onset of the rainy season in West Africa International Journal of Climatology
+Boyard-Micheau 2013 Regional-scale rainy season onset detection a new approach based on multivariate analysis Journal of Climate
+Stern Dennett Garbutt 1981 The start of the rains in West Africa Journal of Climatology
+Mugalavai 2008 Analysis of rainfall onset cessation and length of growing season for western Kenya
+Sultan Baron Dingkuhn Sarr Janicot 2005 Agricultural impacts of large-scale variability of the West African monsoon Agricultural and Forest Meteorology
+# C. Tendances Afrique de l'Ouest
+Nicholson 2005 On the question of the recovery of the rains in the West African Sahel Journal of Arid Environments
+Lebel Ali 2009 Recent trends in the Central and Western Sahel rainfall regime 1990-2007 Journal of Hydrology
+Panthou Vischel Lebel 2014 Recent trends in the regime of extreme rainfall in the Central Sahel International Journal of Climatology
+Taylor 2017 Frequency of extreme Sahelian storms tripled since 1982 Nature
+Biasutti 2019 Rainfall trends in the African Sahel characteristics processes and causes WIREs Climate Change
+Nicholson Fink Funk 2018 Assessing recovery and change in West Africa's rainfall regime from a 161-year record International Journal of Climatology
+Sanogo 2015 Spatio-temporal characteristics of the recent rainfall recovery in West Africa International Journal of Climatology
+Washington 2006 African climate change taking the shorter route Bulletin of the American Meteorological Society
+Dinku 2019 Challenges with availability and quality of climate data in Africa Extreme Hydrology and Climate Variability
+# D. Méthodes statistiques
+Hamed Rao 1998 A modified Mann-Kendall trend test for autocorrelated data Journal of Hydrology
+Yue Wang 2004 The Mann-Kendall test modified by effective sample size to detect trend in serially correlated hydrological series
+Wilks 2016 The stippling shows statistically significant grid points Bulletin of the American Meteorological Society
+Benjamini Hochberg 1995 Controlling the false discovery rate a practical and powerful approach to multiple testing
+Livezey Chen 1983 Statistical field significance and its determination by Monte Carlo techniques Monthly Weather Review
+Sen 1968 Estimates of the regression coefficient based on Kendall's tau Journal of the American Statistical Association
+Mann 1945 Nonparametric tests against trend Econometrica
+Pettitt 1979 A non-parametric approach to the change-point problem Applied Statistics
+Schmidli 2006 Downscaling from GCM precipitation a benchmark for dynamical and statistical downscaling methods International Journal of Climatology
+# E. Modèles : bruine / ETo / sol
+Dai 2006 Precipitation characteristics in eighteen coupled climate models Journal of Climate
+Stephens 2010 Dreary state of precipitation in global models Journal of Geophysical Research
+White Hoogenboom Stackhouse Hoell 2008 Evaluation of NASA satellite- and assimilation model-derived long-term daily temperature data over the continental US Agricultural and Forest Meteorology
+Gudmundsson 2012 Technical note downscaling RCM precipitation to the station scale using statistical transformations a comparison of methods
+# F. Côte d'Ivoire
+Goula 2006 Impacts du changement climatique sur les ressources en eau en zone tropicale humide cas de la Côte d'Ivoire
+Kouassi Kouame Goula 2010 Analyse de la variabilité climatique et de ses influences sur les régimes pluviométriques saisonniers en Afrique de l'Ouest cas du bassin versant du N'zi Côte d'Ivoire
+Yao 2013 Variabilité climatique et changements du régime pluviométrique Côte d'Ivoire nord
+Noufé 2011 Changements hydro-climatiques et transformations de l'agriculture l'exemple des paysans de l'Est-Côte d'Ivoire
+Brou 2005 Climat mutations socio-économiques et paysages en Côte d'Ivoire
+Kouadio 2026 Lamto onset of the rainy season Côte d'Ivoire Frontiers in Climate

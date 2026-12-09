@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Saison des pluies et semis — nord-ouest de la Côte d'Ivoire</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Bandeau de commandes, verdict en tuiles, calendrier de semis, carte + régime, évolution, tableau, notice. */
+:root{
+  --bg:#f5f6f0; --surface:#ffffff; --ink:#1d2a22; --muted:#5d6b61; --line:#dfe3d8;
+  --leaf:#2f6b45; --leaf-soft:#d7e8dc; --laterite:#b4532a; --water:#2a6f97; --ochre:#c28a14;
+  --good:#2f7d4a; --warn:#b07a0c; --bad:#b33a2b;
+  --c0:#eef3e6; --c1:#1f5a3a;
+  --f-display:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;
+  --f-body:"IBM Plex Sans","Segoe UI",system-ui,sans-serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,Consolas,monospace;
+}
+@media (prefers-color-scheme: dark){:root{
+  --bg:#121814; --surface:#1a221d; --ink:#e4ebe5; --muted:#9aa89e; --line:#2c3830;
+  --leaf:#6cbf8a; --leaf-soft:#23402e; --laterite:#e0835a; --water:#6fb3d9; --ochre:#e2b64a;
+  --good:#6cc48a; --warn:#e0b04a; --bad:#ef7a68; --c0:#24302a; --c1:#8fe0aa; color-scheme:dark}}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 var(--f-body);padding:20px 16px 48px}
+.wrap{max-width:1140px;margin:0 auto;display:grid;gap:22px}
+h1,h2,h3{font-family:var(--f-display);text-wrap:balance;margin:0;line-height:1.15}
+h1{font-size:clamp(1.6rem,3.6vw,2.3rem);font-weight:700}
+h2{font-size:1.2rem;font-weight:700}
+h3{font-size:1rem;font-weight:700}
+p{margin:0}
+a{color:var(--water)}
+.eyebrow{font:500 .72rem/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.muted{color:var(--muted)}
+.num{font-family:var(--f-mono);font-variant-numeric:tabular-nums}
+header{display:grid;gap:8px}
+header .sub{max-width:78ch;color:var(--muted)}
+.controls{display:flex;flex-wrap:wrap;gap:16px 26px;align-items:end;padding:14px 16px;background:var(--surface);border:1px solid var(--line);border-radius:10px;z-index:5}
+@media (min-width:860px){.controls{position:sticky;top:0}}
+.ctl{display:grid;gap:6px}
+.seg{display:inline-flex;flex-wrap:wrap;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.seg button{font:500 .88rem var(--f-body);border:0;background:transparent;color:var(--ink);padding:7px 12px;cursor:pointer}
+.seg button+button{border-left:1px solid var(--line)}
+.seg button[aria-pressed="true"]{background:var(--leaf);color:var(--surface)}
+button:focus-visible,select:focus-visible,circle:focus-visible{outline:2px solid var(--water);outline-offset:2px}
+select{font:inherit;padding:6px 8px;border-radius:8px;border:1px solid var(--line);background:var(--surface);color:var(--ink);max-width:100%}
+.verdict{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.tile{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:14px 16px;display:grid;gap:5px;align-content:start}
+.tile.main{border-left:4px solid var(--leaf);grid-column:span 2}
+@media (max-width:520px){.tile.main{grid-column:auto}}
+.tile .pill{white-space:normal;line-height:1.3}
+.tile .big{font:700 1.45rem/1.15 var(--f-display)}
+.tile .small{font-size:.84rem;color:var(--muted)}
+.pill{display:inline-block;font:600 .74rem/1 var(--f-body);padding:5px 9px;border-radius:99px;width:max-content}
+.pill.good{background:color-mix(in srgb,var(--good) 18%,transparent);color:var(--good)}
+.pill.warn{background:color-mix(in srgb,var(--warn) 22%,transparent);color:var(--warn)}
+.pill.bad{background:color-mix(in srgb,var(--bad) 18%,transparent);color:var(--bad)}
+section.panel{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:18px;display:grid;gap:12px;min-width:0;align-content:start}
+.panel-head{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 20px;align-items:baseline}
+.panel-head p{max-width:74ch}
+.chart{width:100%;overflow-x:auto}
+.chart svg{display:block;width:100%;height:auto;min-width:520px}
+.chart.compact svg,#carte svg{min-width:0}
+.two{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:22px}
+@media (max-width:860px){.two{grid-template-columns:1fr}}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:.82rem;color:var(--muted);align-items:center}
+.legend i{display:inline-block;width:16px;height:10px;border-radius:2px;margin-right:6px;vertical-align:-1px}
+.legend i.line{height:3px;vertical-align:3px}
+table{border-collapse:collapse;width:100%;font-size:.88rem}
+th,td{padding:7px 8px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
+th:first-child,td:first-child{text-align:left;white-space:normal}
+th{font:600 .74rem var(--f-mono);text-transform:uppercase;letter-spacing:.04em;color:var(--muted)}
+tbody tr:hover{background:color-mix(in srgb,var(--leaf) 7%,transparent)}
+.sig{color:var(--laterite);font-weight:600}
+.tip{position:fixed;pointer-events:none;background:var(--ink);color:var(--bg);font:500 .8rem/1.35 var(--f-body);padding:7px 9px;border-radius:7px;max-width:260px;z-index:20;opacity:0;transition:opacity .08s}
+.notice{font-size:.9rem;display:grid;gap:10px}
+.notice ul{margin:0;padding-left:20px;display:grid;gap:5px}
+.alert{border-left:4px solid var(--laterite);padding:10px 14px;background:color-mix(in srgb,var(--laterite) 8%,transparent);border-radius:8px;font-size:.9rem}
+svg text{font-family:var(--f-body);fill:var(--muted);font-size:11px}
+svg .axis{stroke:var(--line)}
+footer{font-size:.8rem;color:var(--muted)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <span class="eyebrow">Nord-ouest de la Côte d'Ivoire · Bagoué · Kabadougou · Folon · 1983–2024</span>
+  <h1>Quand semer ? La saison des pluies, point par point</h1>
+  <p class="sub">Démarrage et fin de la saison des pluies, faux départs, pauses, pluie de la saison et probabilité de réussite d'un semis selon la date, sur 25 points de la région, à partir de 42 ans de pluies journalières CHIRPS et du sol SoilGrids.</p>
+</header>
+
+<div class="controls" role="group" aria-label="Choix">
+  <div class="ctl"><span class="eyebrow">Lieu</span><select id="lieu" aria-label="Lieu"></select></div>
+  <div class="ctl"><span class="eyebrow">Culture</span><div class="seg" id="culture"></div></div>
+  <div class="ctl"><span class="eyebrow">Démarrage retenu (pluie en 3 jours)</span><div class="seg" id="profil"></div></div>
+</div>
+
+<div class="verdict" id="verdict" aria-live="polite"></div>
+
+<section class="panel">
+  <div class="panel-head">
+    <h2>Calendrier de semis</h2>
+    <p class="muted" id="cal-sub"></p>
+  </div>
+  <div class="chart" id="cal"></div>
+  <div class="legend">
+    <span><i class="line" style="background:var(--leaf)"></i>Réussite du semis (levée, floraison, maturité avant la fin de saison)</span>
+    <span><i class="line" style="background:var(--water)"></i>Saison déjà installée (part des années)</span>
+    <span><i style="background:color-mix(in srgb,var(--leaf) 22%,transparent)"></i>Fenêtre conseillée</span>
+    <span><i style="background:color-mix(in srgb,var(--leaf) 10%,transparent)"></i>Autre période à 80 %</span>
+  </div>
+</section>
+
+<div class="two">
+  <section class="panel">
+    <div class="panel-head">
+      <h2>Carte</h2>
+      <select id="carte-param" aria-label="Paramètre de la carte"></select>
+    </div>
+    <p class="muted" style="font-size:.85rem">Cliquez sur un point pour le choisir. Grand cercle cerclé : tendance significative (p &lt; 0,05) pour les cartes de tendance.</p>
+    <div class="chart" id="carte"></div>
+    <div class="legend" id="carte-leg"></div>
+  </section>
+  <section class="panel">
+    <div class="panel-head"><h2>Régime des pluies</h2></div>
+    <p class="muted" style="font-size:.85rem" id="regime-sub"></p>
+    <div class="chart compact" id="regime"></div>
+  </section>
+</div>
+
+<section class="panel">
+  <div class="panel-head">
+    <h2>Évolution 1983–2024</h2>
+    <select id="evo-param" aria-label="Paramètre de l'évolution"></select>
+  </div>
+  <p class="muted" id="evo-sub"></p>
+  <div class="chart" id="evo"></div>
+</section>
+
+<section class="panel">
+  <div class="panel-head">
+    <h2>Tous les paramètres saisonniers</h2>
+    <p class="muted">Démarrage standard (20 mm en 3 j). Tendance : pente de Sen par décennie, test de Mann-Kendall ; <span class="sig">en couleur</span> si p &lt; 0,05.</p>
+  </div>
+  <div class="chart"><table id="tab"></table></div>
+</section>
+
+<section class="panel notice">
+  <h2>Méthode, données et limites</h2>
+  <div class="alert"><strong>Pourquoi CHIRPS et pas meteoblue pour la pluie ?</strong> Les pluies journalières meteoblue (1940–2024) donnent des cumuls réalistes mais répartis sur trop de jours (environ 157 jours de pluie par an contre 109 pour CHIRPS) : les séquences sèches et les faux départs disparaissent. Elles dérivent aussi dans le temps par rapport à CHIRPS (rapport 1,07 dans les années 1980, 0,84 dans les années 2020) et donnent une baisse des pluies que CHIRPS ne confirme pas. Elles ne sont donc pas utilisées ici. L'ETo meteoblue, qui montre aussi une hausse non confirmée par NASA POWER, est remplacée par l'ETo FAO-56 calculée avec NASA POWER.</div>
+  <ul>
+    <li><strong>Démarrage</strong> (Sivakumar, 1988) : premier jour à partir du 1er mars où il tombe au moins 20 mm en 3 jours (ou le seuil choisi), sans séquence sèche de plus de 7 jours (pluie &lt; 1 mm) dans les 30 jours suivants.</li>
+    <li><strong>Faux départ</strong> : pluie de démarrage suivie d'une séquence sèche de plus de 7 jours.</li>
+    <li><strong>Fin de saison</strong> : bilan hydrique journalier, réserve utile du sol de chaque point (SoilGrids 2.0 et Saxton &amp; Rawls 2006, 0–100 cm, 118 à 131 mm), consommée par l'ETo ; premier jour après le 1er septembre où la réserve est vide.</li>
+    <li><strong>Pauses</strong> : séquences d'au moins 7, 10 ou 15 jours avec moins de 1 mm, à l'intérieur de la saison (l'assèchement final est exclu). <strong>Contribution saisonnière</strong> : part de la pluie annuelle tombée pendant la saison.</li>
+    <li><strong>Réussite d'un semis</strong> à une date : pas de séquence sèche de plus de 7 jours dans les 30 jours après le semis (levée) ni autour de la floraison (−14 à +7 j ; maïs J+55, riz J+75, coton J+70), et maturité (maïs 100 j, riz 110 j, coton 150 j) avant la fin de saison. Probabilités sur 1983–2024, lissées sur 15 jours.</li>
+    <li><strong>Fenêtre conseillée</strong> : plus longue période où la réussite atteint 80 % et où la saison est déjà installée (selon le seuil choisi) dans au moins 80 % des années ; un creux de 15 jours au plus, où la réussite reste au-dessus de 75 %, ne coupe pas la fenêtre. Les autres périodes à 80 % sont signalées (bandes plus claires sur le calendrier). S'il n'y en a pas, la page donne la période la moins risquée. La fenêtre est recalculée avec un second produit de pluie (TAMSAT) ; un écart de plus de 15 jours est signalé comme « fenêtre incertaine ».</li>
+    <li><strong>Sensibilité</strong> : le seuil de démarrage est le choix qui pèse le plus (de 15 à 30 mm, le démarrage moyen passe du 17 avril au 3 juin). La hausse de la pluie de saison et le recul de la fin de saison se retrouvent dans les 15 variantes testées ; la tendance du démarrage, non.</li>
+    <li><strong>Limites</strong> : paramètres des cultures issus de la littérature et non calés au champ ; mailles de 0,25° (environ 28 km) ; ETo NASA POWER à maille de 0,5° (1983 : climatologie 1984–2024) ; pas de prévision de la saison en cours (climatologie 1983–2024).</li>
+    <li><strong>Tendances</strong> : vérifiées avec un second produit de pluie (TAMSAT v3.1) et des tests tenant compte de l'autocorrélation, des tests multiples et de la corrélation entre points. Seule la <strong>hausse des pluies</strong> (annuelles et de saison, environ +30 mm par décennie sur 1983–2024) est confirmée, y compris par les pluviomètres (GPCC) jusqu'en 2000 ; c'est surtout une reprise après les années 1980 sèches, et elle n'est plus significative si l'on part de 1990. Le recul de la fin de saison va dans le même sens avec les deux produits mais n'est pas significatif à l'échelle de la région ; la tendance du démarrage n'est pas fiable. Une p-valeur inférieure à 0,05 en un point isolé ne suffit pas à conclure.</li>
+  </ul>
+  <p class="muted" id="sources"></p>
+</section>
+<footer id="pied"></footer>
+</div>
+<div class="tip" id="tip" role="status"></div>
+
+<script>
+"use strict";
+const $ = s => document.querySelector(s);
+const NS = "http://www.w3.org/2000/svg";
+let D, etat = {lieu: "zone", culture: "mais", profil: "standard", carte: "demarrage", evo: "demarrage"};
+const PROFILS = {precoce: "Précoce 15 mm", standard: "Standard 20 mm", prudent: "Prudent 25 mm", tres_prudent: "Très prudent 30 mm"};
+const CARTE_OPTS = [["demarrage","Démarrage (médiane)"],["fin","Fin (médiane)"],["longueur","Longueur de saison"],["pluie_saison","Pluie de la saison"],
+  ["jours_pluie_saison","Jours de pluie en saison"],["pauses_7","Pauses ≥ 7 j"],["faux_departs","Faux départs"],["contribution","Contribution saisonnière"],
+  ["fenetre","Début de la fenêtre conseillée"],["t_pluie_saison","Tendance : pluie de la saison"],["t_fin","Tendance : fin de saison"],["t_demarrage","Tendance : démarrage"]];
+const fmtN = (v, d=0) => v == null || isNaN(v) ? "–" : (Math.abs(v) < .5/10**d ? 0 : Number(v)).toLocaleString("fr-FR", {minimumFractionDigits:d, maximumFractionDigits:d});
+const jm = j => { if (j == null || isNaN(j)) return "–"; const t = new Date(Date.UTC(2001,0,1) + Math.round(j)*864e5); return String(t.getUTCDate()).padStart(2,"0") + "/" + String(t.getUTCMonth()+1).padStart(2,"0"); };
+const MOISL = ["janvier","février","mars","avril","mai","juin","juillet","août","septembre","octobre","novembre","décembre"];
+const jlong = j => { const t = new Date(Date.UTC(2001,0,1) + Math.round(j)*864e5); return t.getUTCDate() + (t.getUTCDate()===1?"er":"") + " " + MOISL[t.getUTCMonth()]; };
+const num = p => +p.slice(1);
+const L = () => etat.lieu === "zone" ? D.zone : D.points[etat.lieu];
+const unite = k => D.meta.parametres[k].unite;
+const valeur = (k, v, d) => unite(k) === "date" ? jm(v) : fmtN(v, d ?? (["faux_departs","pauses_7","pauses_10","pauses_15"].includes(k) ? 2 : ["intensite"].includes(k) ? 1 : 0)) + (unite(k) === "date" ? "" : " " + unite(k).replace("nb/","/ "));
+
+function el(tag, attrs={}, parent){ const e = document.createElementNS(NS, tag); for (const [k,v] of Object.entries(attrs)) e.setAttribute(k, v); if (parent) parent.appendChild(e); return e; }
+function svgBox(w, h){ return el("svg", {viewBox:`0 0 ${w} ${h}`, role:"img"}); }
+function tip(evt, html){ const t = $("#tip"); if (!html){ t.style.opacity = 0; return; } t.innerHTML = html; t.style.opacity = 1;
+  const x = Math.min(evt.clientX + 14, innerWidth - t.offsetWidth - 8), y = Math.min(evt.clientY + 14, innerHeight - t.offsetHeight - 8); t.style.left = x + "px"; t.style.top = y + "px"; }
+
+// Fenêtre conseillée : périodes où réussite ≥ seuil et saison installée ≥ seuil ; deux périodes séparées
+// par un creux de 15 jours au plus où la réussite reste ≥ seuil − 5 points sont fusionnées.
+// La plus longue est conseillée ; les autres sont signalées. Même règle que scripts/fenetres_tamsat.py.
+const CREUX_J = 15, CREUX_TOL = .05;
+function segments(ok){ const r = []; let cur = null; ok.forEach((v,i) => { if (v){ if (cur === null) cur = i; } else if (cur !== null){ r.push([cur, i-1]); cur = null; } }); if (cur !== null) r.push([cur, ok.length-1]); return r; }
+function fenetre(lieu, culture, profil){
+  const p = lieu.proba[culture], dm = lieu.demarree[profil], lab = D.meta.dates_semis, s = D.meta.seuil_fenetre;
+  const plus = (a, b) => b[1]-b[0] > a[1]-a[0] ? b : a;
+  let seg = segments(p.map((v,i) => v >= s && dm[i] >= s));
+  if (seg.length){
+    const m = [seg[0].slice()];
+    for (const [a, b] of seg.slice(1)){
+      const der = m[m.length-1];
+      if (a - der[1] - 1 <= CREUX_J && Math.min(...p.slice(der[1]+1, a)) >= s - CREUX_TOL) der[1] = b; else m.push([a, b]);
+    }
+    const best = m.reduce(plus), tr = p.slice(best[0], best[1]+1);
+    return {ok:true, i0:best[0], i1:best[1], d0:lab[best[0]], d1:lab[best[1]], pmax:Math.max(...tr), pmin:Math.min(...tr), autres:m.filter(x => x !== best)};
+  }
+  // à défaut : période la moins risquée (réussite >= max − 5 points, saison installée >= 50 %)
+  let mx = -1; p.forEach((v,i) => { if (dm[i] >= .5 && v > mx) mx = v; });
+  if (mx < 0) return {ok:false, autres:[]};
+  const b2 = segments(p.map((v,i) => v >= mx - .05 && dm[i] >= .5)).reduce(plus);
+  return {ok:false, i0:b2[0], i1:b2[1], d0:lab[b2[0]], d1:lab[b2[1]], pmax:mx, pmin:Math.min(...p.slice(b2[0], b2[1]+1)), autres:[]};
+}
+// Contrôle avec TAMSAT : fenêtre calculée avec le second produit de pluie, même règle
+function controle(lieu, culture, profil, f){
+  const t = lieu.tamsat ? lieu.tamsat[`${culture}_${profil}`] : undefined, ds = D.meta.doy_semis;
+  if (t === undefined) return "";
+  if (t === null) return f.ok ? `Avec un second produit de pluie (TAMSAT), aucune période n'atteint 80 % : fenêtre incertaine.` : "";
+  const txt = `du ${jm(ds[t[0]])} au ${jm(ds[t[1]])}`;
+  if (!f.ok) return `Avec un second produit de pluie (TAMSAT), la réussite atteint 80 % ${txt} : à confirmer sur le terrain.`;
+  return Math.max(Math.abs(t[0]-f.i0), Math.abs(t[1]-f.i1)) > 15 ? `Fenêtre incertaine : avec un second produit de pluie (TAMSAT), elle va ${txt}.` : "";
+}
+
+function quart(arr){ const v = arr.filter(x => x != null).sort((a,b) => a-b); const q = f => { const i = (v.length-1)*f, a = Math.floor(i); return v[a] + (v[Math.min(a+1, v.length-1)] - v[a])*(i-a); }; return {q1:q(.25), med:q(.5), q3:q(.75), n:v.length}; }
+
+function rendreVerdict(){
+  const lieu = L(), c = etat.culture, pr = etat.profil, f = fenetre(lieu, c, pr);
+  const on = quart(lieu.onset[pr].map(v => v)), st = lieu.stats;
+  const fauxArr = lieu.faux[pr]; const pFaux = etat.lieu === "zone" ? null : fauxArr.filter(v => v > 0).length / fauxArr.length;
+  const fauxMoy = fauxArr.reduce((a,b) => a+b, 0) / fauxArr.length;
+  const cult = D.meta.cultures[c];
+  const nomLieu = etat.lieu === "zone" ? "toute la zone (moyenne des 25 points)" : `${etat.lieu} — ${lieu.region}`;
+  const ds = D.meta.doy_semis;
+  const aussi = f.autres.length ? `<span class="small">Autre${f.autres.length > 1 ? "s" : ""} période${f.autres.length > 1 ? "s" : ""} à 80 % : ${f.autres.map(x => `du ${jm(ds[x[0]])} au ${jm(ds[x[1]])}`).join(", ")}.</span>` : "";
+  const creux = f.ok && f.pmin < D.meta.seuil_fenetre ? `<span class="small">La réussite descend brièvement à ${fmtN(f.pmin*100)} % à l'intérieur de la fenêtre.</span>` : "";
+  const ctl = controle(lieu, c, pr, f), ctlHtml = ctl ? `<span class="small"><strong>${ctl}</strong></span>` : "";
+  const pill = f.ok ? `<span class="pill good">réussite jusqu'à ${fmtN(f.pmax*100)} %</span>` : f.i0 != null ? `<span class="pill warn">aucune période à 80 % · au mieux ${fmtN(f.pmax*100)} %</span>` : `<span class="pill bad">pas de fenêtre</span>`;
+  const sol = lieu.sol || {};
+  $("#verdict").innerHTML = `
+  <div class="tile main"><span class="eyebrow">${f.ok ? "Fenêtre de semis conseillée" : "Période la moins risquée"} · ${cult}</span>
+    <span class="big">${f.i0 != null ? `du ${jlong(D.meta.doy_semis[f.i0])} au ${jlong(D.meta.doy_semis[f.i1])}` : "–"}</span>${pill}
+    ${creux}${aussi}${ctlHtml}<span class="small">${nomLieu} · démarrage ${PROFILS[pr].toLowerCase()}</span></div>
+  <div class="tile"><span class="eyebrow">Démarrage de la saison</span><span class="big">${jm(on.med)}</span>
+    <span class="small">médiane ; une année sur deux entre le ${jm(on.q1)} et le ${jm(on.q3)} ; une année sur quatre après le ${jm(on.q3)}</span></div>
+  <div class="tile"><span class="eyebrow">Fin de la saison</span><span class="big">${jm(st.fin.med)}</span>
+    <span class="small">entre le ${jm(st.fin.q1)} et le ${jm(st.fin.q3)} ; saison de ${fmtN(st.longueur.med)} jours (médiane)</span></div>
+  <div class="tile"><span class="eyebrow">Risques en saison</span><span class="big">${fmtN(st.pauses_7.moy,1)} pause${st.pauses_7.moy >= 2 ? "s" : ""} ≥ 7 j</span>
+    <span class="small">plus longue pause ${fmtN(st.pause_max.med)} j (médiane) ; faux départs ${pFaux != null ? `dans ${fmtN(pFaux*100)} % des années` : `${fmtN(fauxMoy,2)} par an en moyenne`}</span></div>
+  <div class="tile"><span class="eyebrow">Pluie de la saison</span><span class="big">${fmtN(st.pluie_saison.moy)} mm</span>
+    <span class="small">${fmtN(st.jours_pluie_saison.moy)} jours de pluie ; ${fmtN(st.contribution.moy)} % de la pluie annuelle${sol.ru_mm ? ` ; réserve utile du sol ${fmtN(sol.ru_mm)} mm` : ""}</span></div>`;
+  $("#cal-sub").textContent = `${cult} — probabilité de réussite pour un semis à chaque date (1983–2024) et part des années où la saison a déjà démarré (seuil ${D.meta.profils[pr]} mm en 3 jours).`;
+}
+
+function rendreCalendrier(){
+  const lieu = L(), p = lieu.proba[etat.culture], dm = lieu.demarree[etat.profil], lab = D.meta.dates_semis, n = p.length, f = fenetre(lieu, etat.culture, etat.profil);
+  const W = 980, H = 300, m = {l:46, r:14, t:14, b:34}, x = i => m.l + i*(W-m.l-m.r)/(n-1), y = v => m.t + (1-v)*(H-m.t-m.b);
+  const s = svgBox(W, H);
+  f.autres.forEach(([a, b]) => el("rect", {x:x(a), y:m.t, width:Math.max(2, x(b)-x(a)), height:H-m.t-m.b, fill:"color-mix(in srgb,var(--leaf) 9%,transparent)"}, s));
+  if (f.i0 != null) el("rect", {x:x(f.i0), y:m.t, width:Math.max(2, x(f.i1)-x(f.i0)), height:H-m.t-m.b, fill:`color-mix(in srgb,var(${f.ok ? "--leaf" : "--ochre"}) 20%,transparent)`}, s);
+  [0,.2,.4,.6,.8,1].forEach(v => { el("line", {x1:m.l, x2:W-m.r, y1:y(v), y2:y(v), class:"axis", "stroke-dasharray": v === .8 ? "4 3" : null || ""}, s); const t = el("text", {x:m.l-6, y:y(v)+4, "text-anchor":"end"}, s); t.textContent = fmtN(v*100) + " %"; });
+  lab.forEach((d,i) => { if (d.startsWith("01/") || d.startsWith("15/")){ el("line", {x1:x(i), x2:x(i), y1:H-m.b, y2:H-m.b+4, class:"axis"}, s); const t = el("text", {x:x(i), y:H-m.b+17, "text-anchor":"middle"}, s); t.textContent = d; } });
+  const path = arr => arr.map((v,i) => (i ? "L" : "M") + x(i).toFixed(1) + " " + y(v ?? 0).toFixed(1)).join("");
+  el("path", {d:path(dm), fill:"none", stroke:"var(--water)", "stroke-width":2, "stroke-dasharray":"5 3"}, s);
+  el("path", {d:path(p), fill:"none", stroke:"var(--leaf)", "stroke-width":2.6}, s);
+  const curseur = el("line", {y1:m.t, y2:H-m.b, stroke:"var(--muted)", "stroke-width":1, opacity:0}, s);
+  const zone = el("rect", {x:m.l, y:m.t, width:W-m.l-m.r, height:H-m.t-m.b, fill:"transparent"}, s);
+  zone.addEventListener("mousemove", e => { const r = s.getBoundingClientRect(), xx = (e.clientX - r.left)*W/r.width, i = Math.max(0, Math.min(n-1, Math.round((xx-m.l)/(W-m.l-m.r)*(n-1))));
+    curseur.setAttribute("x1", x(i)); curseur.setAttribute("x2", x(i)); curseur.setAttribute("opacity", .6);
+    tip(e, `<strong>Semis le ${lab[i]}</strong><br>réussite : ${fmtN(p[i]*100)} %<br>saison installée : ${fmtN(dm[i]*100)} % des années`); });
+  zone.addEventListener("mouseleave", e => { curseur.setAttribute("opacity", 0); tip(e, null); });
+  $("#cal").replaceChildren(s);
+}
+
+function couleur(t){ // interpolation entre --c0 et --c1
+  const cs = getComputedStyle(document.documentElement), a = hex(cs.getPropertyValue("--c0")), b = hex(cs.getPropertyValue("--c1"));
+  return `rgb(${a.map((v,i) => Math.round(v + (b[i]-v)*t)).join(",")})`;
+}
+function hex(h){ h = h.trim().replace("#",""); return [0,2,4].map(i => parseInt(h.slice(i,i+2),16)); }
+function divergente(t){ const cs = getComputedStyle(document.documentElement); const pos = hex(cs.getPropertyValue("--c1").trim()), neg = [180,83,42], mid = hex(cs.getPropertyValue("--c0").trim());
+  const b = t >= 0 ? pos : neg, a = Math.min(1, Math.abs(t)); return `rgb(${mid.map((v,i) => Math.round(v + (b[i]-v)*a)).join(",")})`; }
+
+function valCarte(pt, k){
+  const P = D.points[pt];
+  if (k === "fenetre"){ const f = fenetre(P, etat.culture, etat.profil); return f.i0 != null ? D.meta.doy_semis[f.i0] : null; }
+  if (k.startsWith("t_")){ const s = P.stats[k.slice(2)]; return s.sen; }
+  if (k === "demarrage") return quart(P.onset[etat.profil]).med;
+  return ["demarrage","fin"].includes(k) ? P.stats[k].med : P.stats[k].moy;
+}
+function rendreCarte(){
+  const k = etat.carte, pts = Object.keys(D.points).sort((a,b) => num(a)-num(b));
+  const lats = pts.map(p => D.points[p].lat), lons = pts.map(p => D.points[p].lon);
+  const la0 = Math.min(...lats)-.3, la1 = Math.max(...lats)+.3, lo0 = Math.min(...lons)-.35, lo1 = Math.max(...lons)+.35, kx = Math.cos(10*Math.PI/180);
+  const W = 560, H = Math.round(W*(la1-la0)/((lo1-lo0)*kx)), X = lo => (lo-lo0)/(lo1-lo0)*W, Y = la => (la1-la)/(la1-la0)*H;
+  const s = svgBox(W, H);
+  const defs = el("defs", {}, s), cp = el("clipPath", {id:"cadre"}, defs); el("rect", {x:0, y:0, width:W, height:H}, cp);
+  const g = el("g", {"clip-path":"url(#cadre)"}, s);
+  D.contours.forEach(c => { c.anneaux.forEach(a => el("path", {d:a.map((q,i) => (i?"L":"M")+X(q[0]).toFixed(1)+" "+Y(q[1]).toFixed(1)).join("")+"Z", fill:"none", stroke:"var(--line)", "stroke-width":1.2}, g));
+    const [cx, cy] = c.centre; if (cx > lo0 && cx < lo1 && cy > la0 && cy < la1){ const t = el("text", {x:X(cx), y:Y(cy), "text-anchor":"middle", style:"font-size:12px;opacity:.75;font-style:italic"}, g); t.textContent = c.nom; } });
+  const vals = pts.map(p => valCarte(p, k)), ok = vals.filter(v => v != null), vmin = Math.min(...ok), vmax = Math.max(...ok);
+  const tend = k.startsWith("t_"), lim = Math.max(...ok.map(Math.abs)) || 1, base = tend ? k.slice(2) : k;
+  const inverse = ["demarrage","fenetre","pauses_7","faux_departs","t_demarrage"].includes(k);
+  pts.forEach((p,i) => {
+    const P = D.points[p], v = vals[i]; let fill, rr = 13, sw = 1;
+    if (v == null) fill = "var(--line)";
+    else if (tend){ const sg = (inverse ? -1 : 1) * v / lim; fill = divergente(sg); if ((P.stats[base].p ?? 1) < .05){ rr = 17; sw = 2.6; } }
+    else { const t = vmax > vmin ? (v - vmin)/(vmax - vmin) : .5; fill = couleur(inverse ? 1 - t : t); }
+    const sel = etat.lieu === p;
+    const c = el("circle", {cx:X(P.lon), cy:Y(P.lat), r:rr + (sel ? 3 : 0), fill, stroke:sel ? "var(--laterite)" : "var(--ink)", "stroke-width":sel ? 3.2 : sw, tabindex:0, role:"button", "aria-label":p, style:"cursor:pointer"}, s);
+    const t = el("text", {x:X(P.lon), y:Y(P.lat)-rr-5, "text-anchor":"middle", style:"font-size:10px"}, s); t.textContent = p;
+    const fmtv = v == null ? "–" : tend ? `${v > 0 ? "+" : ""}${fmtN(v, 1)} ${unite(base) === "date" ? "j" : unite(base)} / décennie (p = ${fmtN(P.stats[base].p, 2)})` : (k === "fenetre" || unite(base) === "date") ? jm(v) : valeur(base, v);
+    c.addEventListener("mousemove", e => tip(e, `<strong>${p}</strong> — ${P.region}<br>${CARTE_OPTS.find(o => o[0] === k)[1]} : ${fmtv}`));
+    c.addEventListener("mouseleave", e => tip(e, null));
+    const choisir = () => { etat.lieu = p; $("#lieu").value = p; tout(); };
+    c.addEventListener("click", choisir); c.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " "){ e.preventDefault(); choisir(); } });
+  });
+  $("#carte").replaceChildren(s);
+  const fv = v => tend ? `${v > 0 ? "+" : ""}${fmtN(v,1)}` : (k === "fenetre" || unite(base) === "date") ? jm(v) : fmtN(v, ["faux_departs","pauses_7"].includes(k) ? 2 : 0);
+  $("#carte-leg").innerHTML = tend
+    ? `<span><i style="background:${divergente(-1)}"></i>défavorable</span><span><i style="background:${divergente(0)}"></i>stable</span><span><i style="background:${divergente(1)}"></i>favorable</span><span>min ${fv(Math.min(...ok))} · max ${fv(Math.max(...ok))} par décennie</span>`
+    : `<span><i style="background:${couleur(inverse ? 1 : 0)}"></i>${fv(vmin)}</span><span><i style="background:${couleur(.5)}"></i></span><span><i style="background:${couleur(inverse ? 0 : 1)}"></i>${fv(vmax)}</span>${k === "fenetre" ? `<span>(${D.meta.cultures[etat.culture]}, ${PROFILS[etat.profil].toLowerCase()})</span>` : ""}`;
+}
+
+function rendreRegime(){
+  const m = L().mensuel, tot = m.reduce((a,b) => a+b, 0), W = 520, H = 250, mg = {l:40, r:8, t:20, b:26}, bw = (W-mg.l-mg.r)/12, vmax = Math.max(...m)*1.15;
+  const s = svgBox(W, H), y = v => mg.t + (1 - v/vmax)*(H-mg.t-mg.b);
+  [0,100,200,300].filter(v => v < vmax).forEach(v => { el("line", {x1:mg.l, x2:W-mg.r, y1:y(v), y2:y(v), class:"axis"}, s); const t = el("text", {x:mg.l-5, y:y(v)+4, "text-anchor":"end"}, s); t.textContent = v; });
+  const st = L().stats, d0 = st.demarrage.med, d1 = st.fin.med, xm = j => mg.l + (j/30.44)*bw;
+  el("rect", {x:xm(d0), y:mg.t, width:xm(d1)-xm(d0), height:H-mg.t-mg.b, fill:"color-mix(in srgb,var(--ochre) 14%,transparent)"}, s);
+  "JFMAMJJASOND".split("").forEach((l,i) => {
+    const r = el("rect", {x:mg.l + i*bw + 3, y:y(m[i]), width:bw-6, height:H-mg.b-y(m[i]), rx:2, fill:"var(--water)"}, s);
+    r.addEventListener("mousemove", e => tip(e, `<strong>${MOISL[i]}</strong><br>${fmtN(m[i])} mm · ${fmtN(100*m[i]/tot,1)} % de l'année`)); r.addEventListener("mouseleave", e => tip(e, null));
+    const t = el("text", {x:mg.l + i*bw + bw/2, y:H-mg.b+15, "text-anchor":"middle"}, s); t.textContent = l;
+    if (m[i]/tot > .04){ const u = el("text", {x:mg.l + i*bw + bw/2, y:y(m[i])-4, "text-anchor":"middle", style:"font-size:10px"}, s); u.textContent = fmtN(100*m[i]/tot) + "%"; }
+  });
+  $("#regime").replaceChildren(s);
+  const jjas = (m[5]+m[6]+m[7]+m[8])/tot*100;
+  $("#regime-sub").textContent = `Pluie mensuelle moyenne (mm) et contribution à l'année. ${fmtN(tot)} mm par an, dont ${fmtN(jjas)} % de juin à septembre. Bande : saison médiane du ${jm(d0)} au ${jm(d1)}.`;
+}
+
+function rendreEvolution(){
+  const k = etat.evo, lieu = L(), an = D.meta.annees;
+  let ser = k === "demarrage" ? lieu.onset[etat.profil] : k === "faux_departs" ? lieu.faux[etat.profil] : lieu.series[k];
+  const st = (k === "demarrage" || k === "faux_departs") && etat.profil !== "standard" ? null : lieu.stats[k];
+  const ok = ser.filter(v => v != null), vmin = Math.min(...ok), vmax = Math.max(...ok), pad = (vmax - vmin)*.12 || 1;
+  const W = 980, H = 280, m = {l:56, r:12, t:12, b:28}, x = i => m.l + (i+.5)*(W-m.l-m.r)/an.length, y = v => m.t + (1 - (v-(vmin-pad))/((vmax+pad)-(vmin-pad)))*(H-m.t-m.b);
+  const s = svgBox(W, H), date = unite(k) === "date";
+  for (let i = 0; i <= 4; i++){ const v = vmin - pad + i*((vmax+pad)-(vmin-pad))/4; el("line", {x1:m.l, x2:W-m.r, y1:y(v), y2:y(v), class:"axis"}, s); const t = el("text", {x:m.l-6, y:y(v)+4, "text-anchor":"end"}, s); t.textContent = date ? jm(v) : fmtN(v, vmax < 5 ? 1 : 0); }
+  an.forEach((a,i) => { if (a % 5 === 0){ const t = el("text", {x:x(i), y:H-m.b+16, "text-anchor":"middle"}, s); t.textContent = a; } });
+  const moy = ok.reduce((a,b) => a+b, 0)/ok.length;
+  el("line", {x1:m.l, x2:W-m.r, y1:y(moy), y2:y(moy), stroke:"var(--muted)", "stroke-dasharray":"3 3"}, s);
+  el("path", {d:ser.map((v,i) => v == null ? "" : `${i && ser[i-1] != null ? "L" : "M"}${x(i).toFixed(1)} ${y(v).toFixed(1)}`).join(""), fill:"none", stroke:"var(--leaf)", "stroke-width":1.6}, s);
+  ser.forEach((v,i) => { if (v == null) return; const c = el("circle", {cx:x(i), cy:y(v), r:3.6, fill:"var(--leaf)"}, s);
+    c.addEventListener("mousemove", e => tip(e, `<strong>${an[i]}</strong><br>${D.meta.parametres[k].nom} : ${date ? jm(v) : valeur(k, v)}`)); c.addEventListener("mouseleave", e => tip(e, null)); });
+  let txt = `${D.meta.parametres[k].nom} — ${etat.lieu === "zone" ? "moyenne des 25 points" : etat.lieu}. Moyenne ${date ? jm(moy) : valeur(k, moy)} (pointillés).`;
+  if (st && st.sen != null){
+    const med = quart(ok).med, c0 = (an.length-1)/2, sl = st.sen/10;
+    el("line", {x1:x(0), x2:x(an.length-1), y1:y(med - sl*c0), y2:y(med + sl*c0), stroke:"var(--laterite)", "stroke-width":2}, s);
+    const sig = st.p < .05;
+    txt += ` Tendance (Sen) ${st.sen > 0 ? "+" : ""}${fmtN(st.sen, 2)} ${date ? "j" : unite(k)} par décennie, p = ${fmtN(st.p, 3)} (${sig ? "significative" : "non significative"}). Rupture la plus probable (Pettitt) : ${st.rupture} (p = ${fmtN(st.p_rupture, 2)}).`;
+    txt += ` 1983–2003 : ${date ? jm(st.p1) : valeur(k, st.p1)} ; 2004–2024 : ${date ? jm(st.p2) : valeur(k, st.p2)}.`;
+  } else if (k === "demarrage" || k === "faux_departs") txt += ` (Seuil ${D.meta.profils[etat.profil]} mm ; tendance calculée pour le seuil standard.)`;
+  $("#evo").replaceChildren(s); $("#evo-sub").textContent = txt;
+}
+
+function rendreTableau(){
+  const st = L().stats, rows = Object.keys(D.meta.parametres).map(k => {
+    const s = st[k], date = unite(k) === "date", f = v => date ? jm(v) : valeur(k, v), sig = s.p != null && s.p < .05;
+    return `<tr><td>${D.meta.parametres[k].nom}</td><td class="num">${f(date ? s.med : s.moy)}</td><td class="num">${f(s.q1)} – ${f(s.q3)}</td><td class="num">${f(s.p1)}</td><td class="num">${f(s.p2)}</td>
+      <td class="num ${sig ? "sig" : ""}">${s.sen == null ? "–" : (s.sen >= .005 ? "+" : "") + fmtN(s.sen, Math.abs(s.sen) < 1 ? 2 : 1) + (date ? " j" : "")}</td><td class="num ${sig ? "sig" : ""}">${s.p == null ? "–" : fmtN(s.p, 3)}</td><td class="num">${s.rupture ?? "–"}</td></tr>`; }).join("");
+  $("#tab").innerHTML = `<thead><tr><th>Paramètre</th><th>Moyenne / médiane</th><th>Q1 – Q3</th><th>1983–2003</th><th>2004–2024</th><th>Tendance / décennie</th><th>p</th><th>Rupture</th></tr></thead><tbody>${rows}</tbody>`;
+}
+
+function tout(){ rendreVerdict(); rendreCalendrier(); rendreCarte(); rendreRegime(); rendreEvolution(); rendreTableau();
+  document.querySelectorAll("#culture button").forEach(b => b.setAttribute("aria-pressed", b.dataset.v === etat.culture));
+  document.querySelectorAll("#profil button").forEach(b => b.setAttribute("aria-pressed", b.dataset.v === etat.profil)); }
+
+function seg(id, opts, cle){ const box = $(id); Object.entries(opts).forEach(([v, l]) => { const b = document.createElement("button"); b.type = "button"; b.dataset.v = v; b.textContent = l; b.onclick = () => { etat[cle] = v; tout(); }; box.appendChild(b); }); }
+
+fetch("donnees_app.json").then(r => r.json()).then(d => {
+  D = d;
+  const sel = $("#lieu"); sel.add(new Option("Toute la zone (25 points)", "zone"));
+  Object.keys(D.points).sort((a,b) => num(a)-num(b)).forEach(p => { const P = D.points[p]; sel.add(new Option(`${p} — ${P.region} (${fmtN(P.lat,2)}° N ; ${fmtN(-P.lon,2)}° O)`, p)); });
+  sel.onchange = () => { etat.lieu = sel.value; tout(); };
+  seg("#culture", D.meta.cultures, "culture"); seg("#profil", PROFILS, "profil");
+  const cp = $("#carte-param"); CARTE_OPTS.forEach(([v,l]) => cp.add(new Option(l, v))); cp.onchange = () => { etat.carte = cp.value; rendreCarte(); };
+  const ep = $("#evo-param"); Object.entries(D.meta.parametres).forEach(([v,o]) => ep.add(new Option(o.nom, v))); ep.onchange = () => { etat.evo = ep.value; rendreEvolution(); };
+  $("#sources").innerHTML = `Sources : pluie ${D.meta.sources.pluie} ; ETo ${D.meta.sources.eto} ; sol ${D.meta.sources.sol} ; limites ${D.meta.sources.limites}.`;
+  $("#pied").textContent = `Données ${D.meta.periode[0]}–${D.meta.periode[1]} · calcul du ${D.meta.genere_le}.`;
+  tout();
+  matchMedia("(prefers-color-scheme: dark)").addEventListener("change", tout);
+}).catch(e => { $("#verdict").innerHTML = `<div class="tile"><strong>Données introuvables.</strong><span class="small">Ouvrez la page depuis un serveur web (GitHub Pages ou « python -m http.server »). ${e}</span></div>`; });
+</script>
+</body>
+</html>

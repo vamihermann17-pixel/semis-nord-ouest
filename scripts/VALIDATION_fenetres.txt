@@ -1,0 +1,29 @@
+Fenêtres de semis CHIRPS vs TAMSAT (mêmes règles que la page), 1983–2024
+
+Zone (moyenne des 25 points) :
+  mais   precoce       CHIRPS fenêtre 02/05→31/07 max 93 %               TAMSAT fenêtre 03/05→04/08 max 99 %               écart moyen proba 8.3 pts
+  mais   standard      CHIRPS fenêtre 24/05→31/07 max 93 %               TAMSAT fenêtre 20/05→04/08 max 99 %               écart moyen proba 8.3 pts
+  mais   prudent       CHIRPS fenêtre 05/06→31/07 max 93 %               TAMSAT fenêtre 15/06→04/08 max 99 %               écart moyen proba 8.3 pts
+  mais   tres_prudent  CHIRPS fenêtre 24/06→31/07 max 93 %               TAMSAT fenêtre 01/07→04/08 max 99 %               écart moyen proba 8.3 pts
+  riz    precoce       CHIRPS fenêtre 02/05→18/07 max 94 %               TAMSAT fenêtre 03/05→24/07 max 99 %               écart moyen proba 8.2 pts
+  riz    standard      CHIRPS fenêtre 24/05→18/07 max 94 %               TAMSAT fenêtre 20/05→24/07 max 99 %               écart moyen proba 8.2 pts
+  riz    prudent       CHIRPS fenêtre 05/06→18/07 max 94 %               TAMSAT fenêtre 15/06→24/07 max 99 %               écart moyen proba 8.2 pts
+  riz    tres_prudent  CHIRPS fenêtre 24/06→18/07 max 94 %               TAMSAT fenêtre 01/07→24/07 max 99 %               écart moyen proba 8.2 pts
+  coton  precoce       CHIRPS fenêtre 02/05→06/06 max 93 %               TAMSAT fenêtre 03/05→14/06 max 99 %               écart moyen proba 5.8 pts
+  coton  standard      CHIRPS fenêtre 24/05→06/06 max 88 %               TAMSAT fenêtre 20/05→14/06 max 99 %               écart moyen proba 5.8 pts
+  coton  prudent       CHIRPS fenêtre 05/06→06/06 max 81 %               TAMSAT moins risquée 28/05→08/06 max 98 %         écart moyen proba 5.8 pts
+  coton  tres_prudent  CHIRPS moins risquée 02/06→08/06 max 83 %         TAMSAT moins risquée 19/06→20/06 max 68 %         écart moyen proba 5.8 pts
+
+25 points — écarts TAMSAT − CHIRPS (médiane [min ; max]) :
+  mais   precoce       début -5 [-71 ; +5]      j  fin +3 [+2 ; +110]     j  réussite max +2 [+0 ; +15]      pts  fenêtre ≥ 80 % : CHIRPS 25/25, TAMSAT 25/25  écart moyen proba 8.4 pts
+  mais   standard      début -2 [-49 ; +15]     j  fin +3 [+2 ; +110]     j  réussite max +2 [+0 ; +17]      pts  fenêtre ≥ 80 % : CHIRPS 25/25, TAMSAT 25/25  écart moyen proba 8.4 pts
+  mais   prudent       début +6 [-46 ; +24]     j  fin +3 [+2 ; +73]      j  réussite max +2 [+0 ; +15]      pts  fenêtre ≥ 80 % : CHIRPS 23/25, TAMSAT 25/25  écart moyen proba 8.4 pts
+  mais   tres_prudent  début +9 [-22 ; +22]     j  fin +3 [+2 ; +28]      j  réussite max +3 [+0 ; +19]      pts  fenêtre ≥ 80 % : CHIRPS 23/25, TAMSAT 25/25  écart moyen proba 8.4 pts
+  riz    precoce       début -4 [-61 ; +11]     j  fin +5 [+2 ; +90]      j  réussite max +2 [+0 ; +19]      pts  fenêtre ≥ 80 % : CHIRPS 24/25, TAMSAT 25/25  écart moyen proba 8.3 pts
+  riz    standard      début -2 [-44 ; +28]     j  fin +5 [+2 ; +89]      j  réussite max +2 [+0 ; +19]      pts  fenêtre ≥ 80 % : CHIRPS 24/25, TAMSAT 25/25  écart moyen proba 8.3 pts
+  riz    prudent       début +6 [-18 ; +51]     j  fin +5 [+2 ; +88]      j  réussite max +2 [+0 ; +20]      pts  fenêtre ≥ 80 % : CHIRPS 24/25, TAMSAT 25/25  écart moyen proba 8.3 pts
+  riz    tres_prudent  début +10 [-4 ; +33]     j  fin +5 [+2 ; +38]      j  réussite max +2 [-1 ; +25]      pts  fenêtre ≥ 80 % : CHIRPS 23/25, TAMSAT 25/25  écart moyen proba 8.3 pts
+  coton  precoce       début -4 [-10 ; +11]     j  fin +7 [+2 ; +67]      j  réussite max +5 [+0 ; +13]      pts  fenêtre ≥ 80 % : CHIRPS 24/25, TAMSAT 25/25  écart moyen proba 5.9 pts
+  coton  standard      début -1 [-11 ; +28]     j  fin +7 [+2 ; +45]      j  réussite max +7 [-3 ; +18]      pts  fenêtre ≥ 80 % : CHIRPS 24/25, TAMSAT 25/25  écart moyen proba 5.9 pts
+  coton  prudent       début +7 [-7 ; +51]      j  fin +8 [-3 ; +39]      j  réussite max +8 [-29 ; +17]     pts  fenêtre ≥ 80 % : CHIRPS 12/25, TAMSAT 15/25  écart moyen proba 5.9 pts
+  coton  tres_prudent  début +18 [+3 ; +25]     j  fin +12 [-3 ; +25]     j  réussite max -12 [-80 ; +19]    pts  fenêtre ≥ 80 % : CHIRPS 2/25, TAMSAT 3/25  écart moyen proba 5.9 pts

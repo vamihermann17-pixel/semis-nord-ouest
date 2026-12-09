@@ -1,0 +1,7469 @@
+{
+ "lieux": {
+  "zone": {
+   "mais_precoce": {
+    "chirps": {
+     "ok": true,
+     "debut": "02/05",
+     "fin": "31/07",
+     "pmax": 0.932,
+     "pmin": 0.801,
+     "i0": 31,
+     "i1": 121,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "03/05",
+     "fin": "04/08",
+     "pmax": 0.991,
+     "pmin": 0.806,
+     "i0": 32,
+     "i1": 125,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.0830914205447352
+   },
+   "mais_standard": {
+    "chirps": {
+     "ok": true,
+     "debut": "24/05",
+     "fin": "31/07",
+     "pmax": 0.932,
+     "pmin": 0.801,
+     "i0": 53,
+     "i1": 121,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "20/05",
+     "fin": "04/08",
+     "pmax": 0.991,
+     "pmin": 0.806,
+     "i0": 49,
+     "i1": 125,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.0830914205447352
+   },
+   "mais_prudent": {
+    "chirps": {
+     "ok": true,
+     "debut": "05/06",
+     "fin": "31/07",
+     "pmax": 0.932,
+     "pmin": 0.801,
+     "i0": 65,
+     "i1": 121,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "15/06",
+     "fin": "04/08",
+     "pmax": 0.991,
+     "pmin": 0.806,
+     "i0": 75,
+     "i1": 125,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.0830914205447352
+   },
+   "mais_tres_prudent": {
+    "chirps": {
+     "ok": true,
+     "debut": "24/06",
+     "fin": "31/07",
+     "pmax": 0.932,
+     "pmin": 0.801,
+     "i0": 84,
+     "i1": 121,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "01/07",
+     "fin": "04/08",
+     "pmax": 0.991,
+     "pmin": 0.806,
+     "i0": 91,
+     "i1": 125,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.0830914205447352
+   },
+   "riz_precoce": {
+    "chirps": {
+     "ok": true,
+     "debut": "02/05",
+     "fin": "18/07",
+     "pmax": 0.937,
+     "pmin": 0.808,
+     "i0": 31,
+     "i1": 108,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "03/05",
+     "fin": "24/07",
+     "pmax": 0.992,
+     "pmin": 0.822,
+     "i0": 32,
+     "i1": 114,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.08214607004849771
+   },
+   "riz_standard": {
+    "chirps": {
+     "ok": true,
+     "debut": "24/05",
+     "fin": "18/07",
+     "pmax": 0.937,
+     "pmin": 0.808,
+     "i0": 53,
+     "i1": 108,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "20/05",
+     "fin": "24/07",
+     "pmax": 0.991,
+     "pmin": 0.822,
+     "i0": 49,
+     "i1": 114,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.08214607004849771
+   },
+   "riz_prudent": {
+    "chirps": {
+     "ok": true,
+     "debut": "05/06",
+     "fin": "18/07",
+     "pmax": 0.937,
+     "pmin": 0.808,
+     "i0": 65,
+     "i1": 108,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "15/06",
+     "fin": "24/07",
+     "pmax": 0.991,
+     "pmin": 0.822,
+     "i0": 75,
+     "i1": 114,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.08214607004849771
+   },
+   "riz_tres_prudent": {
+    "chirps": {
+     "ok": true,
+     "debut": "24/06",
+     "fin": "18/07",
+     "pmax": 0.937,
+     "pmin": 0.808,
+     "i0": 84,
+     "i1": 108,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "01/07",
+     "fin": "24/07",
+     "pmax": 0.991,
+     "pmin": 0.822,
+     "i0": 91,
+     "i1": 114,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.08214607004849771
+   },
+   "coton_precoce": {
+    "chirps": {
+     "ok": true,
+     "debut": "02/05",
+     "fin": "06/06",
+     "pmax": 0.932,
+     "pmin": 0.805,
+     "i0": 31,
+     "i1": 66,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "03/05",
+     "fin": "14/06",
+     "pmax": 0.993,
+     "pmin": 0.825,
+     "i0": 32,
+     "i1": 74,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.058420640620920734
+   },
+   "coton_standard": {
+    "chirps": {
+     "ok": true,
+     "debut": "24/05",
+     "fin": "06/06",
+     "pmax": 0.879,
+     "pmin": 0.805,
+     "i0": 53,
+     "i1": 66,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "20/05",
+     "fin": "14/06",
+     "pmax": 0.99,
+     "pmin": 0.825,
+     "i0": 49,
+     "i1": 74,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.058420640620920734
+   },
+   "coton_prudent": {
+    "chirps": {
+     "ok": true,
+     "debut": "05/06",
+     "fin": "06/06",
+     "pmax": 0.814,
+     "pmin": 0.805,
+     "i0": 65,
+     "i1": 66,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": false,
+     "debut": "28/05",
+     "fin": "08/06",
+     "pmax": 0.982,
+     "pmin": 0.935,
+     "i0": 57,
+     "i1": 68,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.058420640620920734
+   },
+   "coton_tres_prudent": {
+    "chirps": {
+     "ok": false,
+     "debut": "02/06",
+     "fin": "08/06",
+     "pmax": 0.829,
+     "pmin": 0.78,
+     "i0": 62,
+     "i1": 68,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": false,
+     "debut": "19/06",
+     "fin": "20/06",
+     "pmax": 0.675,
+     "pmin": 0.64,
+     "i0": 79,
+     "i1": 80,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.058420640620920734
+   }
+  },
+  "P1": {
+   "mais_precoce": {
+    "chirps": {
+     "ok": true,
+     "debut": "23/06",
+     "fin": "24/07",
+     "pmax": 0.965,
+     "pmin": 0.813,
+     "i0": 83,
+     "i1": 114,
+     "autres": [
+      [
+       "09/05",
+       "08/06"
+      ]
+     ]
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "07/05",
+     "fin": "31/07",
+     "pmax": 1.0,
+     "pmin": 0.833,
+     "i0": 36,
+     "i1": 121,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.09122903413286228
+   },
+   "mais_standard": {
+    "chirps": {
+     "ok": true,
+     "debut": "23/06",
+     "fin": "24/07",
+     "pmax": 0.965,
+     "pmin": 0.813,
+     "i0": 83,
+     "i1": 114,
+     "autres": [
+      [
+       "30/05",
+       "08/06"
+      ]
+     ]
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "22/05",
+     "fin": "31/07",
+     "pmax": 1.0,
+     "pmin": 0.833,
+     "i0": 51,
+     "i1": 121,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.09122903413286228
+   },
+   "mais_prudent": {
+    "chirps": {
+     "ok": true,
+     "debut": "23/06",
+     "fin": "24/07",
+     "pmax": 0.965,
+     "pmin": 0.813,
+     "i0": 83,
+     "i1": 114,
+     "autres": [
+      [
+       "02/06",
+       "08/06"
+      ]
+     ]
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "21/06",
+     "fin": "31/07",
+     "pmax": 1.0,
+     "pmin": 0.833,
+     "i0": 81,
+     "i1": 121,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.09122903413286228
+   },
+   "mais_tres_prudent": {
+    "chirps": {
+     "ok": true,
+     "debut": "23/06",
+     "fin": "24/07",
+     "pmax": 0.965,
+     "pmin": 0.813,
+     "i0": 83,
+     "i1": 114,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "30/06",
+     "fin": "31/07",
+     "pmax": 1.0,
+     "pmin": 0.833,
+     "i0": 90,
+     "i1": 121,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.09122903413286228
+   },
+   "riz_precoce": {
+    "chirps": {
+     "ok": true,
+     "debut": "09/05",
+     "fin": "17/07",
+     "pmax": 0.965,
+     "pmin": 0.79,
+     "i0": 38,
+     "i1": 107,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "07/05",
+     "fin": "21/07",
+     "pmax": 0.99,
+     "pmin": 0.833,
+     "i0": 36,
+     "i1": 111,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.07570800918139849
+   },
+   "riz_standard": {
+    "chirps": {
+     "ok": true,
+     "debut": "08/06",
+     "fin": "17/07",
+     "pmax": 0.965,
+     "pmin": 0.8,
+     "i0": 68,
+     "i1": 107,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "22/05",
+     "fin": "21/07",
+     "pmax": 0.99,
+     "pmin": 0.833,
+     "i0": 51,
+     "i1": 111,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.07570800918139849
+   },
+   "riz_prudent": {
+    "chirps": {
+     "ok": true,
+     "debut": "08/06",
+     "fin": "17/07",
+     "pmax": 0.965,
+     "pmin": 0.8,
+     "i0": 68,
+     "i1": 107,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "21/06",
+     "fin": "21/07",
+     "pmax": 0.99,
+     "pmin": 0.833,
+     "i0": 81,
+     "i1": 111,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.07570800918139849
+   },
+   "riz_tres_prudent": {
+    "chirps": {
+     "ok": true,
+     "debut": "22/06",
+     "fin": "17/07",
+     "pmax": 0.965,
+     "pmin": 0.805,
+     "i0": 82,
+     "i1": 107,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "30/06",
+     "fin": "21/07",
+     "pmax": 0.99,
+     "pmin": 0.833,
+     "i0": 90,
+     "i1": 111,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.07570800918139849
+   },
+   "coton_precoce": {
+    "chirps": {
+     "ok": true,
+     "debut": "09/05",
+     "fin": "30/05",
+     "pmax": 0.927,
+     "pmin": 0.802,
+     "i0": 38,
+     "i1": 59,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "07/05",
+     "fin": "10/06",
+     "pmax": 0.983,
+     "pmin": 0.827,
+     "i0": 36,
+     "i1": 70,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.06368790544794277
+   },
+   "coton_standard": {
+    "chirps": {
+     "ok": true,
+     "debut": "30/05",
+     "fin": "30/05",
+     "pmax": 0.802,
+     "pmin": 0.802,
+     "i0": 59,
+     "i1": 59,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "22/05",
+     "fin": "10/06",
+     "pmax": 0.983,
+     "pmin": 0.827,
+     "i0": 51,
+     "i1": 70,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.06368790544794277
+   },
+   "coton_prudent": {
+    "chirps": {
+     "ok": false,
+     "debut": "25/05",
+     "fin": "29/05",
+     "pmax": 0.857,
+     "pmin": 0.814,
+     "i0": 54,
+     "i1": 58,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": false,
+     "debut": "01/06",
+     "fin": "06/06",
+     "pmax": 0.956,
+     "pmin": 0.917,
+     "i0": 61,
+     "i1": 66,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.06368790544794277
+   },
+   "coton_tres_prudent": {
+    "chirps": {
+     "ok": false,
+     "debut": "31/05",
+     "fin": "03/06",
+     "pmax": 0.786,
+     "pmin": 0.743,
+     "i0": 60,
+     "i1": 63,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": false,
+     "debut": "18/06",
+     "fin": "19/06",
+     "pmax": 0.525,
+     "pmin": 0.484,
+     "i0": 78,
+     "i1": 79,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.06368790544794277
+   }
+  },
+  "P2": {
+   "mais_precoce": {
+    "chirps": {
+     "ok": true,
+     "debut": "15/05",
+     "fin": "30/07",
+     "pmax": 0.983,
+     "pmin": 0.811,
+     "i0": 44,
+     "i1": 120,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "08/05",
+     "fin": "01/08",
+     "pmax": 1.0,
+     "pmin": 0.821,
+     "i0": 37,
+     "i1": 122,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.04806589993331352
+   },
+   "mais_standard": {
+    "chirps": {
+     "ok": true,
+     "debut": "25/05",
+     "fin": "30/07",
+     "pmax": 0.983,
+     "pmin": 0.811,
+     "i0": 54,
+     "i1": 120,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "22/05",
+     "fin": "01/08",
+     "pmax": 1.0,
+     "pmin": 0.821,
+     "i0": 51,
+     "i1": 122,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.04806589993331352
+   },
+   "mais_prudent": {
+    "chirps": {
+     "ok": true,
+     "debut": "04/06",
+     "fin": "30/07",
+     "pmax": 0.983,
+     "pmin": 0.811,
+     "i0": 64,
+     "i1": 120,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "16/06",
+     "fin": "01/08",
+     "pmax": 1.0,
+     "pmin": 0.821,
+     "i0": 76,
+     "i1": 122,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.04806589993331352
+   },
+   "mais_tres_prudent": {
+    "chirps": {
+     "ok": true,
+     "debut": "22/06",
+     "fin": "30/07",
+     "pmax": 0.983,
+     "pmin": 0.811,
+     "i0": 82,
+     "i1": 120,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "03/07",
+     "fin": "01/08",
+     "pmax": 1.0,
+     "pmin": 0.821,
+     "i0": 93,
+     "i1": 122,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.04806589993331352
+   },
+   "riz_precoce": {
+    "chirps": {
+     "ok": true,
+     "debut": "15/05",
+     "fin": "19/07",
+     "pmax": 0.976,
+     "pmin": 0.832,
+     "i0": 44,
+     "i1": 109,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "08/05",
+     "fin": "22/07",
+     "pmax": 0.998,
+     "pmin": 0.817,
+     "i0": 37,
+     "i1": 112,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.04467004577882257
+   },
+   "riz_standard": {
+    "chirps": {
+     "ok": true,
+     "debut": "25/05",
+     "fin": "19/07",
+     "pmax": 0.976,
+     "pmin": 0.832,
+     "i0": 54,
+     "i1": 109,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "22/05",
+     "fin": "22/07",
+     "pmax": 0.998,
+     "pmin": 0.817,
+     "i0": 51,
+     "i1": 112,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.04467004577882257
+   },
+   "riz_prudent": {
+    "chirps": {
+     "ok": true,
+     "debut": "04/06",
+     "fin": "19/07",
+     "pmax": 0.976,
+     "pmin": 0.832,
+     "i0": 64,
+     "i1": 109,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "16/06",
+     "fin": "22/07",
+     "pmax": 0.998,
+     "pmin": 0.817,
+     "i0": 76,
+     "i1": 112,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.04467004577882257
+   },
+   "riz_tres_prudent": {
+    "chirps": {
+     "ok": true,
+     "debut": "22/06",
+     "fin": "19/07",
+     "pmax": 0.976,
+     "pmin": 0.832,
+     "i0": 82,
+     "i1": 109,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "03/07",
+     "fin": "22/07",
+     "pmax": 0.998,
+     "pmin": 0.817,
+     "i0": 93,
+     "i1": 112,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.04467004577882257
+   },
+   "coton_precoce": {
+    "chirps": {
+     "ok": true,
+     "debut": "15/05",
+     "fin": "09/06",
+     "pmax": 0.898,
+     "pmin": 0.803,
+     "i0": 44,
+     "i1": 69,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "08/05",
+     "fin": "11/06",
+     "pmax": 0.983,
+     "pmin": 0.821,
+     "i0": 37,
+     "i1": 71,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.03689159856293373
+   },
+   "coton_standard": {
+    "chirps": {
+     "ok": true,
+     "debut": "25/05",
+     "fin": "09/06",
+     "pmax": 0.898,
+     "pmin": 0.803,
+     "i0": 54,
+     "i1": 69,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "22/05",
+     "fin": "11/06",
+     "pmax": 0.983,
+     "pmin": 0.821,
+     "i0": 51,
+     "i1": 71,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.03689159856293373
+   },
+   "coton_prudent": {
+    "chirps": {
+     "ok": true,
+     "debut": "04/06",
+     "fin": "09/06",
+     "pmax": 0.884,
+     "pmin": 0.803,
+     "i0": 64,
+     "i1": 69,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": false,
+     "debut": "30/05",
+     "fin": "06/06",
+     "pmax": 0.965,
+     "pmin": 0.921,
+     "i0": 59,
+     "i1": 66,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.03689159856293373
+   },
+   "coton_tres_prudent": {
+    "chirps": {
+     "ok": false,
+     "debut": "31/05",
+     "fin": "07/06",
+     "pmax": 0.898,
+     "pmin": 0.848,
+     "i0": 60,
+     "i1": 67,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": false,
+     "debut": "23/06",
+     "fin": "24/06",
+     "pmax": 0.329,
+     "pmin": 0.286,
+     "i0": 83,
+     "i1": 84,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.03689159856293373
+   }
+  },
+  "P3": {
+   "mais_precoce": {
+    "chirps": {
+     "ok": true,
+     "debut": "01/07",
+     "fin": "07/08",
+     "pmax": 0.846,
+     "pmin": 0.8,
+     "i0": 91,
+     "i1": 128,
+     "autres": [
+      [
+       "09/05",
+       "19/05"
+      ]
+     ]
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "21/04",
+     "fin": "14/08",
+     "pmax": 1.0,
+     "pmin": 0.805,
+     "i0": 20,
+     "i1": 135,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.18857995283065312
+   },
+   "mais_standard": {
+    "chirps": {
+     "ok": true,
+     "debut": "01/07",
+     "fin": "07/08",
+     "pmax": 0.846,
+     "pmin": 0.8,
+     "i0": 91,
+     "i1": 128,
+     "autres": [
+      [
+       "15/05",
+       "19/05"
+      ]
+     ]
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "14/05",
+     "fin": "14/08",
+     "pmax": 1.0,
+     "pmin": 0.805,
+     "i0": 43,
+     "i1": 135,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.18857995283065312
+   },
+   "mais_prudent": {
+    "chirps": {
+     "ok": true,
+     "debut": "01/07",
+     "fin": "07/08",
+     "pmax": 0.846,
+     "pmin": 0.8,
+     "i0": 91,
+     "i1": 128,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "07/06",
+     "fin": "14/08",
+     "pmax": 1.0,
+     "pmin": 0.805,
+     "i0": 67,
+     "i1": 135,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.18857995283065312
+   },
+   "mais_tres_prudent": {
+    "chirps": {
+     "ok": true,
+     "debut": "01/07",
+     "fin": "07/08",
+     "pmax": 0.846,
+     "pmin": 0.8,
+     "i0": 91,
+     "i1": 128,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "25/06",
+     "fin": "14/08",
+     "pmax": 1.0,
+     "pmin": 0.805,
+     "i0": 85,
+     "i1": 135,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.18857995283065312
+   },
+   "riz_precoce": {
+    "chirps": {
+     "ok": true,
+     "debut": "21/06",
+     "fin": "13/07",
+     "pmax": 0.833,
+     "pmin": 0.802,
+     "i0": 81,
+     "i1": 103,
+     "autres": [
+      [
+       "30/04",
+       "20/05"
+      ]
+     ]
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "21/04",
+     "fin": "02/08",
+     "pmax": 1.0,
+     "pmin": 0.805,
+     "i0": 20,
+     "i1": 123,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.17956550055056122
+   },
+   "riz_standard": {
+    "chirps": {
+     "ok": true,
+     "debut": "21/06",
+     "fin": "13/07",
+     "pmax": 0.833,
+     "pmin": 0.802,
+     "i0": 81,
+     "i1": 103,
+     "autres": [
+      [
+       "15/05",
+       "20/05"
+      ]
+     ]
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "14/05",
+     "fin": "02/08",
+     "pmax": 1.0,
+     "pmin": 0.805,
+     "i0": 43,
+     "i1": 123,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.17956550055056122
+   },
+   "riz_prudent": {
+    "chirps": {
+     "ok": true,
+     "debut": "21/06",
+     "fin": "13/07",
+     "pmax": 0.833,
+     "pmin": 0.802,
+     "i0": 81,
+     "i1": 103,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "07/06",
+     "fin": "02/08",
+     "pmax": 1.0,
+     "pmin": 0.805,
+     "i0": 67,
+     "i1": 123,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.17956550055056122
+   },
+   "riz_tres_prudent": {
+    "chirps": {
+     "ok": true,
+     "debut": "29/06",
+     "fin": "13/07",
+     "pmax": 0.833,
+     "pmin": 0.803,
+     "i0": 89,
+     "i1": 103,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "25/06",
+     "fin": "02/08",
+     "pmax": 1.0,
+     "pmin": 0.805,
+     "i0": 85,
+     "i1": 123,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.17956550055056122
+   },
+   "coton_precoce": {
+    "chirps": {
+     "ok": true,
+     "debut": "01/05",
+     "fin": "21/05",
+     "pmax": 0.883,
+     "pmin": 0.802,
+     "i0": 30,
+     "i1": 50,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "21/04",
+     "fin": "25/06",
+     "pmax": 1.0,
+     "pmin": 0.811,
+     "i0": 20,
+     "i1": 85,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.13836390249788943
+   },
+   "coton_standard": {
+    "chirps": {
+     "ok": true,
+     "debut": "15/05",
+     "fin": "21/05",
+     "pmax": 0.871,
+     "pmin": 0.806,
+     "i0": 44,
+     "i1": 50,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "14/05",
+     "fin": "25/06",
+     "pmax": 1.0,
+     "pmin": 0.811,
+     "i0": 43,
+     "i1": 85,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.13836390249788943
+   },
+   "coton_prudent": {
+    "chirps": {
+     "ok": false,
+     "debut": "17/05",
+     "fin": "20/05",
+     "pmax": 0.862,
+     "pmin": 0.819,
+     "i0": 46,
+     "i1": 49,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "07/06",
+     "fin": "25/06",
+     "pmax": 0.983,
+     "pmin": 0.811,
+     "i0": 67,
+     "i1": 85,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.13836390249788943
+   },
+   "coton_tres_prudent": {
+    "chirps": {
+     "ok": false,
+     "debut": "02/06",
+     "fin": "21/06",
+     "pmax": 0.679,
+     "pmin": 0.63,
+     "i0": 62,
+     "i1": 81,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "25/06",
+     "fin": "25/06",
+     "pmax": 0.811,
+     "pmin": 0.811,
+     "i0": 85,
+     "i1": 85,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.13836390249788943
+   }
+  },
+  "P4": {
+   "mais_precoce": {
+    "chirps": {
+     "ok": true,
+     "debut": "02/05",
+     "fin": "01/08",
+     "pmax": 1.0,
+     "pmin": 0.824,
+     "i0": 31,
+     "i1": 122,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "30/04",
+     "fin": "04/08",
+     "pmax": 1.0,
+     "pmin": 0.814,
+     "i0": 29,
+     "i1": 125,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.017561151629779066
+   },
+   "mais_standard": {
+    "chirps": {
+     "ok": true,
+     "debut": "14/05",
+     "fin": "01/08",
+     "pmax": 1.0,
+     "pmin": 0.824,
+     "i0": 43,
+     "i1": 122,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "16/05",
+     "fin": "04/08",
+     "pmax": 1.0,
+     "pmin": 0.814,
+     "i0": 45,
+     "i1": 125,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.017561151629779066
+   },
+   "mais_prudent": {
+    "chirps": {
+     "ok": true,
+     "debut": "02/06",
+     "fin": "01/08",
+     "pmax": 0.998,
+     "pmin": 0.824,
+     "i0": 62,
+     "i1": 122,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "08/06",
+     "fin": "04/08",
+     "pmax": 1.0,
+     "pmin": 0.814,
+     "i0": 68,
+     "i1": 125,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.017561151629779066
+   },
+   "mais_tres_prudent": {
+    "chirps": {
+     "ok": true,
+     "debut": "10/06",
+     "fin": "01/08",
+     "pmax": 0.998,
+     "pmin": 0.824,
+     "i0": 70,
+     "i1": 122,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "02/07",
+     "fin": "04/08",
+     "pmax": 1.0,
+     "pmin": 0.814,
+     "i0": 92,
+     "i1": 125,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.017561151629779066
+   },
+   "riz_precoce": {
+    "chirps": {
+     "ok": true,
+     "debut": "02/05",
+     "fin": "21/07",
+     "pmax": 0.998,
+     "pmin": 0.821,
+     "i0": 31,
+     "i1": 111,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "30/04",
+     "fin": "25/07",
+     "pmax": 1.0,
+     "pmin": 0.814,
+     "i0": 29,
+     "i1": 115,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.024562596773147646
+   },
+   "riz_standard": {
+    "chirps": {
+     "ok": true,
+     "debut": "14/05",
+     "fin": "21/07",
+     "pmax": 0.998,
+     "pmin": 0.821,
+     "i0": 43,
+     "i1": 111,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "16/05",
+     "fin": "25/07",
+     "pmax": 1.0,
+     "pmin": 0.814,
+     "i0": 45,
+     "i1": 115,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.024562596773147646
+   },
+   "riz_prudent": {
+    "chirps": {
+     "ok": true,
+     "debut": "02/06",
+     "fin": "21/07",
+     "pmax": 0.998,
+     "pmin": 0.821,
+     "i0": 62,
+     "i1": 111,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "08/06",
+     "fin": "25/07",
+     "pmax": 1.0,
+     "pmin": 0.814,
+     "i0": 68,
+     "i1": 115,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.024562596773147646
+   },
+   "riz_tres_prudent": {
+    "chirps": {
+     "ok": true,
+     "debut": "10/06",
+     "fin": "21/07",
+     "pmax": 0.998,
+     "pmin": 0.821,
+     "i0": 70,
+     "i1": 111,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "02/07",
+     "fin": "25/07",
+     "pmax": 1.0,
+     "pmin": 0.814,
+     "i0": 92,
+     "i1": 115,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.024562596773147646
+   },
+   "coton_precoce": {
+    "chirps": {
+     "ok": true,
+     "debut": "02/05",
+     "fin": "13/06",
+     "pmax": 1.0,
+     "pmin": 0.803,
+     "i0": 31,
+     "i1": 73,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "30/04",
+     "fin": "15/06",
+     "pmax": 1.0,
+     "pmin": 0.814,
+     "i0": 29,
+     "i1": 75,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.010837106577069218
+   },
+   "coton_standard": {
+    "chirps": {
+     "ok": true,
+     "debut": "14/05",
+     "fin": "13/06",
+     "pmax": 1.0,
+     "pmin": 0.803,
+     "i0": 43,
+     "i1": 73,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "16/05",
+     "fin": "15/06",
+     "pmax": 1.0,
+     "pmin": 0.814,
+     "i0": 45,
+     "i1": 75,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.010837106577069218
+   },
+   "coton_prudent": {
+    "chirps": {
+     "ok": true,
+     "debut": "02/06",
+     "fin": "13/06",
+     "pmax": 0.963,
+     "pmin": 0.803,
+     "i0": 62,
+     "i1": 73,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "08/06",
+     "fin": "15/06",
+     "pmax": 0.948,
+     "pmin": 0.814,
+     "i0": 68,
+     "i1": 75,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.010837106577069218
+   },
+   "coton_tres_prudent": {
+    "chirps": {
+     "ok": true,
+     "debut": "10/06",
+     "fin": "13/06",
+     "pmax": 0.876,
+     "pmin": 0.803,
+     "i0": 70,
+     "i1": 73,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": false,
+     "debut": "17/06",
+     "fin": "18/06",
+     "pmax": 0.751,
+     "pmin": 0.714,
+     "i0": 77,
+     "i1": 78,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.010837106577069218
+   }
+  },
+  "P5": {
+   "mais_precoce": {
+    "chirps": {
+     "ok": true,
+     "debut": "20/04",
+     "fin": "04/08",
+     "pmax": 0.967,
+     "pmin": 0.79,
+     "i0": 19,
+     "i1": 125,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "19/04",
+     "fin": "10/08",
+     "pmax": 1.0,
+     "pmin": 0.817,
+     "i0": 18,
+     "i1": 131,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.088511520899476
+   },
+   "mais_standard": {
+    "chirps": {
+     "ok": true,
+     "debut": "02/05",
+     "fin": "04/08",
+     "pmax": 0.967,
+     "pmin": 0.79,
+     "i0": 31,
+     "i1": 125,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "06/05",
+     "fin": "10/08",
+     "pmax": 1.0,
+     "pmin": 0.817,
+     "i0": 35,
+     "i1": 131,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.088511520899476
+   },
+   "mais_prudent": {
+    "chirps": {
+     "ok": true,
+     "debut": "29/05",
+     "fin": "04/08",
+     "pmax": 0.967,
+     "pmin": 0.79,
+     "i0": 58,
+     "i1": 125,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "03/06",
+     "fin": "10/08",
+     "pmax": 1.0,
+     "pmin": 0.817,
+     "i0": 63,
+     "i1": 131,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.088511520899476
+   },
+   "mais_tres_prudent": {
+    "chirps": {
+     "ok": true,
+     "debut": "20/06",
+     "fin": "04/08",
+     "pmax": 0.967,
+     "pmin": 0.813,
+     "i0": 80,
+     "i1": 125,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "18/06",
+     "fin": "10/08",
+     "pmax": 1.0,
+     "pmin": 0.817,
+     "i0": 78,
+     "i1": 131,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.088511520899476
+   },
+   "riz_precoce": {
+    "chirps": {
+     "ok": true,
+     "debut": "20/04",
+     "fin": "20/07",
+     "pmax": 0.995,
+     "pmin": 0.802,
+     "i0": 19,
+     "i1": 110,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "19/04",
+     "fin": "30/07",
+     "pmax": 1.0,
+     "pmin": 0.821,
+     "i0": 18,
+     "i1": 120,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.0849617758698057
+   },
+   "riz_standard": {
+    "chirps": {
+     "ok": true,
+     "debut": "02/05",
+     "fin": "20/07",
+     "pmax": 0.995,
+     "pmin": 0.802,
+     "i0": 31,
+     "i1": 110,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "06/05",
+     "fin": "30/07",
+     "pmax": 1.0,
+     "pmin": 0.821,
+     "i0": 35,
+     "i1": 120,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.0849617758698057
+   },
+   "riz_prudent": {
+    "chirps": {
+     "ok": true,
+     "debut": "29/05",
+     "fin": "20/07",
+     "pmax": 0.979,
+     "pmin": 0.802,
+     "i0": 58,
+     "i1": 110,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "03/06",
+     "fin": "30/07",
+     "pmax": 1.0,
+     "pmin": 0.821,
+     "i0": 63,
+     "i1": 120,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.0849617758698057
+   },
+   "riz_tres_prudent": {
+    "chirps": {
+     "ok": true,
+     "debut": "20/06",
+     "fin": "20/07",
+     "pmax": 0.979,
+     "pmin": 0.802,
+     "i0": 80,
+     "i1": 110,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "18/06",
+     "fin": "30/07",
+     "pmax": 1.0,
+     "pmin": 0.821,
+     "i0": 78,
+     "i1": 120,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.0849617758698057
+   },
+   "coton_precoce": {
+    "chirps": {
+     "ok": true,
+     "debut": "20/04",
+     "fin": "01/06",
+     "pmax": 0.995,
+     "pmin": 0.802,
+     "i0": 19,
+     "i1": 61,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "19/04",
+     "fin": "21/06",
+     "pmax": 1.0,
+     "pmin": 0.822,
+     "i0": 18,
+     "i1": 81,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.05996713197927016
+   },
+   "coton_standard": {
+    "chirps": {
+     "ok": true,
+     "debut": "02/05",
+     "fin": "01/06",
+     "pmax": 0.995,
+     "pmin": 0.802,
+     "i0": 31,
+     "i1": 61,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "06/05",
+     "fin": "21/06",
+     "pmax": 1.0,
+     "pmin": 0.822,
+     "i0": 35,
+     "i1": 81,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.05996713197927016
+   },
+   "coton_prudent": {
+    "chirps": {
+     "ok": true,
+     "debut": "29/05",
+     "fin": "01/06",
+     "pmax": 0.832,
+     "pmin": 0.802,
+     "i0": 58,
+     "i1": 61,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "03/06",
+     "fin": "21/06",
+     "pmax": 1.0,
+     "pmin": 0.822,
+     "i0": 63,
+     "i1": 81,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.05996713197927016
+   },
+   "coton_tres_prudent": {
+    "chirps": {
+     "ok": false,
+     "debut": "01/06",
+     "fin": "17/06",
+     "pmax": 0.802,
+     "pmin": 0.754,
+     "i0": 61,
+     "i1": 77,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "18/06",
+     "fin": "21/06",
+     "pmax": 0.875,
+     "pmin": 0.822,
+     "i0": 78,
+     "i1": 81,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.05996713197927016
+   }
+  },
+  "P6": {
+   "mais_precoce": {
+    "chirps": {
+     "ok": true,
+     "debut": "12/05",
+     "fin": "31/07",
+     "pmax": 1.0,
+     "pmin": 0.802,
+     "i0": 41,
+     "i1": 121,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "10/05",
+     "fin": "02/08",
+     "pmax": 1.0,
+     "pmin": 0.806,
+     "i0": 39,
+     "i1": 123,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.03550656600376487
+   },
+   "mais_standard": {
+    "chirps": {
+     "ok": true,
+     "debut": "01/06",
+     "fin": "31/07",
+     "pmax": 1.0,
+     "pmin": 0.802,
+     "i0": 61,
+     "i1": 121,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "03/06",
+     "fin": "02/08",
+     "pmax": 1.0,
+     "pmin": 0.806,
+     "i0": 63,
+     "i1": 123,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.03550656600376487
+   },
+   "mais_prudent": {
+    "chirps": {
+     "ok": true,
+     "debut": "12/06",
+     "fin": "31/07",
+     "pmax": 1.0,
+     "pmin": 0.802,
+     "i0": 72,
+     "i1": 121,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "23/06",
+     "fin": "02/08",
+     "pmax": 1.0,
+     "pmin": 0.806,
+     "i0": 83,
+     "i1": 123,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.03550656600376487
+   },
+   "mais_tres_prudent": {
+    "chirps": {
+     "ok": true,
+     "debut": "01/07",
+     "fin": "31/07",
+     "pmax": 0.971,
+     "pmin": 0.802,
+     "i0": 91,
+     "i1": 121,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "11/07",
+     "fin": "02/08",
+     "pmax": 1.0,
+     "pmin": 0.806,
+     "i0": 101,
+     "i1": 123,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.03550656600376487
+   },
+   "riz_precoce": {
+    "chirps": {
+     "ok": true,
+     "debut": "12/05",
+     "fin": "20/07",
+     "pmax": 0.981,
+     "pmin": 0.805,
+     "i0": 41,
+     "i1": 110,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "10/05",
+     "fin": "23/07",
+     "pmax": 1.0,
+     "pmin": 0.806,
+     "i0": 39,
+     "i1": 113,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.03610047575967274
+   },
+   "riz_standard": {
+    "chirps": {
+     "ok": true,
+     "debut": "01/06",
+     "fin": "20/07",
+     "pmax": 0.981,
+     "pmin": 0.805,
+     "i0": 61,
+     "i1": 110,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "03/06",
+     "fin": "23/07",
+     "pmax": 1.0,
+     "pmin": 0.806,
+     "i0": 63,
+     "i1": 113,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.03610047575967274
+   },
+   "riz_prudent": {
+    "chirps": {
+     "ok": true,
+     "debut": "12/06",
+     "fin": "20/07",
+     "pmax": 0.976,
+     "pmin": 0.805,
+     "i0": 72,
+     "i1": 110,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "23/06",
+     "fin": "23/07",
+     "pmax": 1.0,
+     "pmin": 0.806,
+     "i0": 83,
+     "i1": 113,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.03610047575967274
+   },
+   "riz_tres_prudent": {
+    "chirps": {
+     "ok": true,
+     "debut": "01/07",
+     "fin": "20/07",
+     "pmax": 0.975,
+     "pmin": 0.805,
+     "i0": 91,
+     "i1": 110,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "11/07",
+     "fin": "23/07",
+     "pmax": 0.995,
+     "pmin": 0.806,
+     "i0": 101,
+     "i1": 113,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.03610047575967274
+   },
+   "coton_precoce": {
+    "chirps": {
+     "ok": true,
+     "debut": "12/05",
+     "fin": "11/06",
+     "pmax": 0.984,
+     "pmin": 0.805,
+     "i0": 41,
+     "i1": 71,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "10/05",
+     "fin": "13/06",
+     "pmax": 1.0,
+     "pmin": 0.806,
+     "i0": 39,
+     "i1": 73,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.02620984118416423
+   },
+   "coton_standard": {
+    "chirps": {
+     "ok": true,
+     "debut": "01/06",
+     "fin": "11/06",
+     "pmax": 0.976,
+     "pmin": 0.805,
+     "i0": 61,
+     "i1": 71,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "03/06",
+     "fin": "13/06",
+     "pmax": 0.99,
+     "pmin": 0.806,
+     "i0": 63,
+     "i1": 73,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.02620984118416423
+   },
+   "coton_prudent": {
+    "chirps": {
+     "ok": false,
+     "debut": "31/05",
+     "fin": "06/06",
+     "pmax": 0.979,
+     "pmin": 0.929,
+     "i0": 60,
+     "i1": 66,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": false,
+     "debut": "07/06",
+     "fin": "09/06",
+     "pmax": 0.959,
+     "pmin": 0.927,
+     "i0": 67,
+     "i1": 69,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.02620984118416423
+   },
+   "coton_tres_prudent": {
+    "chirps": {
+     "ok": false,
+     "debut": "06/06",
+     "fin": "08/06",
+     "pmax": 0.929,
+     "pmin": 0.886,
+     "i0": 66,
+     "i1": 68,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": false,
+     "debut": "01/07",
+     "fin": "03/07",
+     "pmax": 0.127,
+     "pmin": 0.086,
+     "i0": 91,
+     "i1": 93,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.02620984118416423
+   }
+  },
+  "P7": {
+   "mais_precoce": {
+    "chirps": {
+     "ok": true,
+     "debut": "03/05",
+     "fin": "31/07",
+     "pmax": 0.978,
+     "pmin": 0.803,
+     "i0": 32,
+     "i1": 121,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "28/04",
+     "fin": "03/08",
+     "pmax": 1.0,
+     "pmin": 0.822,
+     "i0": 27,
+     "i1": 124,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.057650621761265966
+   },
+   "mais_standard": {
+    "chirps": {
+     "ok": true,
+     "debut": "25/05",
+     "fin": "31/07",
+     "pmax": 0.978,
+     "pmin": 0.803,
+     "i0": 54,
+     "i1": 121,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "16/05",
+     "fin": "03/08",
+     "pmax": 1.0,
+     "pmin": 0.822,
+     "i0": 45,
+     "i1": 124,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.057650621761265966
+   },
+   "mais_prudent": {
+    "chirps": {
+     "ok": true,
+     "debut": "01/06",
+     "fin": "31/07",
+     "pmax": 0.978,
+     "pmin": 0.803,
+     "i0": 61,
+     "i1": 121,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "08/06",
+     "fin": "03/08",
+     "pmax": 1.0,
+     "pmin": 0.822,
+     "i0": 68,
+     "i1": 124,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.057650621761265966
+   },
+   "mais_tres_prudent": {
+    "chirps": {
+     "ok": true,
+     "debut": "12/06",
+     "fin": "31/07",
+     "pmax": 0.978,
+     "pmin": 0.803,
+     "i0": 72,
+     "i1": 121,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "30/06",
+     "fin": "03/08",
+     "pmax": 1.0,
+     "pmin": 0.822,
+     "i0": 90,
+     "i1": 124,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.057650621761265966
+   },
+   "riz_precoce": {
+    "chirps": {
+     "ok": true,
+     "debut": "03/05",
+     "fin": "19/07",
+     "pmax": 0.989,
+     "pmin": 0.814,
+     "i0": 32,
+     "i1": 109,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "28/04",
+     "fin": "24/07",
+     "pmax": 1.0,
+     "pmin": 0.821,
+     "i0": 27,
+     "i1": 114,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.05881540477712275
+   },
+   "riz_standard": {
+    "chirps": {
+     "ok": true,
+     "debut": "25/05",
+     "fin": "19/07",
+     "pmax": 0.989,
+     "pmin": 0.814,
+     "i0": 54,
+     "i1": 109,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "16/05",
+     "fin": "24/07",
+     "pmax": 1.0,
+     "pmin": 0.821,
+     "i0": 45,
+     "i1": 114,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.05881540477712275
+   },
+   "riz_prudent": {
+    "chirps": {
+     "ok": true,
+     "debut": "01/06",
+     "fin": "19/07",
+     "pmax": 0.989,
+     "pmin": 0.814,
+     "i0": 61,
+     "i1": 109,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "08/06",
+     "fin": "24/07",
+     "pmax": 1.0,
+     "pmin": 0.821,
+     "i0": 68,
+     "i1": 114,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.05881540477712275
+   },
+   "riz_tres_prudent": {
+    "chirps": {
+     "ok": true,
+     "debut": "12/06",
+     "fin": "19/07",
+     "pmax": 0.989,
+     "pmin": 0.814,
+     "i0": 72,
+     "i1": 109,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "30/06",
+     "fin": "24/07",
+     "pmax": 1.0,
+     "pmin": 0.821,
+     "i0": 90,
+     "i1": 114,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.05881540477712275
+   },
+   "coton_precoce": {
+    "chirps": {
+     "ok": true,
+     "debut": "03/05",
+     "fin": "10/06",
+     "pmax": 0.956,
+     "pmin": 0.805,
+     "i0": 32,
+     "i1": 70,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "28/04",
+     "fin": "14/06",
+     "pmax": 1.0,
+     "pmin": 0.822,
+     "i0": 27,
+     "i1": 74,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.04379525746239095
+   },
+   "coton_standard": {
+    "chirps": {
+     "ok": true,
+     "debut": "25/05",
+     "fin": "10/06",
+     "pmax": 0.927,
+     "pmin": 0.805,
+     "i0": 54,
+     "i1": 70,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "16/05",
+     "fin": "14/06",
+     "pmax": 1.0,
+     "pmin": 0.822,
+     "i0": 45,
+     "i1": 74,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.04379525746239095
+   },
+   "coton_prudent": {
+    "chirps": {
+     "ok": true,
+     "debut": "01/06",
+     "fin": "10/06",
+     "pmax": 0.889,
+     "pmin": 0.805,
+     "i0": 61,
+     "i1": 70,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "08/06",
+     "fin": "14/06",
+     "pmax": 0.956,
+     "pmin": 0.822,
+     "i0": 68,
+     "i1": 74,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.04379525746239095
+   },
+   "coton_tres_prudent": {
+    "chirps": {
+     "ok": false,
+     "debut": "31/05",
+     "fin": "07/06",
+     "pmax": 0.897,
+     "pmin": 0.851,
+     "i0": 60,
+     "i1": 67,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": false,
+     "debut": "06/06",
+     "fin": "09/06",
+     "pmax": 0.976,
+     "pmin": 0.94,
+     "i0": 66,
+     "i1": 69,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.04379525746239095
+   }
+  },
+  "P8": {
+   "mais_precoce": {
+    "chirps": {
+     "ok": true,
+     "debut": "25/05",
+     "fin": "28/07",
+     "pmax": 0.981,
+     "pmin": 0.814,
+     "i0": 54,
+     "i1": 118,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "21/05",
+     "fin": "30/07",
+     "pmax": 1.0,
+     "pmin": 0.829,
+     "i0": 50,
+     "i1": 120,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.04332108609652957
+   },
+   "mais_standard": {
+    "chirps": {
+     "ok": true,
+     "debut": "04/06",
+     "fin": "28/07",
+     "pmax": 0.981,
+     "pmin": 0.814,
+     "i0": 64,
+     "i1": 118,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "06/06",
+     "fin": "30/07",
+     "pmax": 1.0,
+     "pmin": 0.829,
+     "i0": 66,
+     "i1": 120,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.04332108609652957
+   },
+   "mais_prudent": {
+    "chirps": {
+     "ok": true,
+     "debut": "20/06",
+     "fin": "28/07",
+     "pmax": 0.981,
+     "pmin": 0.814,
+     "i0": 80,
+     "i1": 118,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "30/06",
+     "fin": "30/07",
+     "pmax": 1.0,
+     "pmin": 0.829,
+     "i0": 90,
+     "i1": 120,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.04332108609652957
+   },
+   "mais_tres_prudent": {
+    "chirps": {
+     "ok": true,
+     "debut": "03/07",
+     "fin": "28/07",
+     "pmax": 0.981,
+     "pmin": 0.814,
+     "i0": 93,
+     "i1": 118,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "09/07",
+     "fin": "30/07",
+     "pmax": 1.0,
+     "pmin": 0.829,
+     "i0": 99,
+     "i1": 120,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.04332108609652957
+   },
+   "riz_precoce": {
+    "chirps": {
+     "ok": true,
+     "debut": "25/05",
+     "fin": "17/07",
+     "pmax": 0.981,
+     "pmin": 0.825,
+     "i0": 54,
+     "i1": 107,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "21/05",
+     "fin": "20/07",
+     "pmax": 1.0,
+     "pmin": 0.816,
+     "i0": 50,
+     "i1": 110,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.03889944650915703
+   },
+   "riz_standard": {
+    "chirps": {
+     "ok": true,
+     "debut": "04/06",
+     "fin": "17/07",
+     "pmax": 0.981,
+     "pmin": 0.825,
+     "i0": 64,
+     "i1": 107,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "06/06",
+     "fin": "20/07",
+     "pmax": 1.0,
+     "pmin": 0.816,
+     "i0": 66,
+     "i1": 110,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.03889944650915703
+   },
+   "riz_prudent": {
+    "chirps": {
+     "ok": true,
+     "debut": "20/06",
+     "fin": "17/07",
+     "pmax": 0.981,
+     "pmin": 0.825,
+     "i0": 80,
+     "i1": 107,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "30/06",
+     "fin": "20/07",
+     "pmax": 1.0,
+     "pmin": 0.816,
+     "i0": 90,
+     "i1": 110,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.03889944650915703
+   },
+   "riz_tres_prudent": {
+    "chirps": {
+     "ok": true,
+     "debut": "03/07",
+     "fin": "17/07",
+     "pmax": 0.981,
+     "pmin": 0.825,
+     "i0": 93,
+     "i1": 107,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "09/07",
+     "fin": "20/07",
+     "pmax": 0.978,
+     "pmin": 0.816,
+     "i0": 99,
+     "i1": 110,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.03889944650915703
+   },
+   "coton_precoce": {
+    "chirps": {
+     "ok": true,
+     "debut": "25/05",
+     "fin": "06/06",
+     "pmax": 0.954,
+     "pmin": 0.814,
+     "i0": 54,
+     "i1": 66,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "21/05",
+     "fin": "10/06",
+     "pmax": 1.0,
+     "pmin": 0.829,
+     "i0": 50,
+     "i1": 70,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.033446105283173426
+   },
+   "coton_standard": {
+    "chirps": {
+     "ok": true,
+     "debut": "04/06",
+     "fin": "06/06",
+     "pmax": 0.852,
+     "pmin": 0.814,
+     "i0": 64,
+     "i1": 66,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "06/06",
+     "fin": "10/06",
+     "pmax": 0.919,
+     "pmin": 0.829,
+     "i0": 66,
+     "i1": 70,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.033446105283173426
+   },
+   "coton_prudent": {
+    "chirps": {
+     "ok": false,
+     "debut": "05/06",
+     "fin": "07/06",
+     "pmax": 0.837,
+     "pmin": 0.787,
+     "i0": 65,
+     "i1": 67,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": false,
+     "debut": "14/06",
+     "fin": "15/06",
+     "pmax": 0.681,
+     "pmin": 0.637,
+     "i0": 74,
+     "i1": 75,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.033446105283173426
+   },
+   "coton_tres_prudent": {
+    "chirps": {
+     "ok": false,
+     "debut": "14/06",
+     "fin": "15/06",
+     "pmax": 0.576,
+     "pmin": 0.538,
+     "i0": 74,
+     "i1": 75,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": false,
+     "debut": "30/06",
+     "fin": "03/07",
+     "pmax": 0.075,
+     "pmin": 0.03,
+     "i0": 90,
+     "i1": 93,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.033446105283173426
+   }
+  },
+  "P9": {
+   "mais_precoce": {
+    "chirps": {
+     "ok": true,
+     "debut": "17/05",
+     "fin": "28/07",
+     "pmax": 0.998,
+     "pmin": 0.8,
+     "i0": 46,
+     "i1": 118,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "14/05",
+     "fin": "30/07",
+     "pmax": 1.0,
+     "pmin": 0.8,
+     "i0": 43,
+     "i1": 120,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.021357795470773978
+   },
+   "mais_standard": {
+    "chirps": {
+     "ok": true,
+     "debut": "02/06",
+     "fin": "28/07",
+     "pmax": 0.998,
+     "pmin": 0.8,
+     "i0": 62,
+     "i1": 118,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "07/06",
+     "fin": "30/07",
+     "pmax": 1.0,
+     "pmin": 0.8,
+     "i0": 67,
+     "i1": 120,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.021357795470773978
+   },
+   "mais_prudent": {
+    "chirps": {
+     "ok": true,
+     "debut": "14/06",
+     "fin": "28/07",
+     "pmax": 0.998,
+     "pmin": 0.8,
+     "i0": 74,
+     "i1": 118,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "26/06",
+     "fin": "30/07",
+     "pmax": 1.0,
+     "pmin": 0.8,
+     "i0": 86,
+     "i1": 120,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.021357795470773978
+   },
+   "mais_tres_prudent": {
+    "chirps": {
+     "ok": true,
+     "debut": "04/07",
+     "fin": "28/07",
+     "pmax": 0.997,
+     "pmin": 0.8,
+     "i0": 94,
+     "i1": 118,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "03/07",
+     "fin": "30/07",
+     "pmax": 1.0,
+     "pmin": 0.8,
+     "i0": 93,
+     "i1": 120,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.021357795470773978
+   },
+   "riz_precoce": {
+    "chirps": {
+     "ok": true,
+     "debut": "17/05",
+     "fin": "17/07",
+     "pmax": 0.998,
+     "pmin": 0.827,
+     "i0": 46,
+     "i1": 107,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "14/05",
+     "fin": "20/07",
+     "pmax": 1.0,
+     "pmin": 0.8,
+     "i0": 43,
+     "i1": 110,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.022475012624405717
+   },
+   "riz_standard": {
+    "chirps": {
+     "ok": true,
+     "debut": "02/06",
+     "fin": "17/07",
+     "pmax": 0.998,
+     "pmin": 0.827,
+     "i0": 62,
+     "i1": 107,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "07/06",
+     "fin": "20/07",
+     "pmax": 1.0,
+     "pmin": 0.8,
+     "i0": 67,
+     "i1": 110,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.022475012624405717
+   },
+   "riz_prudent": {
+    "chirps": {
+     "ok": true,
+     "debut": "14/06",
+     "fin": "17/07",
+     "pmax": 0.998,
+     "pmin": 0.827,
+     "i0": 74,
+     "i1": 107,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "26/06",
+     "fin": "20/07",
+     "pmax": 1.0,
+     "pmin": 0.8,
+     "i0": 86,
+     "i1": 110,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.022475012624405717
+   },
+   "riz_tres_prudent": {
+    "chirps": {
+     "ok": true,
+     "debut": "04/07",
+     "fin": "17/07",
+     "pmax": 0.997,
+     "pmin": 0.827,
+     "i0": 94,
+     "i1": 107,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "03/07",
+     "fin": "20/07",
+     "pmax": 1.0,
+     "pmin": 0.8,
+     "i0": 93,
+     "i1": 110,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.022475012624405717
+   },
+   "coton_precoce": {
+    "chirps": {
+     "ok": true,
+     "debut": "17/05",
+     "fin": "07/06",
+     "pmax": 0.997,
+     "pmin": 0.817,
+     "i0": 46,
+     "i1": 67,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "14/05",
+     "fin": "10/06",
+     "pmax": 1.0,
+     "pmin": 0.8,
+     "i0": 43,
+     "i1": 70,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.017194381853578855
+   },
+   "coton_standard": {
+    "chirps": {
+     "ok": true,
+     "debut": "02/06",
+     "fin": "07/06",
+     "pmax": 0.911,
+     "pmin": 0.817,
+     "i0": 62,
+     "i1": 67,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "07/06",
+     "fin": "10/06",
+     "pmax": 0.881,
+     "pmin": 0.8,
+     "i0": 67,
+     "i1": 70,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.017194381853578855
+   },
+   "coton_prudent": {
+    "chirps": {
+     "ok": false,
+     "debut": "31/05",
+     "fin": "04/06",
+     "pmax": 0.932,
+     "pmin": 0.884,
+     "i0": 60,
+     "i1": 64,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": false,
+     "debut": "14/06",
+     "fin": "15/06",
+     "pmax": 0.641,
+     "pmin": 0.598,
+     "i0": 74,
+     "i1": 75,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.017194381853578855
+   },
+   "coton_tres_prudent": {
+    "chirps": {
+     "ok": false,
+     "debut": "11/06",
+     "fin": "12/06",
+     "pmax": 0.671,
+     "pmin": 0.635,
+     "i0": 71,
+     "i1": 72,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": false,
+     "debut": "28/06",
+     "fin": "30/06",
+     "pmax": 0.117,
+     "pmin": 0.079,
+     "i0": 88,
+     "i1": 90,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.017194381853578855
+   }
+  },
+  "P10": {
+   "mais_precoce": {
+    "chirps": {
+     "ok": true,
+     "debut": "05/05",
+     "fin": "31/07",
+     "pmax": 0.998,
+     "pmin": 0.808,
+     "i0": 34,
+     "i1": 121,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "29/04",
+     "fin": "03/08",
+     "pmax": 1.0,
+     "pmin": 0.806,
+     "i0": 28,
+     "i1": 124,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.0658916592623408
+   },
+   "mais_standard": {
+    "chirps": {
+     "ok": true,
+     "debut": "25/05",
+     "fin": "31/07",
+     "pmax": 0.998,
+     "pmin": 0.808,
+     "i0": 54,
+     "i1": 121,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "14/05",
+     "fin": "03/08",
+     "pmax": 1.0,
+     "pmin": 0.806,
+     "i0": 43,
+     "i1": 124,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.0658916592623408
+   },
+   "mais_prudent": {
+    "chirps": {
+     "ok": true,
+     "debut": "06/06",
+     "fin": "31/07",
+     "pmax": 0.998,
+     "pmin": 0.808,
+     "i0": 66,
+     "i1": 121,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "09/06",
+     "fin": "03/08",
+     "pmax": 1.0,
+     "pmin": 0.806,
+     "i0": 69,
+     "i1": 124,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.0658916592623408
+   },
+   "mais_tres_prudent": {
+    "chirps": {
+     "ok": true,
+     "debut": "21/06",
+     "fin": "31/07",
+     "pmax": 0.998,
+     "pmin": 0.808,
+     "i0": 81,
+     "i1": 121,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "30/06",
+     "fin": "03/08",
+     "pmax": 1.0,
+     "pmin": 0.806,
+     "i0": 90,
+     "i1": 124,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.0658916592623408
+   },
+   "riz_precoce": {
+    "chirps": {
+     "ok": true,
+     "debut": "05/05",
+     "fin": "19/07",
+     "pmax": 0.998,
+     "pmin": 0.811,
+     "i0": 34,
+     "i1": 109,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "29/04",
+     "fin": "24/07",
+     "pmax": 1.0,
+     "pmin": 0.806,
+     "i0": 28,
+     "i1": 114,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.06732601829473908
+   },
+   "riz_standard": {
+    "chirps": {
+     "ok": true,
+     "debut": "25/05",
+     "fin": "19/07",
+     "pmax": 0.998,
+     "pmin": 0.811,
+     "i0": 54,
+     "i1": 109,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "14/05",
+     "fin": "24/07",
+     "pmax": 1.0,
+     "pmin": 0.806,
+     "i0": 43,
+     "i1": 114,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.06732601829473908
+   },
+   "riz_prudent": {
+    "chirps": {
+     "ok": true,
+     "debut": "06/06",
+     "fin": "19/07",
+     "pmax": 0.998,
+     "pmin": 0.811,
+     "i0": 66,
+     "i1": 109,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "09/06",
+     "fin": "24/07",
+     "pmax": 1.0,
+     "pmin": 0.806,
+     "i0": 69,
+     "i1": 114,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.06732601829473908
+   },
+   "riz_tres_prudent": {
+    "chirps": {
+     "ok": true,
+     "debut": "21/06",
+     "fin": "19/07",
+     "pmax": 0.998,
+     "pmin": 0.811,
+     "i0": 81,
+     "i1": 109,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "30/06",
+     "fin": "24/07",
+     "pmax": 1.0,
+     "pmin": 0.806,
+     "i0": 90,
+     "i1": 114,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.06732601829473908
+   },
+   "coton_precoce": {
+    "chirps": {
+     "ok": true,
+     "debut": "05/05",
+     "fin": "09/06",
+     "pmax": 0.981,
+     "pmin": 0.803,
+     "i0": 34,
+     "i1": 69,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "29/04",
+     "fin": "14/06",
+     "pmax": 1.0,
+     "pmin": 0.806,
+     "i0": 28,
+     "i1": 74,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.05178515289392971
+   },
+   "coton_standard": {
+    "chirps": {
+     "ok": true,
+     "debut": "25/05",
+     "fin": "09/06",
+     "pmax": 0.941,
+     "pmin": 0.803,
+     "i0": 54,
+     "i1": 69,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "14/05",
+     "fin": "14/06",
+     "pmax": 1.0,
+     "pmin": 0.806,
+     "i0": 43,
+     "i1": 74,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.05178515289392971
+   },
+   "coton_prudent": {
+    "chirps": {
+     "ok": true,
+     "debut": "06/06",
+     "fin": "09/06",
+     "pmax": 0.841,
+     "pmin": 0.803,
+     "i0": 66,
+     "i1": 69,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "09/06",
+     "fin": "14/06",
+     "pmax": 0.921,
+     "pmin": 0.806,
+     "i0": 69,
+     "i1": 74,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.05178515289392971
+   },
+   "coton_tres_prudent": {
+    "chirps": {
+     "ok": false,
+     "debut": "31/05",
+     "fin": "05/06",
+     "pmax": 0.892,
+     "pmin": 0.851,
+     "i0": 60,
+     "i1": 65,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": false,
+     "debut": "16/06",
+     "fin": "17/06",
+     "pmax": 0.733,
+     "pmin": 0.694,
+     "i0": 76,
+     "i1": 77,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.05178515289392971
+   }
+  },
+  "P11": {
+   "mais_precoce": {
+    "chirps": {
+     "ok": true,
+     "debut": "10/05",
+     "fin": "31/07",
+     "pmax": 1.0,
+     "pmin": 0.822,
+     "i0": 39,
+     "i1": 121,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "09/05",
+     "fin": "02/08",
+     "pmax": 1.0,
+     "pmin": 0.817,
+     "i0": 38,
+     "i1": 123,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.014355340685872886
+   },
+   "mais_standard": {
+    "chirps": {
+     "ok": true,
+     "debut": "30/05",
+     "fin": "31/07",
+     "pmax": 1.0,
+     "pmin": 0.822,
+     "i0": 59,
+     "i1": 121,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "30/05",
+     "fin": "02/08",
+     "pmax": 1.0,
+     "pmin": 0.817,
+     "i0": 59,
+     "i1": 123,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.014355340685872886
+   },
+   "mais_prudent": {
+    "chirps": {
+     "ok": true,
+     "debut": "08/06",
+     "fin": "31/07",
+     "pmax": 1.0,
+     "pmin": 0.822,
+     "i0": 68,
+     "i1": 121,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "25/06",
+     "fin": "02/08",
+     "pmax": 1.0,
+     "pmin": 0.817,
+     "i0": 85,
+     "i1": 123,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.014355340685872886
+   },
+   "mais_tres_prudent": {
+    "chirps": {
+     "ok": true,
+     "debut": "24/06",
+     "fin": "31/07",
+     "pmax": 1.0,
+     "pmin": 0.822,
+     "i0": 84,
+     "i1": 121,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "09/07",
+     "fin": "02/08",
+     "pmax": 1.0,
+     "pmin": 0.817,
+     "i0": 99,
+     "i1": 123,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.014355340685872886
+   },
+   "riz_precoce": {
+    "chirps": {
+     "ok": true,
+     "debut": "10/05",
+     "fin": "20/07",
+     "pmax": 1.0,
+     "pmin": 0.829,
+     "i0": 39,
+     "i1": 110,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "09/05",
+     "fin": "23/07",
+     "pmax": 1.0,
+     "pmin": 0.81,
+     "i0": 38,
+     "i1": 113,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.020089895580091645
+   },
+   "riz_standard": {
+    "chirps": {
+     "ok": true,
+     "debut": "30/05",
+     "fin": "20/07",
+     "pmax": 1.0,
+     "pmin": 0.829,
+     "i0": 59,
+     "i1": 110,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "30/05",
+     "fin": "23/07",
+     "pmax": 1.0,
+     "pmin": 0.81,
+     "i0": 59,
+     "i1": 113,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.020089895580091645
+   },
+   "riz_prudent": {
+    "chirps": {
+     "ok": true,
+     "debut": "08/06",
+     "fin": "20/07",
+     "pmax": 0.998,
+     "pmin": 0.829,
+     "i0": 68,
+     "i1": 110,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "25/06",
+     "fin": "23/07",
+     "pmax": 1.0,
+     "pmin": 0.81,
+     "i0": 85,
+     "i1": 113,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.020089895580091645
+   },
+   "riz_tres_prudent": {
+    "chirps": {
+     "ok": true,
+     "debut": "24/06",
+     "fin": "20/07",
+     "pmax": 0.998,
+     "pmin": 0.829,
+     "i0": 84,
+     "i1": 110,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "09/07",
+     "fin": "23/07",
+     "pmax": 0.998,
+     "pmin": 0.81,
+     "i0": 99,
+     "i1": 113,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.020089895580091645
+   },
+   "coton_precoce": {
+    "chirps": {
+     "ok": true,
+     "debut": "10/05",
+     "fin": "11/06",
+     "pmax": 1.0,
+     "pmin": 0.824,
+     "i0": 39,
+     "i1": 71,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "09/05",
+     "fin": "13/06",
+     "pmax": 1.0,
+     "pmin": 0.817,
+     "i0": 38,
+     "i1": 73,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.011634661634661623
+   },
+   "coton_standard": {
+    "chirps": {
+     "ok": true,
+     "debut": "30/05",
+     "fin": "11/06",
+     "pmax": 0.995,
+     "pmin": 0.824,
+     "i0": 59,
+     "i1": 71,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "30/05",
+     "fin": "13/06",
+     "pmax": 0.998,
+     "pmin": 0.817,
+     "i0": 59,
+     "i1": 73,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.011634661634661623
+   },
+   "coton_prudent": {
+    "chirps": {
+     "ok": true,
+     "debut": "08/06",
+     "fin": "11/06",
+     "pmax": 0.903,
+     "pmin": 0.824,
+     "i0": 68,
+     "i1": 71,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": false,
+     "debut": "07/06",
+     "fin": "09/06",
+     "pmax": 0.959,
+     "pmin": 0.924,
+     "i0": 67,
+     "i1": 69,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.011634661634661623
+   },
+   "coton_tres_prudent": {
+    "chirps": {
+     "ok": false,
+     "debut": "06/06",
+     "fin": "08/06",
+     "pmax": 0.944,
+     "pmin": 0.903,
+     "i0": 66,
+     "i1": 68,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": false,
+     "debut": "30/06",
+     "fin": "02/07",
+     "pmax": 0.165,
+     "pmin": 0.121,
+     "i0": 90,
+     "i1": 92,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.011634661634661623
+   }
+  },
+  "P12": {
+   "mais_precoce": {
+    "chirps": {
+     "ok": true,
+     "debut": "05/05",
+     "fin": "29/07",
+     "pmax": 0.975,
+     "pmin": 0.806,
+     "i0": 34,
+     "i1": 119,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "03/05",
+     "fin": "01/08",
+     "pmax": 0.998,
+     "pmin": 0.806,
+     "i0": 32,
+     "i1": 122,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.05091079037157462
+   },
+   "mais_standard": {
+    "chirps": {
+     "ok": true,
+     "debut": "17/05",
+     "fin": "29/07",
+     "pmax": 0.975,
+     "pmin": 0.806,
+     "i0": 46,
+     "i1": 119,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "15/05",
+     "fin": "01/08",
+     "pmax": 0.998,
+     "pmin": 0.806,
+     "i0": 44,
+     "i1": 122,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.05091079037157462
+   },
+   "mais_prudent": {
+    "chirps": {
+     "ok": true,
+     "debut": "01/06",
+     "fin": "29/07",
+     "pmax": 0.975,
+     "pmin": 0.806,
+     "i0": 61,
+     "i1": 119,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "09/06",
+     "fin": "01/08",
+     "pmax": 0.998,
+     "pmin": 0.806,
+     "i0": 69,
+     "i1": 122,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.05091079037157462
+   },
+   "mais_tres_prudent": {
+    "chirps": {
+     "ok": true,
+     "debut": "25/06",
+     "fin": "29/07",
+     "pmax": 0.975,
+     "pmin": 0.824,
+     "i0": 85,
+     "i1": 119,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "30/06",
+     "fin": "01/08",
+     "pmax": 0.998,
+     "pmin": 0.806,
+     "i0": 90,
+     "i1": 122,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.05091079037157462
+   },
+   "riz_precoce": {
+    "chirps": {
+     "ok": true,
+     "debut": "05/05",
+     "fin": "20/07",
+     "pmax": 0.99,
+     "pmin": 0.8,
+     "i0": 34,
+     "i1": 110,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "03/05",
+     "fin": "22/07",
+     "pmax": 1.0,
+     "pmin": 0.805,
+     "i0": 32,
+     "i1": 112,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.042726101923114
+   },
+   "riz_standard": {
+    "chirps": {
+     "ok": true,
+     "debut": "17/05",
+     "fin": "20/07",
+     "pmax": 0.976,
+     "pmin": 0.8,
+     "i0": 46,
+     "i1": 110,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "15/05",
+     "fin": "22/07",
+     "pmax": 0.998,
+     "pmin": 0.805,
+     "i0": 44,
+     "i1": 112,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.042726101923114
+   },
+   "riz_prudent": {
+    "chirps": {
+     "ok": true,
+     "debut": "01/06",
+     "fin": "20/07",
+     "pmax": 0.976,
+     "pmin": 0.8,
+     "i0": 61,
+     "i1": 110,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "09/06",
+     "fin": "22/07",
+     "pmax": 0.998,
+     "pmin": 0.805,
+     "i0": 69,
+     "i1": 112,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.042726101923114
+   },
+   "riz_tres_prudent": {
+    "chirps": {
+     "ok": true,
+     "debut": "25/06",
+     "fin": "20/07",
+     "pmax": 0.976,
+     "pmin": 0.8,
+     "i0": 85,
+     "i1": 110,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "30/06",
+     "fin": "22/07",
+     "pmax": 0.998,
+     "pmin": 0.805,
+     "i0": 90,
+     "i1": 112,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.042726101923114
+   },
+   "coton_precoce": {
+    "chirps": {
+     "ok": true,
+     "debut": "05/05",
+     "fin": "04/06",
+     "pmax": 0.992,
+     "pmin": 0.81,
+     "i0": 34,
+     "i1": 64,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "03/05",
+     "fin": "11/06",
+     "pmax": 1.0,
+     "pmin": 0.817,
+     "i0": 32,
+     "i1": 71,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.03271958226440019
+   },
+   "coton_standard": {
+    "chirps": {
+     "ok": true,
+     "debut": "17/05",
+     "fin": "04/06",
+     "pmax": 0.983,
+     "pmin": 0.81,
+     "i0": 46,
+     "i1": 64,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "15/05",
+     "fin": "11/06",
+     "pmax": 0.995,
+     "pmin": 0.817,
+     "i0": 44,
+     "i1": 71,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.03271958226440019
+   },
+   "coton_prudent": {
+    "chirps": {
+     "ok": true,
+     "debut": "01/06",
+     "fin": "04/06",
+     "pmax": 0.841,
+     "pmin": 0.81,
+     "i0": 61,
+     "i1": 64,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "09/06",
+     "fin": "11/06",
+     "pmax": 0.86,
+     "pmin": 0.817,
+     "i0": 69,
+     "i1": 71,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.03271958226440019
+   },
+   "coton_tres_prudent": {
+    "chirps": {
+     "ok": false,
+     "debut": "31/05",
+     "fin": "04/06",
+     "pmax": 0.854,
+     "pmin": 0.81,
+     "i0": 60,
+     "i1": 64,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": false,
+     "debut": "17/06",
+     "fin": "18/06",
+     "pmax": 0.605,
+     "pmin": 0.56,
+     "i0": 77,
+     "i1": 78,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.03271958226440019
+   }
+  },
+  "P25": {
+   "mais_precoce": {
+    "chirps": {
+     "ok": true,
+     "debut": "19/06",
+     "fin": "29/07",
+     "pmax": 0.911,
+     "pmin": 0.802,
+     "i0": 79,
+     "i1": 119,
+     "autres": [
+      [
+       "25/04",
+       "30/05"
+      ]
+     ]
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "29/04",
+     "fin": "01/08",
+     "pmax": 0.987,
+     "pmin": 0.827,
+     "i0": 28,
+     "i1": 122,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.10135967578778032
+   },
+   "mais_standard": {
+    "chirps": {
+     "ok": true,
+     "debut": "19/06",
+     "fin": "29/07",
+     "pmax": 0.911,
+     "pmin": 0.802,
+     "i0": 79,
+     "i1": 119,
+     "autres": [
+      [
+       "17/05",
+       "30/05"
+      ]
+     ]
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "20/05",
+     "fin": "01/08",
+     "pmax": 0.987,
+     "pmin": 0.827,
+     "i0": 49,
+     "i1": 122,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.10135967578778032
+   },
+   "mais_prudent": {
+    "chirps": {
+     "ok": true,
+     "debut": "19/06",
+     "fin": "29/07",
+     "pmax": 0.911,
+     "pmin": 0.802,
+     "i0": 79,
+     "i1": 119,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "24/06",
+     "fin": "01/08",
+     "pmax": 0.987,
+     "pmin": 0.827,
+     "i0": 84,
+     "i1": 122,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.10135967578778032
+   },
+   "mais_tres_prudent": {
+    "chirps": {
+     "ok": true,
+     "debut": "28/06",
+     "fin": "29/07",
+     "pmax": 0.911,
+     "pmin": 0.81,
+     "i0": 88,
+     "i1": 119,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "02/07",
+     "fin": "01/08",
+     "pmax": 0.987,
+     "pmin": 0.827,
+     "i0": 92,
+     "i1": 122,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.10135967578778032
+   },
+   "riz_precoce": {
+    "chirps": {
+     "ok": true,
+     "debut": "25/04",
+     "fin": "30/05",
+     "pmax": 0.906,
+     "pmin": 0.802,
+     "i0": 24,
+     "i1": 59,
+     "autres": [
+      [
+       "19/06",
+       "16/07"
+      ]
+     ]
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "29/04",
+     "fin": "22/07",
+     "pmax": 0.998,
+     "pmin": 0.814,
+     "i0": 28,
+     "i1": 112,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.10394221229888825
+   },
+   "riz_standard": {
+    "chirps": {
+     "ok": true,
+     "debut": "19/06",
+     "fin": "16/07",
+     "pmax": 0.911,
+     "pmin": 0.806,
+     "i0": 79,
+     "i1": 106,
+     "autres": [
+      [
+       "17/05",
+       "30/05"
+      ]
+     ]
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "20/05",
+     "fin": "22/07",
+     "pmax": 0.987,
+     "pmin": 0.814,
+     "i0": 49,
+     "i1": 112,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.10394221229888825
+   },
+   "riz_prudent": {
+    "chirps": {
+     "ok": true,
+     "debut": "19/06",
+     "fin": "16/07",
+     "pmax": 0.911,
+     "pmin": 0.806,
+     "i0": 79,
+     "i1": 106,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "24/06",
+     "fin": "22/07",
+     "pmax": 0.987,
+     "pmin": 0.814,
+     "i0": 84,
+     "i1": 112,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.10394221229888825
+   },
+   "riz_tres_prudent": {
+    "chirps": {
+     "ok": true,
+     "debut": "28/06",
+     "fin": "16/07",
+     "pmax": 0.911,
+     "pmin": 0.813,
+     "i0": 88,
+     "i1": 106,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "02/07",
+     "fin": "22/07",
+     "pmax": 0.987,
+     "pmin": 0.814,
+     "i0": 92,
+     "i1": 112,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.10394221229888825
+   },
+   "coton_precoce": {
+    "chirps": {
+     "ok": true,
+     "debut": "28/04",
+     "fin": "29/05",
+     "pmax": 0.922,
+     "pmin": 0.802,
+     "i0": 27,
+     "i1": 58,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "29/04",
+     "fin": "12/06",
+     "pmax": 0.994,
+     "pmin": 0.816,
+     "i0": 28,
+     "i1": 72,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.07776649250738887
+   },
+   "coton_standard": {
+    "chirps": {
+     "ok": true,
+     "debut": "17/05",
+     "fin": "29/05",
+     "pmax": 0.894,
+     "pmin": 0.802,
+     "i0": 46,
+     "i1": 58,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "20/05",
+     "fin": "12/06",
+     "pmax": 0.981,
+     "pmin": 0.816,
+     "i0": 49,
+     "i1": 72,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.07776649250738887
+   },
+   "coton_prudent": {
+    "chirps": {
+     "ok": false,
+     "debut": "17/05",
+     "fin": "24/05",
+     "pmax": 0.894,
+     "pmin": 0.849,
+     "i0": 46,
+     "i1": 53,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": false,
+     "debut": "30/05",
+     "fin": "07/06",
+     "pmax": 0.951,
+     "pmin": 0.913,
+     "i0": 59,
+     "i1": 67,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.07776649250738887
+   },
+   "coton_tres_prudent": {
+    "chirps": {
+     "ok": false,
+     "debut": "02/06",
+     "fin": "05/06",
+     "pmax": 0.757,
+     "pmin": 0.719,
+     "i0": 62,
+     "i1": 65,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": false,
+     "debut": "25/06",
+     "fin": "26/06",
+     "pmax": 0.286,
+     "pmin": 0.252,
+     "i0": 85,
+     "i1": 86,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.07776649250738887
+   }
+  },
+  "P26": {
+   "mais_precoce": {
+    "chirps": {
+     "ok": true,
+     "debut": "13/05",
+     "fin": "20/05",
+     "pmax": 0.821,
+     "pmin": 0.8,
+     "i0": 42,
+     "i1": 49,
+     "autres": [
+      [
+       "17/04",
+       "22/04"
+      ]
+     ]
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "17/04",
+     "fin": "04/08",
+     "pmax": 0.973,
+     "pmin": 0.811,
+     "i0": 16,
+     "i1": 125,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.17861720618489998
+   },
+   "mais_standard": {
+    "chirps": {
+     "ok": true,
+     "debut": "13/05",
+     "fin": "20/05",
+     "pmax": 0.821,
+     "pmin": 0.8,
+     "i0": 42,
+     "i1": 49,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "09/05",
+     "fin": "04/08",
+     "pmax": 0.971,
+     "pmin": 0.811,
+     "i0": 38,
+     "i1": 125,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.17861720618489998
+   },
+   "mais_prudent": {
+    "chirps": {
+     "ok": false,
+     "debut": "11/05",
+     "fin": "23/05",
+     "pmax": 0.821,
+     "pmin": 0.771,
+     "i0": 40,
+     "i1": 52,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "04/06",
+     "fin": "04/08",
+     "pmax": 0.957,
+     "pmin": 0.811,
+     "i0": 64,
+     "i1": 125,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.17861720618489998
+   },
+   "mais_tres_prudent": {
+    "chirps": {
+     "ok": false,
+     "debut": "24/06",
+     "fin": "07/07",
+     "pmax": 0.762,
+     "pmin": 0.721,
+     "i0": 84,
+     "i1": 97,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "04/07",
+     "fin": "04/08",
+     "pmax": 0.956,
+     "pmin": 0.811,
+     "i0": 94,
+     "i1": 125,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.17861720618489998
+   },
+   "riz_precoce": {
+    "chirps": {
+     "ok": true,
+     "debut": "22/04",
+     "fin": "06/05",
+     "pmax": 0.841,
+     "pmin": 0.805,
+     "i0": 21,
+     "i1": 35,
+     "autres": [
+      [
+       "22/06",
+       "29/06"
+      ]
+     ]
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "17/04",
+     "fin": "24/07",
+     "pmax": 0.97,
+     "pmin": 0.813,
+     "i0": 16,
+     "i1": 114,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.16325551329052737
+   },
+   "riz_standard": {
+    "chirps": {
+     "ok": true,
+     "debut": "22/06",
+     "fin": "29/06",
+     "pmax": 0.816,
+     "pmin": 0.8,
+     "i0": 82,
+     "i1": 89,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "09/05",
+     "fin": "24/07",
+     "pmax": 0.97,
+     "pmin": 0.813,
+     "i0": 38,
+     "i1": 114,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.16325551329052737
+   },
+   "riz_prudent": {
+    "chirps": {
+     "ok": true,
+     "debut": "22/06",
+     "fin": "29/06",
+     "pmax": 0.816,
+     "pmin": 0.8,
+     "i0": 82,
+     "i1": 89,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "04/06",
+     "fin": "24/07",
+     "pmax": 0.956,
+     "pmin": 0.813,
+     "i0": 64,
+     "i1": 114,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.16325551329052737
+   },
+   "riz_tres_prudent": {
+    "chirps": {
+     "ok": false,
+     "debut": "17/06",
+     "fin": "03/07",
+     "pmax": 0.816,
+     "pmin": 0.767,
+     "i0": 77,
+     "i1": 93,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "04/07",
+     "fin": "24/07",
+     "pmax": 0.951,
+     "pmin": 0.813,
+     "i0": 94,
+     "i1": 114,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.16325551329052737
+   },
+   "coton_precoce": {
+    "chirps": {
+     "ok": true,
+     "debut": "27/04",
+     "fin": "11/05",
+     "pmax": 0.84,
+     "pmin": 0.805,
+     "i0": 26,
+     "i1": 40,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "17/04",
+     "fin": "13/06",
+     "pmax": 0.971,
+     "pmin": 0.814,
+     "i0": 16,
+     "i1": 73,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.10691100751791698
+   },
+   "coton_standard": {
+    "chirps": {
+     "ok": true,
+     "debut": "08/05",
+     "fin": "11/05",
+     "pmax": 0.83,
+     "pmin": 0.808,
+     "i0": 37,
+     "i1": 40,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "09/05",
+     "fin": "13/06",
+     "pmax": 0.97,
+     "pmin": 0.814,
+     "i0": 38,
+     "i1": 73,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.10691100751791698
+   },
+   "coton_prudent": {
+    "chirps": {
+     "ok": false,
+     "debut": "08/05",
+     "fin": "13/05",
+     "pmax": 0.83,
+     "pmin": 0.789,
+     "i0": 37,
+     "i1": 42,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "04/06",
+     "fin": "13/06",
+     "pmax": 0.908,
+     "pmin": 0.814,
+     "i0": 64,
+     "i1": 73,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.10691100751791698
+   },
+   "coton_tres_prudent": {
+    "chirps": {
+     "ok": false,
+     "debut": "31/05",
+     "fin": "18/06",
+     "pmax": 0.632,
+     "pmin": 0.583,
+     "i0": 60,
+     "i1": 78,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": false,
+     "debut": "19/06",
+     "fin": "20/06",
+     "pmax": 0.689,
+     "pmin": 0.663,
+     "i0": 79,
+     "i1": 80,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.10691100751791698
+   }
+  },
+  "P27": {
+   "mais_precoce": {
+    "chirps": {
+     "ok": true,
+     "debut": "30/04",
+     "fin": "30/07",
+     "pmax": 0.989,
+     "pmin": 0.822,
+     "i0": 29,
+     "i1": 120,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "02/05",
+     "fin": "04/08",
+     "pmax": 1.0,
+     "pmin": 0.806,
+     "i0": 31,
+     "i1": 125,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.029937518908107124
+   },
+   "mais_standard": {
+    "chirps": {
+     "ok": true,
+     "debut": "22/05",
+     "fin": "30/07",
+     "pmax": 0.989,
+     "pmin": 0.822,
+     "i0": 51,
+     "i1": 120,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "20/05",
+     "fin": "04/08",
+     "pmax": 1.0,
+     "pmin": 0.806,
+     "i0": 49,
+     "i1": 125,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.029937518908107124
+   },
+   "mais_prudent": {
+    "chirps": {
+     "ok": true,
+     "debut": "01/06",
+     "fin": "30/07",
+     "pmax": 0.989,
+     "pmin": 0.822,
+     "i0": 61,
+     "i1": 120,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "07/06",
+     "fin": "04/08",
+     "pmax": 1.0,
+     "pmin": 0.806,
+     "i0": 67,
+     "i1": 125,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.029937518908107124
+   },
+   "mais_tres_prudent": {
+    "chirps": {
+     "ok": true,
+     "debut": "16/06",
+     "fin": "30/07",
+     "pmax": 0.989,
+     "pmin": 0.822,
+     "i0": 76,
+     "i1": 120,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "30/06",
+     "fin": "04/08",
+     "pmax": 1.0,
+     "pmin": 0.806,
+     "i0": 90,
+     "i1": 125,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.029937518908107124
+   },
+   "riz_precoce": {
+    "chirps": {
+     "ok": true,
+     "debut": "30/04",
+     "fin": "19/07",
+     "pmax": 1.0,
+     "pmin": 0.824,
+     "i0": 29,
+     "i1": 109,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "02/05",
+     "fin": "24/07",
+     "pmax": 1.0,
+     "pmin": 0.827,
+     "i0": 31,
+     "i1": 114,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.02908877830679884
+   },
+   "riz_standard": {
+    "chirps": {
+     "ok": true,
+     "debut": "22/05",
+     "fin": "19/07",
+     "pmax": 1.0,
+     "pmin": 0.824,
+     "i0": 51,
+     "i1": 109,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "20/05",
+     "fin": "24/07",
+     "pmax": 1.0,
+     "pmin": 0.827,
+     "i0": 49,
+     "i1": 114,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.02908877830679884
+   },
+   "riz_prudent": {
+    "chirps": {
+     "ok": true,
+     "debut": "01/06",
+     "fin": "19/07",
+     "pmax": 1.0,
+     "pmin": 0.824,
+     "i0": 61,
+     "i1": 109,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "07/06",
+     "fin": "24/07",
+     "pmax": 1.0,
+     "pmin": 0.827,
+     "i0": 67,
+     "i1": 114,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.02908877830679884
+   },
+   "riz_tres_prudent": {
+    "chirps": {
+     "ok": true,
+     "debut": "16/06",
+     "fin": "19/07",
+     "pmax": 1.0,
+     "pmin": 0.824,
+     "i0": 76,
+     "i1": 109,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "30/06",
+     "fin": "24/07",
+     "pmax": 1.0,
+     "pmin": 0.827,
+     "i0": 90,
+     "i1": 114,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.02908877830679884
+   },
+   "coton_precoce": {
+    "chirps": {
+     "ok": true,
+     "debut": "30/04",
+     "fin": "11/06",
+     "pmax": 0.976,
+     "pmin": 0.81,
+     "i0": 29,
+     "i1": 71,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "02/05",
+     "fin": "15/06",
+     "pmax": 1.0,
+     "pmin": 0.806,
+     "i0": 31,
+     "i1": 75,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.02252096599668962
+   },
+   "coton_standard": {
+    "chirps": {
+     "ok": true,
+     "debut": "22/05",
+     "fin": "11/06",
+     "pmax": 0.963,
+     "pmin": 0.81,
+     "i0": 51,
+     "i1": 71,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "20/05",
+     "fin": "15/06",
+     "pmax": 1.0,
+     "pmin": 0.806,
+     "i0": 49,
+     "i1": 75,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.02252096599668962
+   },
+   "coton_prudent": {
+    "chirps": {
+     "ok": true,
+     "debut": "01/06",
+     "fin": "11/06",
+     "pmax": 0.962,
+     "pmin": 0.81,
+     "i0": 61,
+     "i1": 71,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "07/06",
+     "fin": "15/06",
+     "pmax": 0.971,
+     "pmin": 0.806,
+     "i0": 67,
+     "i1": 75,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.02252096599668962
+   },
+   "coton_tres_prudent": {
+    "chirps": {
+     "ok": false,
+     "debut": "06/06",
+     "fin": "08/06",
+     "pmax": 0.922,
+     "pmin": 0.884,
+     "i0": 66,
+     "i1": 68,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": false,
+     "debut": "09/06",
+     "fin": "11/06",
+     "pmax": 0.949,
+     "pmin": 0.913,
+     "i0": 69,
+     "i1": 71,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.02252096599668962
+   }
+  },
+  "P28": {
+   "mais_precoce": {
+    "chirps": {
+     "ok": true,
+     "debut": "05/05",
+     "fin": "06/08",
+     "pmax": 0.925,
+     "pmin": 0.767,
+     "i0": 34,
+     "i1": 127,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "23/04",
+     "fin": "11/08",
+     "pmax": 1.0,
+     "pmin": 0.802,
+     "i0": 22,
+     "i1": 132,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.12471933908675263
+   },
+   "mais_standard": {
+    "chirps": {
+     "ok": true,
+     "debut": "17/05",
+     "fin": "06/08",
+     "pmax": 0.925,
+     "pmin": 0.767,
+     "i0": 46,
+     "i1": 127,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "12/05",
+     "fin": "11/08",
+     "pmax": 1.0,
+     "pmin": 0.802,
+     "i0": 41,
+     "i1": 132,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.12471933908675263
+   },
+   "mais_prudent": {
+    "chirps": {
+     "ok": true,
+     "debut": "01/06",
+     "fin": "06/08",
+     "pmax": 0.925,
+     "pmin": 0.767,
+     "i0": 61,
+     "i1": 127,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "06/06",
+     "fin": "11/08",
+     "pmax": 1.0,
+     "pmin": 0.802,
+     "i0": 66,
+     "i1": 132,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.12471933908675263
+   },
+   "mais_tres_prudent": {
+    "chirps": {
+     "ok": true,
+     "debut": "26/06",
+     "fin": "06/08",
+     "pmax": 0.925,
+     "pmin": 0.817,
+     "i0": 86,
+     "i1": 127,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "28/06",
+     "fin": "11/08",
+     "pmax": 1.0,
+     "pmin": 0.802,
+     "i0": 88,
+     "i1": 132,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.12471933908675263
+   },
+   "riz_precoce": {
+    "chirps": {
+     "ok": true,
+     "debut": "24/04",
+     "fin": "18/07",
+     "pmax": 0.927,
+     "pmin": 0.805,
+     "i0": 23,
+     "i1": 108,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "23/04",
+     "fin": "30/07",
+     "pmax": 1.0,
+     "pmin": 0.821,
+     "i0": 22,
+     "i1": 120,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.12786893787127204
+   },
+   "riz_standard": {
+    "chirps": {
+     "ok": true,
+     "debut": "17/05",
+     "fin": "18/07",
+     "pmax": 0.927,
+     "pmin": 0.805,
+     "i0": 46,
+     "i1": 108,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "12/05",
+     "fin": "30/07",
+     "pmax": 1.0,
+     "pmin": 0.821,
+     "i0": 41,
+     "i1": 120,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.12786893787127204
+   },
+   "riz_prudent": {
+    "chirps": {
+     "ok": true,
+     "debut": "01/06",
+     "fin": "18/07",
+     "pmax": 0.927,
+     "pmin": 0.805,
+     "i0": 61,
+     "i1": 108,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "06/06",
+     "fin": "30/07",
+     "pmax": 1.0,
+     "pmin": 0.821,
+     "i0": 66,
+     "i1": 120,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.12786893787127204
+   },
+   "riz_tres_prudent": {
+    "chirps": {
+     "ok": true,
+     "debut": "26/06",
+     "fin": "18/07",
+     "pmax": 0.927,
+     "pmin": 0.806,
+     "i0": 86,
+     "i1": 108,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "28/06",
+     "fin": "30/07",
+     "pmax": 1.0,
+     "pmin": 0.821,
+     "i0": 88,
+     "i1": 120,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.12786893787127204
+   },
+   "coton_precoce": {
+    "chirps": {
+     "ok": true,
+     "debut": "27/04",
+     "fin": "29/05",
+     "pmax": 0.921,
+     "pmin": 0.8,
+     "i0": 26,
+     "i1": 58,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "23/04",
+     "fin": "22/06",
+     "pmax": 1.0,
+     "pmin": 0.808,
+     "i0": 22,
+     "i1": 82,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.08777584762645449
+   },
+   "coton_standard": {
+    "chirps": {
+     "ok": true,
+     "debut": "17/05",
+     "fin": "29/05",
+     "pmax": 0.903,
+     "pmin": 0.8,
+     "i0": 46,
+     "i1": 58,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "12/05",
+     "fin": "22/06",
+     "pmax": 1.0,
+     "pmin": 0.808,
+     "i0": 41,
+     "i1": 82,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.08777584762645449
+   },
+   "coton_prudent": {
+    "chirps": {
+     "ok": false,
+     "debut": "17/05",
+     "fin": "23/05",
+     "pmax": 0.903,
+     "pmin": 0.857,
+     "i0": 46,
+     "i1": 52,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "06/06",
+     "fin": "22/06",
+     "pmax": 1.0,
+     "pmin": 0.808,
+     "i0": 66,
+     "i1": 82,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.08777584762645449
+   },
+   "coton_tres_prudent": {
+    "chirps": {
+     "ok": false,
+     "debut": "01/06",
+     "fin": "18/06",
+     "pmax": 0.789,
+     "pmin": 0.749,
+     "i0": 61,
+     "i1": 78,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": false,
+     "debut": "11/06",
+     "fin": "15/06",
+     "pmax": 0.978,
+     "pmin": 0.94,
+     "i0": 71,
+     "i1": 75,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.08777584762645449
+   }
+  },
+  "P29": {
+   "mais_precoce": {
+    "chirps": {
+     "ok": true,
+     "debut": "30/04",
+     "fin": "10/08",
+     "pmax": 0.983,
+     "pmin": 0.817,
+     "i0": 29,
+     "i1": 131,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "24/04",
+     "fin": "14/08",
+     "pmax": 1.0,
+     "pmin": 0.81,
+     "i0": 23,
+     "i1": 135,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.0539849765339961
+   },
+   "mais_standard": {
+    "chirps": {
+     "ok": true,
+     "debut": "07/05",
+     "fin": "10/08",
+     "pmax": 0.983,
+     "pmin": 0.817,
+     "i0": 36,
+     "i1": 131,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "08/05",
+     "fin": "14/08",
+     "pmax": 1.0,
+     "pmin": 0.81,
+     "i0": 37,
+     "i1": 135,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.0539849765339961
+   },
+   "mais_prudent": {
+    "chirps": {
+     "ok": true,
+     "debut": "23/05",
+     "fin": "10/08",
+     "pmax": 0.983,
+     "pmin": 0.817,
+     "i0": 52,
+     "i1": 131,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "29/05",
+     "fin": "14/08",
+     "pmax": 1.0,
+     "pmin": 0.81,
+     "i0": 58,
+     "i1": 135,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.0539849765339961
+   },
+   "mais_tres_prudent": {
+    "chirps": {
+     "ok": true,
+     "debut": "08/06",
+     "fin": "10/08",
+     "pmax": 0.983,
+     "pmin": 0.817,
+     "i0": 68,
+     "i1": 131,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "18/06",
+     "fin": "14/08",
+     "pmax": 1.0,
+     "pmin": 0.81,
+     "i0": 78,
+     "i1": 135,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.0539849765339961
+   },
+   "riz_precoce": {
+    "chirps": {
+     "ok": true,
+     "debut": "30/04",
+     "fin": "27/07",
+     "pmax": 0.995,
+     "pmin": 0.806,
+     "i0": 29,
+     "i1": 117,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "24/04",
+     "fin": "03/08",
+     "pmax": 1.0,
+     "pmin": 0.814,
+     "i0": 23,
+     "i1": 124,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.06323569270581406
+   },
+   "riz_standard": {
+    "chirps": {
+     "ok": true,
+     "debut": "07/05",
+     "fin": "27/07",
+     "pmax": 0.995,
+     "pmin": 0.806,
+     "i0": 36,
+     "i1": 117,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "08/05",
+     "fin": "03/08",
+     "pmax": 1.0,
+     "pmin": 0.814,
+     "i0": 37,
+     "i1": 124,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.06323569270581406
+   },
+   "riz_prudent": {
+    "chirps": {
+     "ok": true,
+     "debut": "23/05",
+     "fin": "27/07",
+     "pmax": 0.989,
+     "pmin": 0.806,
+     "i0": 52,
+     "i1": 117,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "29/05",
+     "fin": "03/08",
+     "pmax": 1.0,
+     "pmin": 0.814,
+     "i0": 58,
+     "i1": 124,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.06323569270581406
+   },
+   "riz_tres_prudent": {
+    "chirps": {
+     "ok": true,
+     "debut": "08/06",
+     "fin": "27/07",
+     "pmax": 0.989,
+     "pmin": 0.806,
+     "i0": 68,
+     "i1": 117,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "18/06",
+     "fin": "03/08",
+     "pmax": 1.0,
+     "pmin": 0.814,
+     "i0": 78,
+     "i1": 124,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.06323569270581406
+   },
+   "coton_precoce": {
+    "chirps": {
+     "ok": true,
+     "debut": "30/04",
+     "fin": "22/06",
+     "pmax": 1.0,
+     "pmin": 0.803,
+     "i0": 29,
+     "i1": 82,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "24/04",
+     "fin": "25/06",
+     "pmax": 1.0,
+     "pmin": 0.814,
+     "i0": 23,
+     "i1": 85,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.03861145468288323
+   },
+   "coton_standard": {
+    "chirps": {
+     "ok": true,
+     "debut": "07/05",
+     "fin": "22/06",
+     "pmax": 1.0,
+     "pmin": 0.803,
+     "i0": 36,
+     "i1": 82,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "08/05",
+     "fin": "25/06",
+     "pmax": 1.0,
+     "pmin": 0.814,
+     "i0": 37,
+     "i1": 85,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.03861145468288323
+   },
+   "coton_prudent": {
+    "chirps": {
+     "ok": true,
+     "debut": "23/05",
+     "fin": "22/06",
+     "pmax": 0.941,
+     "pmin": 0.803,
+     "i0": 52,
+     "i1": 82,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "29/05",
+     "fin": "25/06",
+     "pmax": 1.0,
+     "pmin": 0.814,
+     "i0": 58,
+     "i1": 85,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.03861145468288323
+   },
+   "coton_tres_prudent": {
+    "chirps": {
+     "ok": true,
+     "debut": "08/06",
+     "fin": "22/06",
+     "pmax": 0.902,
+     "pmin": 0.803,
+     "i0": 68,
+     "i1": 82,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "18/06",
+     "fin": "25/06",
+     "pmax": 0.943,
+     "pmin": 0.814,
+     "i0": 78,
+     "i1": 85,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.03861145468288323
+   }
+  },
+  "P30": {
+   "mais_precoce": {
+    "chirps": {
+     "ok": true,
+     "debut": "14/04",
+     "fin": "25/04",
+     "pmax": 0.9,
+     "pmin": 0.813,
+     "i0": 13,
+     "i1": 24,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "12/04",
+     "fin": "13/08",
+     "pmax": 0.983,
+     "pmin": 0.832,
+     "i0": 11,
+     "i1": 134,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.19219919427669205
+   },
+   "mais_standard": {
+    "chirps": {
+     "ok": true,
+     "debut": "25/04",
+     "fin": "25/04",
+     "pmax": 0.813,
+     "pmin": 0.813,
+     "i0": 24,
+     "i1": 24,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "10/05",
+     "fin": "13/08",
+     "pmax": 0.983,
+     "pmin": 0.832,
+     "i0": 39,
+     "i1": 134,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.19219919427669205
+   },
+   "mais_prudent": {
+    "chirps": {
+     "ok": false,
+     "debut": "30/07",
+     "fin": "07/08",
+     "pmax": 0.829,
+     "pmin": 0.779,
+     "i0": 120,
+     "i1": 128,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "14/06",
+     "fin": "13/08",
+     "pmax": 0.983,
+     "pmin": 0.832,
+     "i0": 74,
+     "i1": 134,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.19219919427669205
+   },
+   "mais_tres_prudent": {
+    "chirps": {
+     "ok": false,
+     "debut": "26/07",
+     "fin": "11/08",
+     "pmax": 0.792,
+     "pmin": 0.746,
+     "i0": 116,
+     "i1": 132,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "04/07",
+     "fin": "13/08",
+     "pmax": 0.983,
+     "pmin": 0.832,
+     "i0": 94,
+     "i1": 134,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.19219919427669205
+   },
+   "riz_precoce": {
+    "chirps": {
+     "ok": false,
+     "debut": "01/04",
+     "fin": "05/05",
+     "pmax": 0.768,
+     "pmin": 0.721,
+     "i0": 0,
+     "i1": 34,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "12/04",
+     "fin": "03/08",
+     "pmax": 0.954,
+     "pmin": 0.819,
+     "i0": 11,
+     "i1": 124,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.19850738447843974
+   },
+   "riz_standard": {
+    "chirps": {
+     "ok": false,
+     "debut": "12/04",
+     "fin": "06/05",
+     "pmax": 0.759,
+     "pmin": 0.714,
+     "i0": 11,
+     "i1": 35,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "10/05",
+     "fin": "03/08",
+     "pmax": 0.954,
+     "pmin": 0.819,
+     "i0": 39,
+     "i1": 124,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.19850738447843974
+   },
+   "riz_prudent": {
+    "chirps": {
+     "ok": false,
+     "debut": "24/04",
+     "fin": "07/05",
+     "pmax": 0.751,
+     "pmin": 0.706,
+     "i0": 23,
+     "i1": 36,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "14/06",
+     "fin": "03/08",
+     "pmax": 0.952,
+     "pmin": 0.819,
+     "i0": 74,
+     "i1": 124,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.19850738447843974
+   },
+   "riz_tres_prudent": {
+    "chirps": {
+     "ok": false,
+     "debut": "01/06",
+     "fin": "26/06",
+     "pmax": 0.698,
+     "pmin": 0.648,
+     "i0": 61,
+     "i1": 86,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "04/07",
+     "fin": "03/08",
+     "pmax": 0.952,
+     "pmin": 0.819,
+     "i0": 94,
+     "i1": 124,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.19850738447843974
+   },
+   "coton_precoce": {
+    "chirps": {
+     "ok": false,
+     "debut": "01/04",
+     "fin": "13/04",
+     "pmax": 0.821,
+     "pmin": 0.773,
+     "i0": 0,
+     "i1": 12,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "12/04",
+     "fin": "19/06",
+     "pmax": 0.946,
+     "pmin": 0.811,
+     "i0": 11,
+     "i1": 79,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.12429187983576415
+   },
+   "coton_standard": {
+    "chirps": {
+     "ok": false,
+     "debut": "12/04",
+     "fin": "05/05",
+     "pmax": 0.779,
+     "pmin": 0.729,
+     "i0": 11,
+     "i1": 34,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "10/05",
+     "fin": "19/06",
+     "pmax": 0.946,
+     "pmin": 0.811,
+     "i0": 39,
+     "i1": 79,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.12429187983576415
+   },
+   "coton_prudent": {
+    "chirps": {
+     "ok": false,
+     "debut": "24/04",
+     "fin": "11/05",
+     "pmax": 0.751,
+     "pmin": 0.706,
+     "i0": 23,
+     "i1": 40,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "14/06",
+     "fin": "19/06",
+     "pmax": 0.873,
+     "pmin": 0.811,
+     "i0": 74,
+     "i1": 79,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.12429187983576415
+   },
+   "coton_tres_prudent": {
+    "chirps": {
+     "ok": false,
+     "debut": "01/06",
+     "fin": "17/06",
+     "pmax": 0.681,
+     "pmin": 0.632,
+     "i0": 61,
+     "i1": 77,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": false,
+     "debut": "24/06",
+     "fin": "25/06",
+     "pmax": 0.716,
+     "pmin": 0.687,
+     "i0": 84,
+     "i1": 85,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.12429187983576415
+   }
+  },
+  "P31": {
+   "mais_precoce": {
+    "chirps": {
+     "ok": true,
+     "debut": "30/04",
+     "fin": "07/08",
+     "pmax": 0.952,
+     "pmin": 0.817,
+     "i0": 29,
+     "i1": 128,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "22/04",
+     "fin": "10/08",
+     "pmax": 1.0,
+     "pmin": 0.814,
+     "i0": 21,
+     "i1": 131,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.07765563447169413
+   },
+   "mais_standard": {
+    "chirps": {
+     "ok": true,
+     "debut": "12/05",
+     "fin": "07/08",
+     "pmax": 0.952,
+     "pmin": 0.817,
+     "i0": 41,
+     "i1": 128,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "11/05",
+     "fin": "10/08",
+     "pmax": 1.0,
+     "pmin": 0.814,
+     "i0": 40,
+     "i1": 131,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.07765563447169413
+   },
+   "mais_prudent": {
+    "chirps": {
+     "ok": true,
+     "debut": "02/06",
+     "fin": "07/08",
+     "pmax": 0.952,
+     "pmin": 0.817,
+     "i0": 62,
+     "i1": 128,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "08/06",
+     "fin": "10/08",
+     "pmax": 1.0,
+     "pmin": 0.814,
+     "i0": 68,
+     "i1": 131,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.07765563447169413
+   },
+   "mais_tres_prudent": {
+    "chirps": {
+     "ok": true,
+     "debut": "15/06",
+     "fin": "07/08",
+     "pmax": 0.952,
+     "pmin": 0.817,
+     "i0": 75,
+     "i1": 128,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "27/06",
+     "fin": "10/08",
+     "pmax": 1.0,
+     "pmin": 0.814,
+     "i0": 87,
+     "i1": 131,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.07765563447169413
+   },
+   "riz_precoce": {
+    "chirps": {
+     "ok": true,
+     "debut": "30/04",
+     "fin": "24/07",
+     "pmax": 0.954,
+     "pmin": 0.813,
+     "i0": 29,
+     "i1": 114,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "22/04",
+     "fin": "31/07",
+     "pmax": 1.0,
+     "pmin": 0.808,
+     "i0": 21,
+     "i1": 121,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.08265221481841455
+   },
+   "riz_standard": {
+    "chirps": {
+     "ok": true,
+     "debut": "12/05",
+     "fin": "24/07",
+     "pmax": 0.954,
+     "pmin": 0.813,
+     "i0": 41,
+     "i1": 114,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "11/05",
+     "fin": "31/07",
+     "pmax": 1.0,
+     "pmin": 0.808,
+     "i0": 40,
+     "i1": 121,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.08265221481841455
+   },
+   "riz_prudent": {
+    "chirps": {
+     "ok": true,
+     "debut": "02/06",
+     "fin": "24/07",
+     "pmax": 0.937,
+     "pmin": 0.813,
+     "i0": 62,
+     "i1": 114,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "08/06",
+     "fin": "31/07",
+     "pmax": 1.0,
+     "pmin": 0.808,
+     "i0": 68,
+     "i1": 121,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.08265221481841455
+   },
+   "riz_tres_prudent": {
+    "chirps": {
+     "ok": true,
+     "debut": "15/06",
+     "fin": "24/07",
+     "pmax": 0.937,
+     "pmin": 0.813,
+     "i0": 75,
+     "i1": 114,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "27/06",
+     "fin": "31/07",
+     "pmax": 1.0,
+     "pmin": 0.808,
+     "i0": 87,
+     "i1": 121,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.08265221481841455
+   },
+   "coton_precoce": {
+    "chirps": {
+     "ok": true,
+     "debut": "30/04",
+     "fin": "14/06",
+     "pmax": 0.962,
+     "pmin": 0.802,
+     "i0": 29,
+     "i1": 74,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "22/04",
+     "fin": "21/06",
+     "pmax": 1.0,
+     "pmin": 0.814,
+     "i0": 21,
+     "i1": 81,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.058319495025844194
+   },
+   "coton_standard": {
+    "chirps": {
+     "ok": true,
+     "debut": "12/05",
+     "fin": "14/06",
+     "pmax": 0.962,
+     "pmin": 0.802,
+     "i0": 41,
+     "i1": 74,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "11/05",
+     "fin": "21/06",
+     "pmax": 1.0,
+     "pmin": 0.814,
+     "i0": 40,
+     "i1": 81,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.058319495025844194
+   },
+   "coton_prudent": {
+    "chirps": {
+     "ok": true,
+     "debut": "02/06",
+     "fin": "14/06",
+     "pmax": 0.886,
+     "pmin": 0.802,
+     "i0": 62,
+     "i1": 74,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "08/06",
+     "fin": "21/06",
+     "pmax": 0.99,
+     "pmin": 0.814,
+     "i0": 68,
+     "i1": 81,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.058319495025844194
+   },
+   "coton_tres_prudent": {
+    "chirps": {
+     "ok": false,
+     "debut": "01/06",
+     "fin": "10/06",
+     "pmax": 0.889,
+     "pmin": 0.841,
+     "i0": 61,
+     "i1": 70,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": false,
+     "debut": "08/06",
+     "fin": "14/06",
+     "pmax": 0.99,
+     "pmin": 0.941,
+     "i0": 68,
+     "i1": 74,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.058319495025844194
+   }
+  },
+  "P32": {
+   "mais_precoce": {
+    "chirps": {
+     "ok": true,
+     "debut": "12/05",
+     "fin": "30/07",
+     "pmax": 0.976,
+     "pmin": 0.803,
+     "i0": 41,
+     "i1": 120,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "05/05",
+     "fin": "02/08",
+     "pmax": 1.0,
+     "pmin": 0.805,
+     "i0": 34,
+     "i1": 123,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.06343848814670472
+   },
+   "mais_standard": {
+    "chirps": {
+     "ok": true,
+     "debut": "29/05",
+     "fin": "30/07",
+     "pmax": 0.976,
+     "pmin": 0.803,
+     "i0": 58,
+     "i1": 120,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "23/05",
+     "fin": "02/08",
+     "pmax": 1.0,
+     "pmin": 0.805,
+     "i0": 52,
+     "i1": 123,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.06343848814670472
+   },
+   "mais_prudent": {
+    "chirps": {
+     "ok": true,
+     "debut": "06/06",
+     "fin": "30/07",
+     "pmax": 0.976,
+     "pmin": 0.803,
+     "i0": 66,
+     "i1": 120,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "14/06",
+     "fin": "02/08",
+     "pmax": 1.0,
+     "pmin": 0.805,
+     "i0": 74,
+     "i1": 123,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.06343848814670472
+   },
+   "mais_tres_prudent": {
+    "chirps": {
+     "ok": true,
+     "debut": "21/06",
+     "fin": "30/07",
+     "pmax": 0.976,
+     "pmin": 0.803,
+     "i0": 81,
+     "i1": 120,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "01/07",
+     "fin": "02/08",
+     "pmax": 1.0,
+     "pmin": 0.805,
+     "i0": 91,
+     "i1": 123,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.06343848814670472
+   },
+   "riz_precoce": {
+    "chirps": {
+     "ok": true,
+     "debut": "12/05",
+     "fin": "18/07",
+     "pmax": 0.992,
+     "pmin": 0.813,
+     "i0": 41,
+     "i1": 108,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "05/05",
+     "fin": "22/07",
+     "pmax": 1.0,
+     "pmin": 0.827,
+     "i0": 34,
+     "i1": 112,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.06257791815681633
+   },
+   "riz_standard": {
+    "chirps": {
+     "ok": true,
+     "debut": "29/05",
+     "fin": "18/07",
+     "pmax": 0.992,
+     "pmin": 0.813,
+     "i0": 58,
+     "i1": 108,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "23/05",
+     "fin": "22/07",
+     "pmax": 1.0,
+     "pmin": 0.827,
+     "i0": 52,
+     "i1": 112,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.06257791815681633
+   },
+   "riz_prudent": {
+    "chirps": {
+     "ok": true,
+     "debut": "06/06",
+     "fin": "18/07",
+     "pmax": 0.992,
+     "pmin": 0.813,
+     "i0": 66,
+     "i1": 108,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "14/06",
+     "fin": "22/07",
+     "pmax": 1.0,
+     "pmin": 0.827,
+     "i0": 74,
+     "i1": 112,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.06257791815681633
+   },
+   "riz_tres_prudent": {
+    "chirps": {
+     "ok": true,
+     "debut": "21/06",
+     "fin": "18/07",
+     "pmax": 0.992,
+     "pmin": 0.813,
+     "i0": 81,
+     "i1": 108,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "01/07",
+     "fin": "22/07",
+     "pmax": 1.0,
+     "pmin": 0.827,
+     "i0": 91,
+     "i1": 112,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.06257791815681633
+   },
+   "coton_precoce": {
+    "chirps": {
+     "ok": true,
+     "debut": "12/05",
+     "fin": "09/06",
+     "pmax": 0.913,
+     "pmin": 0.816,
+     "i0": 41,
+     "i1": 69,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "05/05",
+     "fin": "13/06",
+     "pmax": 1.0,
+     "pmin": 0.805,
+     "i0": 34,
+     "i1": 73,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.049290778644186635
+   },
+   "coton_standard": {
+    "chirps": {
+     "ok": true,
+     "debut": "29/05",
+     "fin": "09/06",
+     "pmax": 0.911,
+     "pmin": 0.816,
+     "i0": 58,
+     "i1": 69,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "23/05",
+     "fin": "13/06",
+     "pmax": 1.0,
+     "pmin": 0.805,
+     "i0": 52,
+     "i1": 73,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.049290778644186635
+   },
+   "coton_prudent": {
+    "chirps": {
+     "ok": true,
+     "debut": "06/06",
+     "fin": "09/06",
+     "pmax": 0.87,
+     "pmin": 0.816,
+     "i0": 66,
+     "i1": 69,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": false,
+     "debut": "30/05",
+     "fin": "07/06",
+     "pmax": 0.998,
+     "pmin": 0.952,
+     "i0": 59,
+     "i1": 67,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.049290778644186635
+   },
+   "coton_tres_prudent": {
+    "chirps": {
+     "ok": false,
+     "debut": "02/06",
+     "fin": "06/06",
+     "pmax": 0.905,
+     "pmin": 0.87,
+     "i0": 62,
+     "i1": 66,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": false,
+     "debut": "20/06",
+     "fin": "21/06",
+     "pmax": 0.516,
+     "pmin": 0.471,
+     "i0": 80,
+     "i1": 81,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.049290778644186635
+   }
+  },
+  "P33": {
+   "mais_precoce": {
+    "chirps": {
+     "ok": true,
+     "debut": "05/05",
+     "fin": "05/08",
+     "pmax": 0.925,
+     "pmin": 0.767,
+     "i0": 34,
+     "i1": 126,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "23/04",
+     "fin": "09/08",
+     "pmax": 1.0,
+     "pmin": 0.821,
+     "i0": 22,
+     "i1": 130,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.12252420781832536
+   },
+   "mais_standard": {
+    "chirps": {
+     "ok": true,
+     "debut": "17/05",
+     "fin": "05/08",
+     "pmax": 0.925,
+     "pmin": 0.767,
+     "i0": 46,
+     "i1": 126,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "12/05",
+     "fin": "09/08",
+     "pmax": 1.0,
+     "pmin": 0.821,
+     "i0": 41,
+     "i1": 130,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.12252420781832536
+   },
+   "mais_prudent": {
+    "chirps": {
+     "ok": true,
+     "debut": "01/06",
+     "fin": "05/08",
+     "pmax": 0.925,
+     "pmin": 0.767,
+     "i0": 61,
+     "i1": 126,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "06/06",
+     "fin": "09/08",
+     "pmax": 1.0,
+     "pmin": 0.821,
+     "i0": 66,
+     "i1": 130,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.12252420781832536
+   },
+   "mais_tres_prudent": {
+    "chirps": {
+     "ok": true,
+     "debut": "26/06",
+     "fin": "05/08",
+     "pmax": 0.925,
+     "pmin": 0.811,
+     "i0": 86,
+     "i1": 126,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "28/06",
+     "fin": "09/08",
+     "pmax": 1.0,
+     "pmin": 0.821,
+     "i0": 88,
+     "i1": 130,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.12252420781832536
+   },
+   "riz_precoce": {
+    "chirps": {
+     "ok": true,
+     "debut": "24/04",
+     "fin": "17/07",
+     "pmax": 0.927,
+     "pmin": 0.805,
+     "i0": 23,
+     "i1": 107,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "23/04",
+     "fin": "29/07",
+     "pmax": 1.0,
+     "pmin": 0.816,
+     "i0": 22,
+     "i1": 119,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.12581282405045235
+   },
+   "riz_standard": {
+    "chirps": {
+     "ok": true,
+     "debut": "17/05",
+     "fin": "17/07",
+     "pmax": 0.927,
+     "pmin": 0.805,
+     "i0": 46,
+     "i1": 107,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "12/05",
+     "fin": "29/07",
+     "pmax": 1.0,
+     "pmin": 0.816,
+     "i0": 41,
+     "i1": 119,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.12581282405045235
+   },
+   "riz_prudent": {
+    "chirps": {
+     "ok": true,
+     "debut": "01/06",
+     "fin": "17/07",
+     "pmax": 0.927,
+     "pmin": 0.805,
+     "i0": 61,
+     "i1": 107,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "06/06",
+     "fin": "29/07",
+     "pmax": 1.0,
+     "pmin": 0.816,
+     "i0": 66,
+     "i1": 119,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.12581282405045235
+   },
+   "riz_tres_prudent": {
+    "chirps": {
+     "ok": true,
+     "debut": "26/06",
+     "fin": "17/07",
+     "pmax": 0.927,
+     "pmin": 0.811,
+     "i0": 86,
+     "i1": 107,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "28/06",
+     "fin": "29/07",
+     "pmax": 1.0,
+     "pmin": 0.816,
+     "i0": 88,
+     "i1": 119,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.12581282405045235
+   },
+   "coton_precoce": {
+    "chirps": {
+     "ok": true,
+     "debut": "27/04",
+     "fin": "29/05",
+     "pmax": 0.921,
+     "pmin": 0.8,
+     "i0": 26,
+     "i1": 58,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "23/04",
+     "fin": "20/06",
+     "pmax": 1.0,
+     "pmin": 0.824,
+     "i0": 22,
+     "i1": 80,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.08624041864004514
+   },
+   "coton_standard": {
+    "chirps": {
+     "ok": true,
+     "debut": "17/05",
+     "fin": "29/05",
+     "pmax": 0.903,
+     "pmin": 0.8,
+     "i0": 46,
+     "i1": 58,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "12/05",
+     "fin": "20/06",
+     "pmax": 1.0,
+     "pmin": 0.824,
+     "i0": 41,
+     "i1": 80,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.08624041864004514
+   },
+   "coton_prudent": {
+    "chirps": {
+     "ok": false,
+     "debut": "17/05",
+     "fin": "23/05",
+     "pmax": 0.903,
+     "pmin": 0.857,
+     "i0": 46,
+     "i1": 52,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "06/06",
+     "fin": "20/06",
+     "pmax": 0.997,
+     "pmin": 0.824,
+     "i0": 66,
+     "i1": 80,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.08624041864004514
+   },
+   "coton_tres_prudent": {
+    "chirps": {
+     "ok": false,
+     "debut": "01/06",
+     "fin": "16/06",
+     "pmax": 0.789,
+     "pmin": 0.746,
+     "i0": 61,
+     "i1": 76,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": false,
+     "debut": "11/06",
+     "fin": "15/06",
+     "pmax": 0.97,
+     "pmin": 0.922,
+     "i0": 71,
+     "i1": 75,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.08624041864004514
+   }
+  },
+  "P34": {
+   "mais_precoce": {
+    "chirps": {
+     "ok": true,
+     "debut": "28/06",
+     "fin": "01/08",
+     "pmax": 0.898,
+     "pmin": 0.8,
+     "i0": 88,
+     "i1": 122,
+     "autres": [
+      [
+       "21/04",
+       "23/04"
+      ],
+      [
+       "11/05",
+       "17/05"
+      ]
+     ]
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "23/04",
+     "fin": "07/08",
+     "pmax": 1.0,
+     "pmin": 0.81,
+     "i0": 22,
+     "i1": 128,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.15362692689956925
+   },
+   "mais_standard": {
+    "chirps": {
+     "ok": true,
+     "debut": "28/06",
+     "fin": "01/08",
+     "pmax": 0.898,
+     "pmin": 0.8,
+     "i0": 88,
+     "i1": 122,
+     "autres": [
+      [
+       "11/05",
+       "17/05"
+      ]
+     ]
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "10/05",
+     "fin": "07/08",
+     "pmax": 1.0,
+     "pmin": 0.81,
+     "i0": 39,
+     "i1": 128,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.15362692689956925
+   },
+   "mais_prudent": {
+    "chirps": {
+     "ok": true,
+     "debut": "28/06",
+     "fin": "01/08",
+     "pmax": 0.898,
+     "pmin": 0.8,
+     "i0": 88,
+     "i1": 122,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "09/06",
+     "fin": "07/08",
+     "pmax": 0.992,
+     "pmin": 0.81,
+     "i0": 69,
+     "i1": 128,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.15362692689956925
+   },
+   "mais_tres_prudent": {
+    "chirps": {
+     "ok": true,
+     "debut": "29/06",
+     "fin": "01/08",
+     "pmax": 0.898,
+     "pmin": 0.8,
+     "i0": 89,
+     "i1": 122,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "01/07",
+     "fin": "07/08",
+     "pmax": 0.992,
+     "pmin": 0.81,
+     "i0": 91,
+     "i1": 128,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.15362692689956925
+   },
+   "riz_precoce": {
+    "chirps": {
+     "ok": true,
+     "debut": "21/06",
+     "fin": "19/07",
+     "pmax": 0.908,
+     "pmin": 0.803,
+     "i0": 81,
+     "i1": 109,
+     "autres": [
+      [
+       "25/04",
+       "20/05"
+      ]
+     ]
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "23/04",
+     "fin": "27/07",
+     "pmax": 1.0,
+     "pmin": 0.813,
+     "i0": 22,
+     "i1": 117,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.1465270909365214
+   },
+   "riz_standard": {
+    "chirps": {
+     "ok": true,
+     "debut": "21/06",
+     "fin": "19/07",
+     "pmax": 0.908,
+     "pmin": 0.803,
+     "i0": 81,
+     "i1": 109,
+     "autres": [
+      [
+       "05/05",
+       "20/05"
+      ]
+     ]
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "10/05",
+     "fin": "27/07",
+     "pmax": 1.0,
+     "pmin": 0.813,
+     "i0": 39,
+     "i1": 117,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.1465270909365214
+   },
+   "riz_prudent": {
+    "chirps": {
+     "ok": true,
+     "debut": "21/06",
+     "fin": "19/07",
+     "pmax": 0.908,
+     "pmin": 0.803,
+     "i0": 81,
+     "i1": 109,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "09/06",
+     "fin": "27/07",
+     "pmax": 1.0,
+     "pmin": 0.813,
+     "i0": 69,
+     "i1": 117,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.1465270909365214
+   },
+   "riz_tres_prudent": {
+    "chirps": {
+     "ok": true,
+     "debut": "29/06",
+     "fin": "19/07",
+     "pmax": 0.908,
+     "pmin": 0.803,
+     "i0": 89,
+     "i1": 109,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "01/07",
+     "fin": "27/07",
+     "pmax": 0.994,
+     "pmin": 0.813,
+     "i0": 91,
+     "i1": 117,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.1465270909365214
+   },
+   "coton_precoce": {
+    "chirps": {
+     "ok": true,
+     "debut": "26/04",
+     "fin": "21/05",
+     "pmax": 0.884,
+     "pmin": 0.8,
+     "i0": 25,
+     "i1": 50,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "23/04",
+     "fin": "18/06",
+     "pmax": 0.997,
+     "pmin": 0.817,
+     "i0": 22,
+     "i1": 78,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.11208983809357292
+   },
+   "coton_standard": {
+    "chirps": {
+     "ok": true,
+     "debut": "05/05",
+     "fin": "21/05",
+     "pmax": 0.884,
+     "pmin": 0.813,
+     "i0": 34,
+     "i1": 50,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "10/05",
+     "fin": "18/06",
+     "pmax": 0.997,
+     "pmin": 0.817,
+     "i0": 39,
+     "i1": 78,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.11208983809357292
+   },
+   "coton_prudent": {
+    "chirps": {
+     "ok": false,
+     "debut": "14/05",
+     "fin": "19/05",
+     "pmax": 0.883,
+     "pmin": 0.844,
+     "i0": 43,
+     "i1": 48,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "09/06",
+     "fin": "18/06",
+     "pmax": 0.962,
+     "pmin": 0.817,
+     "i0": 69,
+     "i1": 78,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.11208983809357292
+   },
+   "coton_tres_prudent": {
+    "chirps": {
+     "ok": false,
+     "debut": "05/06",
+     "fin": "15/06",
+     "pmax": 0.659,
+     "pmin": 0.611,
+     "i0": 65,
+     "i1": 75,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": false,
+     "debut": "24/06",
+     "fin": "25/06",
+     "pmax": 0.586,
+     "pmin": 0.543,
+     "i0": 84,
+     "i1": 85,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.11208983809357292
+   }
+  },
+  "P35": {
+   "mais_precoce": {
+    "chirps": {
+     "ok": true,
+     "debut": "17/05",
+     "fin": "29/07",
+     "pmax": 1.0,
+     "pmin": 0.802,
+     "i0": 46,
+     "i1": 119,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "12/05",
+     "fin": "31/07",
+     "pmax": 1.0,
+     "pmin": 0.822,
+     "i0": 41,
+     "i1": 121,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.06295233149808308
+   },
+   "mais_standard": {
+    "chirps": {
+     "ok": true,
+     "debut": "02/06",
+     "fin": "29/07",
+     "pmax": 1.0,
+     "pmin": 0.802,
+     "i0": 62,
+     "i1": 119,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "01/06",
+     "fin": "31/07",
+     "pmax": 1.0,
+     "pmin": 0.822,
+     "i0": 61,
+     "i1": 121,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.06295233149808308
+   },
+   "mais_prudent": {
+    "chirps": {
+     "ok": true,
+     "debut": "20/06",
+     "fin": "29/07",
+     "pmax": 1.0,
+     "pmin": 0.802,
+     "i0": 80,
+     "i1": 119,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "21/06",
+     "fin": "31/07",
+     "pmax": 1.0,
+     "pmin": 0.822,
+     "i0": 81,
+     "i1": 121,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.06295233149808308
+   },
+   "mais_tres_prudent": {
+    "chirps": {
+     "ok": true,
+     "debut": "24/06",
+     "fin": "29/07",
+     "pmax": 1.0,
+     "pmin": 0.802,
+     "i0": 84,
+     "i1": 119,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "09/07",
+     "fin": "31/07",
+     "pmax": 1.0,
+     "pmin": 0.822,
+     "i0": 99,
+     "i1": 121,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.06295233149808308
+   },
+   "riz_precoce": {
+    "chirps": {
+     "ok": true,
+     "debut": "17/05",
+     "fin": "18/07",
+     "pmax": 1.0,
+     "pmin": 0.822,
+     "i0": 46,
+     "i1": 108,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "12/05",
+     "fin": "21/07",
+     "pmax": 1.0,
+     "pmin": 0.822,
+     "i0": 41,
+     "i1": 111,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.05134776089491304
+   },
+   "riz_standard": {
+    "chirps": {
+     "ok": true,
+     "debut": "02/06",
+     "fin": "18/07",
+     "pmax": 1.0,
+     "pmin": 0.822,
+     "i0": 62,
+     "i1": 108,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "01/06",
+     "fin": "21/07",
+     "pmax": 1.0,
+     "pmin": 0.822,
+     "i0": 61,
+     "i1": 111,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.05134776089491304
+   },
+   "riz_prudent": {
+    "chirps": {
+     "ok": true,
+     "debut": "20/06",
+     "fin": "18/07",
+     "pmax": 1.0,
+     "pmin": 0.822,
+     "i0": 80,
+     "i1": 108,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "21/06",
+     "fin": "21/07",
+     "pmax": 1.0,
+     "pmin": 0.822,
+     "i0": 81,
+     "i1": 111,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.05134776089491304
+   },
+   "riz_tres_prudent": {
+    "chirps": {
+     "ok": true,
+     "debut": "24/06",
+     "fin": "18/07",
+     "pmax": 1.0,
+     "pmin": 0.822,
+     "i0": 84,
+     "i1": 108,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "09/07",
+     "fin": "21/07",
+     "pmax": 0.992,
+     "pmin": 0.822,
+     "i0": 99,
+     "i1": 111,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.05134776089491304
+   },
+   "coton_precoce": {
+    "chirps": {
+     "ok": true,
+     "debut": "17/05",
+     "fin": "07/06",
+     "pmax": 0.917,
+     "pmin": 0.8,
+     "i0": 46,
+     "i1": 67,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "12/05",
+     "fin": "11/06",
+     "pmax": 1.0,
+     "pmin": 0.822,
+     "i0": 41,
+     "i1": 71,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.04689103432100627
+   },
+   "coton_standard": {
+    "chirps": {
+     "ok": true,
+     "debut": "02/06",
+     "fin": "07/06",
+     "pmax": 0.856,
+     "pmin": 0.8,
+     "i0": 62,
+     "i1": 67,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "01/06",
+     "fin": "11/06",
+     "pmax": 0.986,
+     "pmin": 0.822,
+     "i0": 61,
+     "i1": 71,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.04689103432100627
+   },
+   "coton_prudent": {
+    "chirps": {
+     "ok": false,
+     "debut": "31/05",
+     "fin": "05/06",
+     "pmax": 0.871,
+     "pmin": 0.832,
+     "i0": 60,
+     "i1": 65,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": false,
+     "debut": "08/06",
+     "fin": "10/06",
+     "pmax": 0.898,
+     "pmin": 0.851,
+     "i0": 68,
+     "i1": 70,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.04689103432100627
+   },
+   "coton_tres_prudent": {
+    "chirps": {
+     "ok": false,
+     "debut": "09/06",
+     "fin": "10/06",
+     "pmax": 0.757,
+     "pmin": 0.727,
+     "i0": 69,
+     "i1": 70,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": false,
+     "debut": "30/06",
+     "fin": "02/07",
+     "pmax": 0.11,
+     "pmin": 0.068,
+     "i0": 90,
+     "i1": 92,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.04689103432100627
+   }
+  },
+  "P36": {
+   "mais_precoce": {
+    "chirps": {
+     "ok": true,
+     "debut": "19/04",
+     "fin": "01/06",
+     "pmax": 0.867,
+     "pmin": 0.802,
+     "i0": 18,
+     "i1": 61,
+     "autres": [
+      [
+       "21/06",
+       "25/07"
+      ]
+     ]
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "24/04",
+     "fin": "04/08",
+     "pmax": 1.0,
+     "pmin": 0.808,
+     "i0": 23,
+     "i1": 125,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.12191967868905305
+   },
+   "mais_standard": {
+    "chirps": {
+     "ok": true,
+     "debut": "21/06",
+     "fin": "25/07",
+     "pmax": 0.913,
+     "pmin": 0.783,
+     "i0": 81,
+     "i1": 115,
+     "autres": [
+      [
+       "19/05",
+       "01/06"
+      ]
+     ]
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "16/05",
+     "fin": "04/08",
+     "pmax": 0.997,
+     "pmin": 0.808,
+     "i0": 45,
+     "i1": 125,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.12191967868905305
+   },
+   "mais_prudent": {
+    "chirps": {
+     "ok": true,
+     "debut": "21/06",
+     "fin": "25/07",
+     "pmax": 0.913,
+     "pmin": 0.783,
+     "i0": 81,
+     "i1": 115,
+     "autres": [
+      [
+       "01/06",
+       "01/06"
+      ]
+     ]
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "22/06",
+     "fin": "04/08",
+     "pmax": 0.992,
+     "pmin": 0.808,
+     "i0": 82,
+     "i1": 125,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.12191967868905305
+   },
+   "mais_tres_prudent": {
+    "chirps": {
+     "ok": true,
+     "debut": "30/06",
+     "fin": "25/07",
+     "pmax": 0.913,
+     "pmin": 0.783,
+     "i0": 90,
+     "i1": 115,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "03/07",
+     "fin": "04/08",
+     "pmax": 0.99,
+     "pmin": 0.808,
+     "i0": 93,
+     "i1": 125,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.12191967868905305
+   },
+   "riz_precoce": {
+    "chirps": {
+     "ok": true,
+     "debut": "08/06",
+     "fin": "13/07",
+     "pmax": 0.916,
+     "pmin": 0.802,
+     "i0": 68,
+     "i1": 103,
+     "autres": [
+      [
+       "19/04",
+       "17/05"
+      ]
+     ]
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "24/04",
+     "fin": "22/07",
+     "pmax": 1.0,
+     "pmin": 0.81,
+     "i0": 23,
+     "i1": 112,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.10951658700258138
+   },
+   "riz_standard": {
+    "chirps": {
+     "ok": true,
+     "debut": "08/06",
+     "fin": "13/07",
+     "pmax": 0.916,
+     "pmin": 0.802,
+     "i0": 68,
+     "i1": 103,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "16/05",
+     "fin": "22/07",
+     "pmax": 1.0,
+     "pmin": 0.81,
+     "i0": 45,
+     "i1": 112,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.10951658700258138
+   },
+   "riz_prudent": {
+    "chirps": {
+     "ok": true,
+     "debut": "08/06",
+     "fin": "13/07",
+     "pmax": 0.916,
+     "pmin": 0.802,
+     "i0": 68,
+     "i1": 103,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "22/06",
+     "fin": "22/07",
+     "pmax": 1.0,
+     "pmin": 0.81,
+     "i0": 82,
+     "i1": 112,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.10951658700258138
+   },
+   "riz_tres_prudent": {
+    "chirps": {
+     "ok": true,
+     "debut": "30/06",
+     "fin": "13/07",
+     "pmax": 0.916,
+     "pmin": 0.81,
+     "i0": 90,
+     "i1": 103,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "03/07",
+     "fin": "22/07",
+     "pmax": 0.987,
+     "pmin": 0.81,
+     "i0": 93,
+     "i1": 112,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.10951658700258138
+   },
+   "coton_precoce": {
+    "chirps": {
+     "ok": true,
+     "debut": "19/04",
+     "fin": "20/05",
+     "pmax": 0.913,
+     "pmin": 0.803,
+     "i0": 18,
+     "i1": 49,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "24/04",
+     "fin": "16/06",
+     "pmax": 1.0,
+     "pmin": 0.802,
+     "i0": 23,
+     "i1": 76,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.08275229456368581
+   },
+   "coton_standard": {
+    "chirps": {
+     "ok": true,
+     "debut": "19/05",
+     "fin": "20/05",
+     "pmax": 0.821,
+     "pmin": 0.806,
+     "i0": 48,
+     "i1": 49,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "16/05",
+     "fin": "16/06",
+     "pmax": 0.987,
+     "pmin": 0.802,
+     "i0": 45,
+     "i1": 76,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.08275229456368581
+   },
+   "coton_prudent": {
+    "chirps": {
+     "ok": false,
+     "debut": "13/05",
+     "fin": "18/05",
+     "pmax": 0.884,
+     "pmin": 0.835,
+     "i0": 42,
+     "i1": 47,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": false,
+     "debut": "01/06",
+     "fin": "12/06",
+     "pmax": 0.925,
+     "pmin": 0.879,
+     "i0": 61,
+     "i1": 72,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.08275229456368581
+   },
+   "coton_tres_prudent": {
+    "chirps": {
+     "ok": false,
+     "debut": "01/06",
+     "fin": "12/06",
+     "pmax": 0.737,
+     "pmin": 0.689,
+     "i0": 61,
+     "i1": 72,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": false,
+     "debut": "24/06",
+     "fin": "25/06",
+     "pmax": 0.505,
+     "pmin": 0.459,
+     "i0": 84,
+     "i1": 85,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.08275229456368581
+   }
+  },
+  "P37": {
+   "mais_precoce": {
+    "chirps": {
+     "ok": true,
+     "debut": "19/04",
+     "fin": "06/08",
+     "pmax": 0.949,
+     "pmin": 0.792,
+     "i0": 18,
+     "i1": 127,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "15/04",
+     "fin": "14/08",
+     "pmax": 1.0,
+     "pmin": 0.814,
+     "i0": 14,
+     "i1": 135,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.10402373890935973
+   },
+   "mais_standard": {
+    "chirps": {
+     "ok": true,
+     "debut": "01/05",
+     "fin": "06/08",
+     "pmax": 0.949,
+     "pmin": 0.792,
+     "i0": 30,
+     "i1": 127,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "03/05",
+     "fin": "14/08",
+     "pmax": 1.0,
+     "pmin": 0.814,
+     "i0": 32,
+     "i1": 135,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.10402373890935973
+   },
+   "mais_prudent": {
+    "chirps": {
+     "ok": true,
+     "debut": "23/05",
+     "fin": "06/08",
+     "pmax": 0.929,
+     "pmin": 0.792,
+     "i0": 52,
+     "i1": 127,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "30/05",
+     "fin": "14/08",
+     "pmax": 1.0,
+     "pmin": 0.814,
+     "i0": 59,
+     "i1": 135,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.10402373890935973
+   },
+   "mais_tres_prudent": {
+    "chirps": {
+     "ok": true,
+     "debut": "17/06",
+     "fin": "06/08",
+     "pmax": 0.919,
+     "pmin": 0.802,
+     "i0": 77,
+     "i1": 127,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "29/06",
+     "fin": "14/08",
+     "pmax": 1.0,
+     "pmin": 0.814,
+     "i0": 89,
+     "i1": 135,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.10402373890935973
+   },
+   "riz_precoce": {
+    "chirps": {
+     "ok": true,
+     "debut": "19/04",
+     "fin": "17/07",
+     "pmax": 0.949,
+     "pmin": 0.803,
+     "i0": 18,
+     "i1": 107,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "15/04",
+     "fin": "04/08",
+     "pmax": 1.0,
+     "pmin": 0.805,
+     "i0": 14,
+     "i1": 125,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.10553478578688655
+   },
+   "riz_standard": {
+    "chirps": {
+     "ok": true,
+     "debut": "01/05",
+     "fin": "17/07",
+     "pmax": 0.949,
+     "pmin": 0.803,
+     "i0": 30,
+     "i1": 107,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "03/05",
+     "fin": "04/08",
+     "pmax": 1.0,
+     "pmin": 0.805,
+     "i0": 32,
+     "i1": 125,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.10553478578688655
+   },
+   "riz_prudent": {
+    "chirps": {
+     "ok": true,
+     "debut": "23/05",
+     "fin": "17/07",
+     "pmax": 0.935,
+     "pmin": 0.803,
+     "i0": 52,
+     "i1": 107,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "30/05",
+     "fin": "04/08",
+     "pmax": 1.0,
+     "pmin": 0.805,
+     "i0": 59,
+     "i1": 125,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.10553478578688655
+   },
+   "riz_tres_prudent": {
+    "chirps": {
+     "ok": true,
+     "debut": "17/06",
+     "fin": "17/07",
+     "pmax": 0.935,
+     "pmin": 0.803,
+     "i0": 77,
+     "i1": 107,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "29/06",
+     "fin": "04/08",
+     "pmax": 1.0,
+     "pmin": 0.805,
+     "i0": 89,
+     "i1": 125,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.10553478578688655
+   },
+   "coton_precoce": {
+    "chirps": {
+     "ok": true,
+     "debut": "19/04",
+     "fin": "07/06",
+     "pmax": 0.957,
+     "pmin": 0.802,
+     "i0": 18,
+     "i1": 67,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "15/04",
+     "fin": "24/06",
+     "pmax": 1.0,
+     "pmin": 0.805,
+     "i0": 14,
+     "i1": 84,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.06368572595229921
+   },
+   "coton_standard": {
+    "chirps": {
+     "ok": true,
+     "debut": "01/05",
+     "fin": "07/06",
+     "pmax": 0.957,
+     "pmin": 0.802,
+     "i0": 30,
+     "i1": 67,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "03/05",
+     "fin": "24/06",
+     "pmax": 1.0,
+     "pmin": 0.805,
+     "i0": 32,
+     "i1": 84,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.06368572595229921
+   },
+   "coton_prudent": {
+    "chirps": {
+     "ok": true,
+     "debut": "23/05",
+     "fin": "07/06",
+     "pmax": 0.892,
+     "pmin": 0.802,
+     "i0": 52,
+     "i1": 67,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": true,
+     "debut": "30/05",
+     "fin": "24/06",
+     "pmax": 0.994,
+     "pmin": 0.805,
+     "i0": 59,
+     "i1": 84,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.06368572595229921
+   },
+   "coton_tres_prudent": {
+    "chirps": {
+     "ok": false,
+     "debut": "20/05",
+     "fin": "25/05",
+     "pmax": 0.919,
+     "pmin": 0.876,
+     "i0": 49,
+     "i1": 54,
+     "autres": []
+    },
+    "tamsat": {
+     "ok": false,
+     "debut": "08/06",
+     "fin": "14/06",
+     "pmax": 0.975,
+     "pmin": 0.93,
+     "i0": 68,
+     "i1": 74,
+     "autres": []
+    },
+    "ecart_moyen_proba": 0.06368572595229921
+   }
+  }
+ },
+ "resume": {
+  "mais": {
+   "precoce": {
+    "ecart_debut_med": -5.0,
+    "ecart_fin_med": 3.0,
+    "ecart_debut_abs_moy": 14.28,
+    "ecart_fin_abs_moy": 13.4,
+    "ecart_pmax_med": 2.400000000000002,
+    "ok_chirps": 25,
+    "ok_tamsat": 25,
+    "ecart_moyen_proba": 0.08439601345156897
+   },
+   "standard": {
+    "ecart_debut_med": -2.0,
+    "ecart_fin_med": 3.0,
+    "ecart_debut_abs_moy": 11.08,
+    "ecart_fin_abs_moy": 11.24,
+    "ecart_pmax_med": 2.400000000000002,
+    "ok_chirps": 25,
+    "ok_tamsat": 25,
+    "ecart_moyen_proba": 0.08439601345156897
+   },
+   "prudent": {
+    "ecart_debut_med": 6.0,
+    "ecart_fin_med": 3.0,
+    "ecart_debut_abs_moy": 10.24,
+    "ecart_fin_abs_moy": 6.96,
+    "ecart_pmax_med": 2.400000000000002,
+    "ok_chirps": 23,
+    "ok_tamsat": 25,
+    "ecart_moyen_proba": 0.08439601345156897
+   },
+   "tres_prudent": {
+    "ecart_debut_med": 9.0,
+    "ecart_fin_med": 3.0,
+    "ecart_debut_abs_moy": 9.2,
+    "ecart_fin_abs_moy": 5.0,
+    "ecart_pmax_med": 2.9000000000000026,
+    "ok_chirps": 23,
+    "ok_tamsat": 25,
+    "ecart_moyen_proba": 0.08439601345156897
+   }
+  },
+  "riz": {
+   "precoce": {
+    "ecart_debut_med": -4.0,
+    "ecart_fin_med": 5.0,
+    "ecart_debut_abs_moy": 10.16,
+    "ecart_fin_abs_moy": 14.88,
+    "ecart_pmax_med": 1.9000000000000017,
+    "ok_chirps": 24,
+    "ok_tamsat": 25,
+    "ecart_moyen_proba": 0.08263071936881458
+   },
+   "standard": {
+    "ecart_debut_med": -2.0,
+    "ecart_fin_med": 5.0,
+    "ecart_debut_abs_moy": 11.4,
+    "ecart_fin_abs_moy": 10.8,
+    "ecart_pmax_med": 2.200000000000002,
+    "ok_chirps": 24,
+    "ok_tamsat": 25,
+    "ecart_moyen_proba": 0.08263071936881458
+   },
+   "prudent": {
+    "ecart_debut_med": 6.0,
+    "ecart_fin_med": 5.0,
+    "ecart_debut_abs_moy": 10.48,
+    "ecart_fin_abs_moy": 10.76,
+    "ecart_pmax_med": 2.200000000000002,
+    "ok_chirps": 24,
+    "ok_tamsat": 25,
+    "ecart_moyen_proba": 0.08263071936881458
+   },
+   "tres_prudent": {
+    "ecart_debut_med": 10.0,
+    "ecart_fin_med": 5.0,
+    "ecart_debut_abs_moy": 9.88,
+    "ecart_fin_abs_moy": 8.6,
+    "ecart_pmax_med": 2.200000000000002,
+    "ok_chirps": 23,
+    "ok_tamsat": 25,
+    "ecart_moyen_proba": 0.08263071936881458
+   }
+  },
+  "coton": {
+   "precoce": {
+    "ecart_debut_med": -4.0,
+    "ecart_fin_med": 7.0,
+    "ecart_debut_abs_moy": 4.6,
+    "ecart_fin_abs_moy": 14.04,
+    "ecart_pmax_med": 4.600000000000004,
+    "ok_chirps": 24,
+    "ok_tamsat": 25,
+    "ecart_moyen_proba": 0.05934719444196567
+   },
+   "standard": {
+    "ecart_debut_med": -1.0,
+    "ecart_fin_med": 7.0,
+    "ecart_debut_abs_moy": 4.48,
+    "ecart_fin_abs_moy": 13.16,
+    "ecart_pmax_med": 7.299999999999995,
+    "ok_chirps": 24,
+    "ok_tamsat": 25,
+    "ecart_moyen_proba": 0.05934719444196567
+   },
+   "prudent": {
+    "ecart_debut_med": 7.0,
+    "ecart_fin_med": 8.0,
+    "ecart_debut_abs_moy": 12.36,
+    "ecart_fin_abs_moy": 13.76,
+    "ecart_pmax_med": 7.800000000000007,
+    "ok_chirps": 12,
+    "ok_tamsat": 15,
+    "ecart_moyen_proba": 0.05934719444196567
+   },
+   "tres_prudent": {
+    "ecart_debut_med": 18.0,
+    "ecart_fin_med": 12.0,
+    "ecart_debut_abs_moy": 16.56,
+    "ecart_fin_abs_moy": 11.36,
+    "ecart_pmax_med": -12.5,
+    "ok_chirps": 2,
+    "ok_tamsat": 3,
+    "ecart_moyen_proba": 0.05934719444196567
+   }
+  }
+ }
+}

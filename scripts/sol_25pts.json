@@ -1,0 +1,152 @@
+{
+ "P1": {
+  "ru_mm": 118.3,
+  "sable_pct": 45.8,
+  "argile_pct": 30.8,
+  "mo_pct": 1.19
+ },
+ "P2": {
+  "ru_mm": 122.3,
+  "sable_pct": 43.7,
+  "argile_pct": 31.5,
+  "mo_pct": 1.55
+ },
+ "P3": {
+  "ru_mm": 126.0,
+  "sable_pct": 39.1,
+  "argile_pct": 35.4,
+  "mo_pct": 1.35
+ },
+ "P4": {
+  "ru_mm": 124.4,
+  "sable_pct": 41.1,
+  "argile_pct": 32.3,
+  "mo_pct": 1.2
+ },
+ "P5": {
+  "ru_mm": 118.6,
+  "sable_pct": 44.8,
+  "argile_pct": 34.1,
+  "mo_pct": 1.26
+ },
+ "P6": {
+  "ru_mm": 123.9,
+  "sable_pct": 43.1,
+  "argile_pct": 29.3,
+  "mo_pct": 1.35
+ },
+ "P7": {
+  "ru_mm": 124.0,
+  "sable_pct": 43.3,
+  "argile_pct": 28.0,
+  "mo_pct": 1.25
+ },
+ "P8": {
+  "ru_mm": 121.5,
+  "sable_pct": 43.4,
+  "argile_pct": 30.6,
+  "mo_pct": 1.11
+ },
+ "P9": {
+  "ru_mm": 122.8,
+  "sable_pct": 42.9,
+  "argile_pct": 31.3,
+  "mo_pct": 1.29
+ },
+ "P10": {
+  "ru_mm": 127.0,
+  "sable_pct": 40.7,
+  "argile_pct": 30.2,
+  "mo_pct": 1.37
+ },
+ "P11": {
+  "ru_mm": 121.7,
+  "sable_pct": 43.9,
+  "argile_pct": 30.0,
+  "mo_pct": 1.22
+ },
+ "P12": {
+  "ru_mm": 122.0,
+  "sable_pct": 41.9,
+  "argile_pct": 34.7,
+  "mo_pct": 1.2
+ },
+ "P25": {
+  "ru_mm": 122.3,
+  "sable_pct": 41.5,
+  "argile_pct": 35.0,
+  "mo_pct": 1.15
+ },
+ "P26": {
+  "ru_mm": 127.0,
+  "sable_pct": 36.4,
+  "argile_pct": 38.6,
+  "mo_pct": 1.24
+ },
+ "P27": {
+  "ru_mm": 119.1,
+  "sable_pct": 45.4,
+  "argile_pct": 31.1,
+  "mo_pct": 1.29
+ },
+ "P28": {
+  "ru_mm": 130.6,
+  "sable_pct": 37.8,
+  "argile_pct": 31.8,
+  "mo_pct": 1.56
+ },
+ "P29": {
+  "ru_mm": 125.8,
+  "sable_pct": 39.2,
+  "argile_pct": 35.5,
+  "mo_pct": 1.48
+ },
+ "P30": {
+  "ru_mm": 125.4,
+  "sable_pct": 39.4,
+  "argile_pct": 34.6,
+  "mo_pct": 1.13
+ },
+ "P31": {
+  "ru_mm": 120.0,
+  "sable_pct": 43.3,
+  "argile_pct": 35.7,
+  "mo_pct": 1.27
+ },
+ "P32": {
+  "ru_mm": 125.3,
+  "sable_pct": 41.1,
+  "argile_pct": 33.4,
+  "mo_pct": 1.65
+ },
+ "P33": {
+  "ru_mm": 123.5,
+  "sable_pct": 41.1,
+  "argile_pct": 35.1,
+  "mo_pct": 1.4
+ },
+ "P34": {
+  "ru_mm": 123.7,
+  "sable_pct": 40.7,
+  "argile_pct": 34.3,
+  "mo_pct": 1.1
+ },
+ "P35": {
+  "ru_mm": 119.5,
+  "sable_pct": 46.2,
+  "argile_pct": 28.0,
+  "mo_pct": 1.42
+ },
+ "P36": {
+  "ru_mm": 130.5,
+  "sable_pct": 33.5,
+  "argile_pct": 38.0,
+  "mo_pct": 1.21
+ },
+ "P37": {
+  "ru_mm": 128.5,
+  "sable_pct": 37.1,
+  "argile_pct": 35.6,
+  "mo_pct": 1.42
+ }
+}
