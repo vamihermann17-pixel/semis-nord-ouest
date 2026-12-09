@@ -5,7 +5,7 @@ suggested reviewer for conflicts (co-authorship in the last five years, same ins
 
 ---
 
-Abidjan, [date of submission]
+Abidjan, 9 December 2026
 
 To the Editor, *International Journal of Climatology*
 
