@@ -46,7 +46,7 @@ https://authors.wiley.com/journal/JOC*
    redistribuées. Vérifier que votre licence ne l'interdit pas.
 5. ~~**Dépôt du code et des données dérivées**~~ : Zenodo v1.0.1, DOI 10.5281/zenodo.25014096 (concept DOI 10.5281/zenodo.25014095), publié le 9 décembre 2026 ; inséré dans Data availability. Ancien libellé : dépôt avec DOI (Zenodo), sans les données meteoblue : l'IJOC
    attend un identifiant pérenne. Rien n'est publié tant que vous ne l'avez pas décidé.
-6. **Déclaration d'usage de l'IA** (dans Acknowledgements) : vérifier la formulation au regard de
+6. ~~**Déclaration d'usage de l'IA**~~ : formulation renforcée le 9 décembre 2026 (code vérifié, chaque référence vérifiée, texte révisé). Reste vrai seulement si la relecture complète (point 10) est faite. Ancien libellé : vérifier la formulation au regard de
    la politique RMetS/Wiley.
 7. ~~**Relecteurs suggérés**~~ : les cinq de `cover_letter_IJOC.md` retenus par l'auteur le 9 décembre 2026 (Maidment, Fink, Dunning, Dinku, Satgé). ReX demandera leur e-mail institutionnel.
 8. ~~**Dinku (2019)**~~ : éditeurs ajoutés (Melesse, Abtew, Senay ; source Open Library, 9 décembre 2026).

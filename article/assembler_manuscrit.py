@@ -72,8 +72,8 @@ Deutscher Wetterdienst (GPCC), the NASA Langley Research Center POWER project, I
 Information (SoilGrids) and the geoBoundaries project (administrative boundaries, CC BY 4.0) for
 making their data openly available. During the preparation of this work the authors used Claude (Anthropic) to write and run the
 processing and analysis code, search and verify the literature, produce the figures and draft the
-manuscript text in English. The authors reviewed and edited the content as needed and take full
-responsibility for the content of the article.
+manuscript text in English. The authors checked the code outputs, verified every reference against its
+source and revised the text; they take full responsibility for the content of the article.
 
 ## Conflict of interest statement
 
