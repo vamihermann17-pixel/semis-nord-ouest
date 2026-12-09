@@ -44,7 +44,7 @@ https://authors.wiley.com/journal/JOC*
 3. ~~**Rôles CRediT**~~ : confirmés par l'auteur le 9 décembre 2026 (Konan, Koffi) ; Saley : Writing – review & editing ; ORCID 0000-0003-3363-5590 (vérifié sur orcid.org, ajouté à .zenodo.json). Koffi : ORCID 0009-0007-4929-1725 ; nom retenu par l'auteur le 9 décembre 2026 : « Djaha Levix Nadir Koffi ». Konan : ORCID 0009-0006-8442-1620 (vérifié sur orcid.org).
 4. ~~**meteoblue**~~ : nommé dans le texte (décision du 9 décembre 2026) ; données non
    redistribuées. Vérifier que votre licence ne l'interdit pas.
-5. **Dépôt du code et des données dérivées** avec DOI (Zenodo), sans les données meteoblue : l'IJOC
+5. ~~**Dépôt du code et des données dérivées**~~ : Zenodo v1.0.1, DOI 10.5281/zenodo.25014096 (concept DOI 10.5281/zenodo.25014095), publié le 9 décembre 2026 ; inséré dans Data availability. Ancien libellé : dépôt avec DOI (Zenodo), sans les données meteoblue : l'IJOC
    attend un identifiant pérenne. Rien n'est publié tant que vous ne l'avez pas décidé.
 6. **Déclaration d'usage de l'IA** (dans Acknowledgements) : vérifier la formulation au regard de
    la politique RMetS/Wiley.

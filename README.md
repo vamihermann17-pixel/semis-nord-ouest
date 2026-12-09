@@ -1,6 +1,6 @@
 # Saison des pluies et dates de semis — nord-ouest de la Côte d'Ivoire
 
-Page web : https://vamihermann17-pixel.github.io/semis-nord-ouest/ (après publication)
+Page web : https://vamihermann17-pixel.github.io/semis-nord-ouest/ — archive Zenodo : https://doi.org/10.5281/zenodo.25014096
 
 Paramètres agro-climatiques saisonniers et calendrier de semis sur **25 points** du nord-ouest
 ivoirien (Bagoué 9, Kabadougou 8, Folon 6, Poro 1, Worodougou 1 ; P8 et P9 juste au-delà de la

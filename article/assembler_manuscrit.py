@@ -104,7 +104,8 @@ available at https://doi.org/10.5676/DWD_GPCC/FD_M_V2022_050. NASA POWER daily d
 from https://power.larc.nasa.gov and SoilGrids 2.0 from https://soilgrids.org. The meteoblue weather-model data are commercial and cannot be redistributed under the provider's
 licence; they can be purchased from meteoblue AG (https://www.meteoblue.com).
 The analysis scripts, the derived seasonal parameters for the 25 points and the web application
-are archived at [AUTHOR: Zenodo DOI].
+are archived on Zenodo (version 1.0.1, https://doi.org/10.5281/zenodo.25014096) and maintained at
+https://github.com/vamihermann17-pixel/semis-nord-ouest.
 
 ## Supporting information
 
