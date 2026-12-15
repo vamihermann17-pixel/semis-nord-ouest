@@ -10,5 +10,5 @@ scripts/cache_gpcc/
 scripts/meteoblue_brut/
 analyse_saison/parametres_annuels_meteoblue.csv
 scripts/donnees_app_ETo_meteoblue.json.bak
-# documents de travail de soumission (rendus Word/PDF régénérables)
-article/*.pdf
+# manuscrit et documents de soumission : restent en local jusqu'à l'acceptation de l'article
+article/
